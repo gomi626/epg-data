@@ -1,6 +1,6 @@
 {
   "WAVVE": {
-    "UPDATED": "2026-12-06T01:12:50.387661",
+    "UPDATED": "2026-12-10T08:34:07.021898",
     "TOTAL": 168,
     "CHANNELS": [
       { "Name": "KBS 1TV", "Icon_url": "https://image.wavve.com/channel_mgmt/image/K01_square_20250731211949.png", "ServiceId": "K01" },
@@ -115,6 +115,7 @@
       { "Name": "MBC 라디오 시사", "Icon_url": "https://image.wavve.com/channel_mgmt/image/M36_square_20250910163620.png", "ServiceId": "M36" },
       { "Name": "SBS No.1 뉴스라이브", "Icon_url": "https://image.wavve.com/channel_mgmt/image/S27_square_20250910163731.png", "ServiceId": "S27" },
       { "Name": "KBS NEWS 24", "Icon_url": "https://image.wavve.com/channel_mgmt/image/K38_square_20250910163810.png", "ServiceId": "K38" },
+      { "Name": "JTBC NEWS NOW", "Icon_url": "https://image.wavve.com/channel_mgmt/image/C2312_square_20250910163902.png", "ServiceId": "C2312" },
       { "Name": "나는솔로", "Icon_url": "https://image.wavve.com/channel_mgmt/image/S28_square_20251001172621.png", "ServiceId": "S28" },
       { "Name": "TV조선 라이브 뉴스 24시", "Icon_url": "https://image.wavve.com/channel_mgmt/image/C2605_square_20251017175121.png", "ServiceId": "C2605" },
       { "Name": "MBN NEWS", "Icon_url": "https://image.wavve.com/channel_mgmt/image/C2413_square_20251017175409.png", "ServiceId": "C2413" },
@@ -169,13 +170,12 @@
       { "Name": "스트릿댄스 걸스 파이터", "Icon_url": "https://image.wavve.com/channel_mgmt/image/C3555_square_20261115163350.png", "ServiceId": "C3555" },
       { "Name": "커플팰리스", "Icon_url": "https://image.wavve.com/channel_mgmt/image/C3556_square_20261115163645.png", "ServiceId": "C3556" },
       { "Name": "동네스타K", "Icon_url": "https://image.wavve.com/channel_mgmt/image/C3557_square_20261115163841.png", "ServiceId": "C3557" },
-      { "Name": "Warner TV", "Icon_url": "https://image.wavve.com/channel_mgmt/image/J2803_square_20261130143954.png", "ServiceId": "J2803" },
-      { "Name": "Wavve Golf 1", "Icon_url": "https://image.wavve.com/channel_mgmt/image/S29_square_20260403134416.png", "ServiceId": "S29" }
+      { "Name": "Warner TV", "Icon_url": "https://image.wavve.com/channel_mgmt/image/J2803_square_20261130143954.png", "ServiceId": "J2803" }
     ]
   },
   "TVING": {
-    "UPDATED": "2026-12-06T01:12:50.387703",
-    "TOTAL": 182,
+    "UPDATED": "2026-12-10T08:34:07.021947",
+    "TOTAL": 188,
     "CHANNELS": [
       { "Name": "tvN", "Icon_url": "https://image.tving.com/ntgs/contents/CTC/caic/CAIC2300/ko/20251022/0104/C00551.png", "ServiceId": "C00551", "Category": "드라마" },
       { "Name": "JTBC", "Icon_url": "https://image.tving.com/ntgs/contents/CTC/caic/CAIC2300/ko/20251022/0051/C01582.png", "ServiceId": "C01582", "Category": "뉴스/재테크" },
@@ -216,7 +216,6 @@
       { "Name": "LIFETIME", "Icon_url": "https://image.tving.com/ntgs/contents/CTC/caic/CAIC2300/ko/20251022/0100/C00611.png", "ServiceId": "C00611", "Category": "여성/홈쇼핑" },
       { "Name": "슬기로운 의사생활 시즌2", "Icon_url": "https://image.tving.com/ntgs/contents/CTC/caic/CAIC0100/ko/20251022/0113/C51373.png", "ServiceId": "C51373", "Category": "드라마" },
       { "Name": "스물다섯 스물하나", "Icon_url": "https://image.tving.com/ntgs/contents/CTC/caic/CAIC0100/ko/20251022/0111/C51459.png", "ServiceId": "C51459", "Category": "드라마" },
-      { "Name": "UFC", "Icon_url": "https://image.tving.com/ntgs/contents/CTC/caic/CAIC2300/ko/20251022/0105/C51403.png", "ServiceId": "C51403", "Category": "스포츠/취미" },
       { "Name": "tvN SPORTS", "Icon_url": "https://image.tving.com/ntgs/contents/CTC/caic/CAIC2300/ko/20251022/0031/C51404.png", "ServiceId": "C51404", "Category": "스포츠/취미" },
       { "Name": "어쩌다 사장2", "Icon_url": "https://image.tving.com/upload/cms/caic/CAIC0100/C51464.png", "ServiceId": "C51464", "Category": "음악/오락" },
       { "Name": "우리들의 블루스", "Icon_url": "https://image.tving.com/ntgs/contents/CTC/caic/CAIC0100/ko/20251022/0115/C51470.png", "ServiceId": "C51470", "Category": "드라마" },
@@ -277,6 +276,7 @@
       { "Name": "한국경제TV", "Icon_url": "https://image.tving.com/ntgs/contents/CTC/caic/CAIC2300/ko/20251210/0019/C00595.png", "ServiceId": "C00595", "Category": "뉴스/재테크" },
       { "Name": "매일경제TV", "Icon_url": "https://image.tving.com/ntgs/contents/CTC/caic/CAIC2300/ko/20251211/0633/C03801.png", "ServiceId": "C03801", "Category": "뉴스/재테크" },
       { "Name": "컷생-만화in문학", "Icon_url": "https://image.tving.com/ntgs/contents/CTC/caic/CAIC0100/ko/20251216/0754/C52418.png", "ServiceId": "C52418", "Category": "크리에이터TV" },
+      { "Name": "MBC 나 혼자 산다", "Icon_url": "https://image.tving.com/ntgs/contents/CTC/caic/CAIC2300/ko/20260119/2339/C52421.png", "ServiceId": "C52421", "Category": "음악/오락" },
       { "Name": "머니투데이방송", "Icon_url": "https://image.tving.com/ntgs/contents/CTC/caic/CAIC2300/ko/20260119/2335/C52407.png", "ServiceId": "C52407", "Category": "뉴스/재테크" },
       { "Name": "MBC 뉴스", "Icon_url": "https://image.tving.com/ntgs/contents/CTC/caic/CAIC2300/ko/20260510/2346/C52389.png", "ServiceId": "C52389", "Category": "뉴스/재테크" },
       { "Name": "일상의 쉼표", "Icon_url": "https://image.tving.com/ntgs/contents/CTC/caic/CAIC0100/ko/20260323/0439/C52448.png", "ServiceId": "C52448", "Category": "다큐/정보" },
@@ -296,6 +296,11 @@
       { "Name": "언니네 산지직송 in 칼라페", "Icon_url": "https://image.tving.com/ntgs/contents/CTC/caic/CAIC0100/ko/20260528/0836/C52467.png", "ServiceId": "C52467", "Category": "음악/오락" },
       { "Name": "세이렌", "Icon_url": "https://image.tving.com/ntgs/contents/CTC/caic/CAIC0100/ko/20260528/0825/C52464.png", "ServiceId": "C52464", "Category": "드라마" },
       { "Name": "대한민국에서 건물주 되는  법", "Icon_url": "https://image.tving.com/ntgs/contents/CTC/caic/CAIC0100/ko/20260528/0832/C52465.png", "ServiceId": "C52465", "Category": "드라마" },
+      { "Name": "MBC 거침없이 하이킥", "Icon_url": "https://image.tving.com/ntgs/contents/CTC/caic/CAIC2300/ko/20260623/0156/C52473.png", "ServiceId": "C52473", "Category": "드라마" },
+      { "Name": "MBC 놀면 뭐하니", "Icon_url": "https://image.tving.com/ntgs/contents/CTC/caic/CAIC2300/ko/20260623/0156/C52474.png", "ServiceId": "C52474", "Category": "음악/오락" },
+      { "Name": "MBC 전지적 참견 시점", "Icon_url": "https://image.tving.com/ntgs/contents/CTC/caic/CAIC2300/ko/20260623/0156/C52475.png", "ServiceId": "C52475", "Category": "음악/오락" },
+      { "Name": "MBC 심야괴담회", "Icon_url": "https://image.tving.com/ntgs/contents/CTC/caic/CAIC2300/ko/20260623/0156/C52476.png", "ServiceId": "C52476", "Category": "음악/오락" },
+      { "Name": "MBC 오은영리포트 결혼지옥", "Icon_url": "https://image.tving.com/ntgs/contents/CTC/caic/CAIC2300/ko/20260623/0156/C52477.png", "ServiceId": "C52477", "Category": "음악/오락" },
       { "Name": "채널A NEWS", "Icon_url": "https://image.tving.com/ntgs/contents/CTC/caic/CAIC2300/ko/20260630/0148/C52470.png", "ServiceId": "C52470", "Category": "뉴스/재테크" },
       { "Name": "하트시그널 시즌2", "Icon_url": "https://image.tving.com/ntgs/contents/CTC/caic/CAIC0100/ko/20260707/0537/C52478.png", "ServiceId": "C52478", "Category": "음악/오락" },
       { "Name": "꽃보다청춘 리미티드에디션", "Icon_url": "https://image.tving.com/ntgs/contents/CTC/caic/CAIC0100/ko/20260623/0022/C52471.png", "ServiceId": "C52471", "Category": "음악/오락" },
@@ -305,7 +310,7 @@
       { "Name": "최애의 사원", "Icon_url": "https://image.tving.com/ntgs/contents/CTC/caic/CAIC0100/ko/20260826/0428/C52495.png", "ServiceId": "C52495", "Category": "드라마" },
       { "Name": "오싹한 연애", "Icon_url": "https://image.tving.com/ntgs/contents/CTC/caic/CAIC0100/ko/20260909/0128/C52496.png", "ServiceId": "C52496", "Category": "드라마" },
       { "Name": "우주떡집", "Icon_url": "https://image.tving.com/ntgs/contents/CTC/caic/CAIC0100/ko/20260909/0128/C52527.png", "ServiceId": "C52527", "Category": "음악/오락" },
-      { "Name": "CJ 온스타일", "Icon_url": "https://image.tving.com/ntgs/contents/CTC/caic/CAIC2300/ko/20260312/0846/C52443.png", "ServiceId": "C52443", "Category": "여성/홈쇼핑" },
+      { "Name": "CJ온스타일 커머스", "Icon_url": "https://image.tving.com/ntgs/contents/CTC/caic/CAIC2300/ko/20260312/0846/C52443.png", "ServiceId": "C52443", "Category": "여성/홈쇼핑" },
       { "Name": "포핸즈", "Icon_url": "https://image.tving.com/ntgs/contents/CTC/caic/CAIC0100/ko/20261029/0234/C52591.png", "ServiceId": "C52591", "Category": "드라마" },
       { "Name": "이호선 상담소", "Icon_url": "https://image.tving.com/ntgs/contents/CTC/caic/CAIC0100/ko/20261029/0237/C52592.png", "ServiceId": "C52592", "Category": "음악/오락" },
       { "Name": "식스센스:B사이드", "Icon_url": "https://image.tving.com/ntgs/contents/CTC/caic/CAIC0100/ko/20261029/0240/C52593.png", "ServiceId": "C52593", "Category": "음악/오락" },
@@ -358,11 +363,12 @@
       { "Name": "삼시세끼 어촌편2", "Icon_url": "https://image.tving.com/ntgs/contents/CTC/caic/CAIC0100/ko/20241024/0631/C08681.png", "ServiceId": "C08681", "Category": "음악/오락" },
       { "Name": "삼시세끼 정선편", "Icon_url": "https://image.tving.com/ntgs/contents/CTC/caic/CAIC0100/ko/20241024/0635/C08682.png", "ServiceId": "C08682", "Category": "음악/오락" },
       { "Name": "삼시세끼 어촌편1", "Icon_url": "https://image.tving.com/ntgs/contents/CTC/caic/CAIC0100/ko/20241024/0631/C08683.png", "ServiceId": "C08683", "Category": "음악/오락" },
+      { "Name": "MBC 무한도전", "Icon_url": "https://image.tving.com/ntgs/contents/CTC/caic/CAIC2300/ko/20260119/2339/C52420.png", "ServiceId": "C52420", "Category": "음악/오락" },
       { "Name": "공영홈쇼핑", "Icon_url": "https://image.tving.com/ntgs/contents/CTC/caic/CAIC2300/ko/20260729/0207/C52480.png", "ServiceId": "C52480", "Category": "여성/홈쇼핑" }
     ]
   },
   "NAVER": {
-    "UPDATED": "2026-12-06T01:12:50.387751",
+    "UPDATED": "2026-12-10T08:34:07.021974",
     "TOTAL": 473,
     "CHANNELS": [
       { "Name": "KBS1", "ServiceId": "814574", "Category": "지상파" },
@@ -1194,7 +1200,7 @@
     ]
   },
   "SK": {
-    "UPDATED": "2026-12-09T04:43:32.083908",
+    "UPDATED": "2026-12-10T08:59:25.972431",
     "TOTAL": 0,
     "CHANNELS": []
   }
