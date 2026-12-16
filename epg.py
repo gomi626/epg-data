@@ -21,6 +21,8 @@ import urllib.request
 import xml.etree.ElementTree as ET
 
 CHANNELS = [
+    {"kind": "tv",    "service": "g1", "area": "130", "id": "NHKG.Tokyo.jp",
+     "name": "NHK総合・東京", "short": "NHK G",  "file": "nhk_g1_tokyo.xml"},
     {"kind": "tv",    "service": "g1", "area": "060", "id": "NHKG.Yamagata.jp",
      "name": "NHK総合・山形", "short": "NHK G",  "file": "nhk_g1_yamagata.xml"},
     {"kind": "radio", "service": "r1", "area": "130", "id": "NHKAM.Tokyo.jp",
