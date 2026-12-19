@@ -45,6 +45,14 @@ jobs:
         # [all] = lxml(속도) + curl_cffi(차단 우회) + PyYAML
         run: pip install "epg2xml[all] @ git+https://github.com/epg2xml/epg2xml.git@${EPG2XML_VERSION}"
 
+      - name: Patch epg2xml (WAVVE 접속 실패해도 전체 수집이 멈추지 않게)
+        # epg2xml은 WAVVE 요청이 실패하면 빈 문자열에 ["list"]를 해서 프로세스 전체가 죽고
+        # 결과 XML이 빈 파일로 남음 → 응답이 dict가 아니면 빈 목록으로 처리하도록 고침
+        run: |
+          f=$(python -c "import epg2xml.providers.wavve as m; print(m.__file__)")
+          sed -i 's/return self.request(url, params=params, \*\*kwargs)/r = self.request(url, params=params, **kwargs); return r if isinstance(r, dict) else {"list": []}/' "$f"
+          grep -q 'isinstance(r, dict)' "$f"
+
       - name: Drop empty channel caches
         # epg2xml은 채널 목록을 4일간 캐시함. 접속 실패로 0개가 저장된 제공자는
         # 캐시에서 지워 이번 실행에서 다시 받아오게 함
