@@ -1,7 +1,7 @@
 {
   "WAVVE": {
-    "UPDATED": "2026-12-14T08:44:24.816655",
-    "TOTAL": 168,
+    "UPDATED": "2026-12-19T22:30:24.688846",
+    "TOTAL": 171,
     "CHANNELS": [
       { "Name": "KBS 1TV", "Icon_url": "https://image.wavve.com/channel_mgmt/image/K01_square_20250731211949.png", "ServiceId": "K01" },
       { "Name": "KBS 2TV", "Icon_url": "https://image.wavve.com/channel_mgmt/image/K02_square_20250731212021.png", "ServiceId": "K02" },
@@ -170,7 +170,10 @@
       { "Name": "스트릿댄스 걸스 파이터", "Icon_url": "https://image.wavve.com/channel_mgmt/image/C3555_square_20261115163350.png", "ServiceId": "C3555" },
       { "Name": "커플팰리스", "Icon_url": "https://image.wavve.com/channel_mgmt/image/C3556_square_20261115163645.png", "ServiceId": "C3556" },
       { "Name": "동네스타K", "Icon_url": "https://image.wavve.com/channel_mgmt/image/C3557_square_20261115163841.png", "ServiceId": "C3557" },
-      { "Name": "Warner TV", "Icon_url": "https://image.wavve.com/channel_mgmt/image/J2803_square_20261130143954.png", "ServiceId": "J2803" }
+      { "Name": "Warner TV", "Icon_url": "https://image.wavve.com/channel_mgmt/image/J2803_square_20261130143954.png", "ServiceId": "J2803" },
+      { "Name": "냉장고를 부탁해", "Icon_url": "https://image.wavve.com/channel_mgmt/image/J3804_square_20261214202922.png", "ServiceId": "J3804" },
+      { "Name": "이혼숙려캠프", "Icon_url": "https://image.wavve.com/channel_mgmt/image/J3803_square_20261214202722.png", "ServiceId": "J3803" },
+      { "Name": "히든싱어", "Icon_url": "https://image.wavve.com/channel_mgmt/image/J3802_square_20261214202827.png", "ServiceId": "J3802" }
     ]
   },
   "TVING": {
@@ -847,7 +850,7 @@
     ]
   },
   "LG": {
-    "UPDATED": "2026-12-15T14:48:06.796955",
+    "UPDATED": "2026-12-19T22:30:24.688896",
     "TOTAL": 347,
     "CHANNELS": [
       { "Name": "CJ온스타일플러스", "No": "0", "ServiceId": "781", "Category": "홈쇼핑" },
@@ -1198,10 +1201,5 @@
       { "Name": "U+투데이", "No": "990", "ServiceId": "677", "Category": "여성/오락" },
       { "Name": "더라이프", "No": "999", "ServiceId": "772", "Category": "여성/오락" }
     ]
-  },
-  "SK": {
-    "UPDATED": "2026-12-18T23:28:39.805404",
-    "TOTAL": 0,
-    "CHANNELS": []
   }
 }
