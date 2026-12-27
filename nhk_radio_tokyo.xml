@@ -11,736 +11,6 @@
     <display-name>NHK FM</display-name>
     <icon src="https://img.nhk.jp/common/broadcastservice/bs/r3/r3-logo_1080x1080.png" />
   </channel>
-  <programme start="20261227050003 +0900" stop="20261227055500 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">マイあさ！　日曜５時台　ニュース・気象情報／たより山梨・ドイツ／何の日／童謡</title>
-    <desc lang="ja">『マイあさ！』日曜５時台　▼キャスター：眞下貴・星川幸　▼気象予報士：伊藤みゆき　▽ニュース・気象情報　▽マイあさだより「山梨のインフラづくりの合言葉　“新４Ｋ”」中村洋一（山梨）　▽きょうは何の日　▽童謡「２０２６年を振り返って」大和田りつこ（童謡歌手）　▽海外マイあさだより「幸せ疲れ？ドイツの“クリスマスストレス”」岡本あきこ（ドイツ）</desc>
-    <credits>
-      <presenter>眞下貴</presenter>
-      <presenter>星川幸</presenter>
-      <presenter>伊藤みゆき</presenter>
-      <actor role="リポーター">中村洋一</actor>
-      <actor role="出演">大和田りつこ</actor>
-      <actor role="リポーター">岡本あきこ</actor>
-    </credits>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">定時・総合</category>
-    <category lang="ja">ドキュメンタリー/教養</category>
-    <category lang="ja">社会・時事</category>
-    <category lang="ja">情報/ワイドショー</category>
-    <category lang="ja">健康・医療</category>
-    <episode-num system="nhk-id">r1-130-2026122771911</episode-num>
-  </programme>
-  <programme start="20261227055500 +0900" stop="20261227060003 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">気象情報（関東甲信越）</title>
-    <sub-title lang="ja">2026年12月27日午前05時55分</sub-title>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">ローカル・地域</category>
-    <category lang="ja">定時・総合</category>
-    <episode-num system="nhk-id">r1-130-2026122771912</episode-num>
-  </programme>
-  <programme start="20261227060003 +0900" stop="20261227062500 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">マイあさ！日曜６時台前半　ニュース・気象情報／絵本の時間／きょうは何の日</title>
-    <desc lang="ja">『マイあさ！』日曜６時台前半　▼キャスター：眞下貴・星川幸　▼気象予報士：伊藤みゆき　▽ニュース・気象情報　▽絵本の時間「りゅうの　めの　なみだ」文　浜田広介　絵　いわさきちひろ／語り　落合恵子（作家）　▽きょうは何の日　☆『マイあさ！』は、ＷＥＢ「ＮＨＫ　ＯＮＥらじる★らじる」で生配信。聴き逃しサービスも実施中です。</desc>
-    <credits>
-      <presenter>眞下貴</presenter>
-      <presenter>星川幸</presenter>
-      <presenter>伊藤みゆき</presenter>
-      <actor role="出演">落合恵子</actor>
-    </credits>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">定時・総合</category>
-    <category lang="ja">ドキュメンタリー/教養</category>
-    <category lang="ja">社会・時事</category>
-    <category lang="ja">情報/ワイドショー</category>
-    <category lang="ja">健康・医療</category>
-    <episode-num system="nhk-id">r1-130-2026122771914</episode-num>
-  </programme>
-  <programme start="20261227062500 +0900" stop="20261227063000 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">ニュース・気象情報・交通情報（関東甲信越）</title>
-    <sub-title lang="ja">2026年12月27日午前06時25分</sub-title>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">ローカル・地域</category>
-    <category lang="ja">定時・総合</category>
-    <episode-num system="nhk-id">r1-130-2026122771915</episode-num>
-  </programme>
-  <programme start="20261227063000 +0900" stop="20261227064000 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">ラジオ体操</title>
-    <sub-title lang="ja">日曜日</sub-title>
-    <desc lang="ja">おなじみの「ラジオ体操の歌」に続いて、「ラジオ体操第１」「ラジオ体操第２」をお送りします。</desc>
-    <credits>
-      <actor role="出演">岡本美佳</actor>
-      <actor role="出演">細貝柊</actor>
-    </credits>
-    <category lang="ja">スポーツ</category>
-    <category lang="ja">その他</category>
-    <category lang="ja">趣味/教育</category>
-    <category lang="ja">情報/ワイドショー</category>
-    <category lang="ja">健康・医療</category>
-    <episode-num system="nhk-id">r1-130-2026122771916</episode-num>
-  </programme>
-  <programme start="20261227064000 +0900" stop="20261227065500 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">マイあさ！６時台　ニュース／サンデーエッセーサヘル・ローズ（俳優・タレント）</title>
-    <sub-title lang="ja">日曜6時台後半 ニュース/サンデーエッセー サヘル・ローズ(俳優・タレント)</sub-title>
-    <desc lang="ja">『マイあさ！』日曜６時台後半　▼キャスター：眞下貴・星川幸　▽ニュース　▽サンデーエッセー「２０２６年　私が見た“顔”」サヘル・ローズ（俳優・タレント）　☆『マイあさ！』はＷＥＢ「ＮＨＫ　ＯＮＥらじる★らじる」で生配信。聴き逃しサービスも実施中です。</desc>
-    <credits>
-      <presenter>眞下貴</presenter>
-      <presenter>星川幸</presenter>
-      <actor role="出演">サヘル・ローズ</actor>
-    </credits>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">定時・総合</category>
-    <category lang="ja">ドキュメンタリー/教養</category>
-    <category lang="ja">社会・時事</category>
-    <category lang="ja">情報/ワイドショー</category>
-    <category lang="ja">健康・医療</category>
-    <episode-num system="nhk-id">r1-130-2026122771917</episode-num>
-  </programme>
-  <programme start="20261227065500 +0900" stop="20261227070003 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">気象情報・交通情報（関東甲信越）</title>
-    <sub-title lang="ja">2026年12月27日午前06時55分</sub-title>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">ローカル・地域</category>
-    <category lang="ja">定時・総合</category>
-    <episode-num system="nhk-id">r1-130-2026122771918</episode-num>
-  </programme>
-  <programme start="20261227070003 +0900" stop="20261227071500 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">マイあさ！▽ＮＨＫけさのニュース</title>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">定時・総合</category>
-    <category lang="ja">ドキュメンタリー/教養</category>
-    <category lang="ja">社会・時事</category>
-    <category lang="ja">情報/ワイドショー</category>
-    <category lang="ja">健康・医療</category>
-    <episode-num system="nhk-id">r1-130-2026122771920</episode-num>
-  </programme>
-  <programme start="20261227071500 +0900" stop="20261227072000 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">ニュース・気象情報（関東甲信越）</title>
-    <sub-title lang="ja">2026年12月27日午前07時15分</sub-title>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">ローカル・地域</category>
-    <category lang="ja">定時・総合</category>
-    <episode-num system="nhk-id">r1-130-2026122771921</episode-num>
-  </programme>
-  <programme start="20261227072000 +0900" stop="20261227075500 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">マイあさ！　日曜７時台　くらしのテキスト／著者からの手紙／気象情報</title>
-    <desc lang="ja">『マイあさ！』日曜７時台　▼キャスター：眞下貴・星川幸　▼気象予報士：伊藤みゆき　▽くらしのテキスト「東洋医学に学ぶ　養生のヒント」柳本真弓（しんきゅう師）　▽著者からの手紙「だれか、わたしを助けて」著　エリカ・クラウス／出演　古屋美登里（翻訳家）　▽気象情報　☆『マイあさ！』はＷＥＢ「ＮＨＫ　ＯＮＥらじる★らじる」で生配信。聴き逃しサービスも実施中です。</desc>
-    <credits>
-      <presenter>眞下貴</presenter>
-      <presenter>星川幸</presenter>
-      <presenter>伊藤みゆき</presenter>
-      <actor role="出演">柳本真弓</actor>
-      <actor role="出演">古屋美登里</actor>
-    </credits>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">定時・総合</category>
-    <category lang="ja">ドキュメンタリー/教養</category>
-    <category lang="ja">社会・時事</category>
-    <category lang="ja">情報/ワイドショー</category>
-    <category lang="ja">健康・医療</category>
-    <episode-num system="nhk-id">r1-130-2026122771922</episode-num>
-  </programme>
-  <programme start="20261227075500 +0900" stop="20261227080003 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">ニュース・気象情報・交通情報（関東甲信越）</title>
-    <sub-title lang="ja">2026年12月27日午前07時55分</sub-title>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">ローカル・地域</category>
-    <category lang="ja">定時・総合</category>
-    <episode-num system="nhk-id">r1-130-2026122771923</episode-num>
-  </programme>
-  <programme start="20261227080003 +0900" stop="20261227080500 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">ニュース</title>
-    <sub-title lang="ja">2026年12月27日午前08時00分</sub-title>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">定時・総合</category>
-    <episode-num system="nhk-id">r1-130-2026122771925</episode-num>
-  </programme>
-  <programme start="20261227080500 +0900" stop="20261227085500 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">音楽の泉　バッハのオーボエとバイオリンのための協奏曲</title>
-    <desc lang="ja">奥田佳道</desc>
-    <credits>
-      <actor>奥田佳道</actor>
-    </credits>
-    <category lang="ja">音楽</category>
-    <category lang="ja">クラシック・オペラ</category>
-    <category lang="ja">趣味/教育</category>
-    <category lang="ja">音楽・美術・工芸</category>
-    <episode-num system="nhk-id">r1-130-2026122771926</episode-num>
-  </programme>
-  <programme start="20261227085500 +0900" stop="20261227090003 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">全国気象情報・全国交通情報</title>
-    <sub-title lang="ja">2026年12月27日午前08時55分</sub-title>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">定時・総合</category>
-    <episode-num system="nhk-id">r1-130-2026122771927</episode-num>
-  </programme>
-  <programme start="20261227090003 +0900" stop="20261227090500 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">ニュース</title>
-    <sub-title lang="ja">2026年12月27日午前09時00分</sub-title>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">定時・総合</category>
-    <episode-num system="nhk-id">r1-130-2026122771929</episode-num>
-  </programme>
-  <programme start="20261227090500 +0900" stop="20261227095500 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">ラジオ　ホンダナ〜本と本屋をめぐるおはなし　大型連休ＳＰ</title>
-    <desc lang="ja">誰かの家を訪ねたとき、部屋の本棚にどんな本が並んでいるか、書店に入ったとき、どんな順番で本を本棚に並べているか、気になったことは…？「本棚」を切り口に、本、本屋にまつわる様々な話題を楽しく、時に熱く語り合い、それを通して「本を読む喜び」「書店を巡る楽しみ」を知るトークバラエティー。今回は大型連休にお送りする第３弾。ＭＣは文芸評論家の三宅香帆。今回は「成瀬シリーズ」の作者・宮島未奈も登場。</desc>
-    <credits>
-      <actor role="司会">三宅香帆</actor>
-      <actor role="司会">ニシダ</actor>
-      <actor role="出演">宮島未奈</actor>
-    </credits>
-    <category lang="ja">ドキュメンタリー/教養</category>
-    <category lang="ja">文学・文芸</category>
-    <episode-num system="nhk-id">r1-130-2026122771930</episode-num>
-  </programme>
-  <programme start="20261227095500 +0900" stop="20261227100003 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">名曲の小箱「愛の讃歌」</title>
-    <desc lang="ja">「愛の讃歌」マルグリット・モノー：作曲，栗山和樹：編曲，（ピアノ）小原孝，（指揮）円光寺雅彦，（管弦楽）東京フィルハーモニー交響楽団</desc>
-    <credits>
-      <actor>小原孝</actor>
-      <actor>円光寺雅彦</actor>
-      <actor>東京フィルハーモニー交響楽団</actor>
-    </credits>
-    <category lang="ja">音楽</category>
-    <category lang="ja">クラシック・オペラ</category>
-    <episode-num system="nhk-id">r1-130-2026122771931</episode-num>
-  </programme>
-  <programme start="20261227100003 +0900" stop="20261227100500 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">ニュース</title>
-    <sub-title lang="ja">2026年12月27日午前10時00分</sub-title>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">定時・総合</category>
-    <episode-num system="nhk-id">r1-130-2026122771933</episode-num>
-  </programme>
-  <programme start="20261227100500 +0900" stop="20261227105500 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">子ども科学電話相談　恐竜ＳＰ　１０時台　</title>
-    <desc lang="ja">２時間まるまる「恐竜づくし」！スタジオには恐竜担当の小林快次先生、田中康平先生、久保田克博さんが大集合！今年行われたカナダ、ウズベキスタンでの発掘調査の大発見を紹介します。さらに、３人の珍道中やここでしか聞けない裏話までもりだくさんでお届け！どうぞお楽しみに！！！</desc>
-    <credits>
-      <actor role="出演">小林快次</actor>
-      <actor role="出演">田中康平</actor>
-      <actor role="出演">久保田克博</actor>
-      <actor role="司会">柘植恵水</actor>
-    </credits>
-    <category lang="ja">趣味/教育</category>
-    <category lang="ja">幼児・小学生</category>
-    <category lang="ja">バラエティ</category>
-    <category lang="ja">その他</category>
-    <episode-num system="nhk-id">r1-130-2026122771934</episode-num>
-  </programme>
-  <programme start="20261227105500 +0900" stop="20261227110003 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">みんなのうた「Ｋ２」／「願いの風と珊瑚礁」</title>
-    <desc lang="ja">「Ｋ２」うた：水曜日のカンパネラ。誰もが知るエベレストの陰でひっそりそびえる“世界第２位の山Ｋ２”の悲哀と誇りをユーモラスに歌う。／「願いの風と珊瑚礁」うた：高橋優。前向きなメッセージを歌い続けてきた高橋が、「願い」に思いを込め表現力豊かに歌いあげる。冬の日に、心温まる１曲をお届けする。</desc>
-    <category lang="ja">音楽</category>
-    <category lang="ja">国内ロック・ポップス</category>
-    <category lang="ja">童謡・キッズ</category>
-    <category lang="ja">バラエティ</category>
-    <category lang="ja">音楽バラエティ</category>
-    <episode-num system="nhk-id">r1-130-2026122771936</episode-num>
-  </programme>
-  <programme start="20261227110003 +0900" stop="20261227110500 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">ニュース</title>
-    <sub-title lang="ja">2026年12月27日午前11時00分</sub-title>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">定時・総合</category>
-    <episode-num system="nhk-id">r1-130-2026122771938</episode-num>
-  </programme>
-  <programme start="20261227110500 +0900" stop="20261227115000 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">子ども科学電話相談　恐竜ＳＰ田中康平先生の研究室に行っちゃおう！　１１時台</title>
-    <desc lang="ja">★１１時台は、「田中康平先生の研究室に行っちゃおう！」をお届けします。●卵化石●でいっぱいの田中先生の研究室に東京都のおともだちが潜入取材！恐竜の卵の研究最前線をリポートしてくれます！お楽しみに！★恐竜ＳＰ★今回、しつもんに答えてくれるのは、小林快次先生、田中康平先生、久保田克博さんです。</desc>
-    <credits>
-      <actor role="出演">小林快次</actor>
-      <actor role="出演">田中康平</actor>
-      <actor role="出演">久保田克博</actor>
-      <actor role="司会">柘植恵水</actor>
-    </credits>
-    <category lang="ja">趣味/教育</category>
-    <category lang="ja">幼児・小学生</category>
-    <category lang="ja">バラエティ</category>
-    <category lang="ja">その他</category>
-    <episode-num system="nhk-id">r1-130-2026122771939</episode-num>
-  </programme>
-  <programme start="20261227115000 +0900" stop="20261227120003 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">気象情報・交通情報（関東甲信越）</title>
-    <sub-title lang="ja">2026年12月27日午前11時50分</sub-title>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">定時・総合</category>
-    <episode-num system="nhk-id">r1-130-2026122771941</episode-num>
-  </programme>
-  <programme start="20261227120003 +0900" stop="20261227121000 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">ニュース　正午のＮＨＫニュース</title>
-    <desc lang="ja">▽最新のニュースは「らじる★らじる」やポッドキャスト「ＮＨＫラジオニュース」からもお聴きいただけます</desc>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">定時・総合</category>
-    <episode-num system="nhk-id">r1-130-2026122771946</episode-num>
-  </programme>
-  <programme start="20261227121000 +0900" stop="20261227121500 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">ニュース（関東甲信越）</title>
-    <sub-title lang="ja">2026年12月27日午後00時10分</sub-title>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">ローカル・地域</category>
-    <category lang="ja">定時・総合</category>
-    <episode-num system="nhk-id">r1-130-2026122771947</episode-num>
-  </programme>
-  <programme start="20261227121500 +0900" stop="20261227124500 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">歌謡スクランブル　ライト▽恋うたグラフィティー</title>
-    <desc lang="ja">　「歌謡スクランブル　ライト」は不定期に編成される特別番組です。放送後１週間、聴き逃し配信をしています。担当：石井かおるアナウンサー</desc>
-    <credits>
-      <actor role="アナウンサー">石井かおる</actor>
-    </credits>
-    <category lang="ja">音楽</category>
-    <category lang="ja">歌謡曲・演歌</category>
-    <episode-num system="nhk-id">r1-130-2026122771948</episode-num>
-  </programme>
-  <programme start="20261227124500 +0900" stop="20261227130003 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">ジャズＳＰアワー１５ｍｉｎ．　＃３　トミー・ドーシー楽団</title>
-    <desc lang="ja">【ＤＪ】瀬谷徹</desc>
-    <credits>
-      <actor role="ＤＪ">瀬谷徹</actor>
-    </credits>
-    <category lang="ja">音楽</category>
-    <category lang="ja">ジャズ・フュージョン</category>
-    <episode-num system="nhk-id">r1-130-2026122771949</episode-num>
-  </programme>
-  <programme start="20261227130003 +0900" stop="20261227130500 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">ニュース</title>
-    <sub-title lang="ja">2026年12月27日午後01時00分</sub-title>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">定時・総合</category>
-    <episode-num system="nhk-id">r1-130-2026122771951</episode-num>
-  </programme>
-  <programme start="20261227130500 +0900" stop="20261227135500 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">小痴楽の楽屋ぞめき　第１５４回</title>
-    <desc lang="ja">若手真打のトップランナー、柳亭小痴楽が仲間たちと「ぞめく」落語トークバラエティー。今回は今年出演した大看板ゲストのトークコーナーをダイジェストでお届けする。紹介するのは、五代目柳亭痴楽との思い出を語った三遊亭笑遊、若いころに出演した生中継番組を振り返った林家木久扇、ちょんまげ姿故の爆笑エピソードを語った立川志の八、そして、弟子の一花の真打昇進に合わせて出演した春風亭一朝。出演はほかに、春風亭昇羊。</desc>
-    <credits>
-      <actor>三代目　柳亭小痴楽</actor>
-      <actor role="出演">春風亭昇羊</actor>
-    </credits>
-    <category lang="ja">バラエティ</category>
-    <category lang="ja">お笑い・コメディ</category>
-    <category lang="ja">トークバラエティ</category>
-    <episode-num system="nhk-id">r1-130-2026122771952</episode-num>
-  </programme>
-  <programme start="20261227135500 +0900" stop="20261227140003 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">ニュース・交通情報（関東甲信越）</title>
-    <sub-title lang="ja">2026年12月27日午後01時55分</sub-title>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">ローカル・地域</category>
-    <category lang="ja">定時・総合</category>
-    <episode-num system="nhk-id">r1-130-2026122771953</episode-num>
-  </programme>
-  <programme start="20261227140003 +0900" stop="20261227140500 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">ニュース</title>
-    <sub-title lang="ja">2026年12月27日午後02時00分</sub-title>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">定時・総合</category>
-    <episode-num system="nhk-id">r1-130-2026122771955</episode-num>
-  </programme>
-  <programme start="20261227140500 +0900" stop="20261227145500 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">伊集院光の百年ラヂオ　自作を語る・村上龍　「６９」</title>
-    <desc lang="ja">今回は、今年１０月に７４歳で亡くなられた【作家・村上龍さん】をしのんで、昭和６２年に放送された「自作を語る」から自身の作品『６９』を語った番組をお送りします　▽当時３５歳の村上龍さんが振り返る１９６９年の空気　▽高校時代の出来事を小説にした理由　▽ふるさとの長崎・佐世保で育んだ感性とは　▼ご意見・ご感想は番組ホームページからお送りください！　出演：伊集院光、大谷舞風</desc>
-    <credits>
-      <actor role="司会">伊集院光</actor>
-      <actor role="アナウンサー">大谷舞風</actor>
-    </credits>
-    <category lang="ja">その他</category>
-    <episode-num system="nhk-id">r1-130-2026122771956</episode-num>
-  </programme>
-  <programme start="20261227145500 +0900" stop="20261227150003 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">気象情報・交通情報（関東甲信越）</title>
-    <sub-title lang="ja">2026年12月27日午後02時55分</sub-title>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">ローカル・地域</category>
-    <category lang="ja">定時・総合</category>
-    <episode-num system="nhk-id">r1-130-2026122771957</episode-num>
-  </programme>
-  <programme start="20261227150003 +0900" stop="20261227150500 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">ニュース</title>
-    <sub-title lang="ja">2026年12月27日午後03時00分</sub-title>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">定時・総合</category>
-    <episode-num system="nhk-id">r1-130-2026122771959</episode-num>
-  </programme>
-  <programme start="20261227150500 +0900" stop="20261227155500 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">佐藤二朗とオヤジの時間　ゲスト）北村有起哉・モロ師岡（後編）</title>
-    <desc lang="ja">ゲストは二朗さんの俳優仲間のお二人。５２歳の北村有起哉さんと６７歳のモロ師岡さん。「オヤジのプライベート」と題しまして、お二人の日頃の生活ぶりをお聞きしていきます。恒例の「オヤジの流儀」もお楽しみに！</desc>
-    <credits>
-      <actor role="司会">佐藤二朗</actor>
-      <actor role="出演">北村有起哉</actor>
-      <actor role="出演">モロ師岡</actor>
-    </credits>
-    <category lang="ja">バラエティ</category>
-    <category lang="ja">トークバラエティ</category>
-    <episode-num system="nhk-id">r1-130-2026122771960</episode-num>
-  </programme>
-  <programme start="20261227155500 +0900" stop="20261227160003 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">全国気象情報・全国交通情報</title>
-    <sub-title lang="ja">2026年12月27日午後03時55分</sub-title>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">定時・総合</category>
-    <episode-num system="nhk-id">r1-130-2026122771961</episode-num>
-  </programme>
-  <programme start="20261227160003 +0900" stop="20261227160500 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">ニュース</title>
-    <sub-title lang="ja">2026年12月27日午後04時00分</sub-title>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">定時・総合</category>
-    <episode-num system="nhk-id">r1-130-2026122771963</episode-num>
-  </programme>
-  <programme start="20261227160500 +0900" stop="20261227165500 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">ＤＪ日本史　どん底から復権！そのカギは？</title>
-    <desc lang="ja">陽の当たる表舞台からひょんなことで転落、地位も名誉も失い、もはやこれまでか。そんなどん底まで突き落とされながら、汚名返上！見事、返り咲きを果たした例があります。再びはい上がって復権を果たすことができた、そのカギは？</desc>
-    <credits>
-      <actor role="出演">松村邦洋</actor>
-      <actor role="出演">堀口茉純</actor>
-      <actor role="ＤＪ">川久保秀一</actor>
-    </credits>
-    <category lang="ja">ドキュメンタリー/教養</category>
-    <category lang="ja">カルチャー・伝統文化</category>
-    <category lang="ja">バラエティ</category>
-    <category lang="ja">トークバラエティ</category>
-    <category lang="ja">その他</category>
-    <episode-num system="nhk-id">r1-130-2026122771964</episode-num>
-  </programme>
-  <programme start="20261227165500 +0900" stop="20261227170003 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">ニュース・交通情報（関東甲信越）</title>
-    <sub-title lang="ja">2026年12月27日午後04時55分</sub-title>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">ローカル・地域</category>
-    <category lang="ja">定時・総合</category>
-    <episode-num system="nhk-id">r1-130-2026122771965</episode-num>
-  </programme>
-  <programme start="20261227170003 +0900" stop="20261227170500 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">ニュース</title>
-    <sub-title lang="ja">2026年12月27日午後05時00分</sub-title>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">定時・総合</category>
-    <episode-num system="nhk-id">r1-130-2026122771967</episode-num>
-  </programme>
-  <programme start="20261227170500 +0900" stop="20261227172500 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">気象通報</title>
-    <sub-title lang="ja">2026年12月27日午後05時05分</sub-title>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">天気</category>
-    <episode-num system="nhk-id">r1-130-2026122771968</episode-num>
-  </programme>
-  <programme start="20261227172500 +0900" stop="20261227175500 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">ちきゅうラジオ　年忘れ！「ちきゅうラジオ」クイズ大会！</title>
-    <desc lang="ja">▽МＣとニャーるどが大集合！　「ちきゅうラジオ」の１年を振り返るクイズ大会を開催します！　あんなこと、こんなこと、今年も世界各地からいろいろなことを伝えてもらいました。みなさんも答えを考えながら、今年の話題を一緒に振り返りましょう！　▽お便りテーマは「２０２６年」。あなたのこの１年、いかがでしたか？　▽ＳＮＳは、＃ちきゅうラジオ</desc>
-    <credits>
-      <actor role="出演">當間ローズ</actor>
-      <actor role="出演">レ・ロマネスクＴＯＢＩ</actor>
-      <actor role="出演">吉岡麻耶</actor>
-      <actor role="アナウンサー">中村慶子</actor>
-    </credits>
-    <category lang="ja">情報/ワイドショー</category>
-    <category lang="ja">暮らし・住まい</category>
-    <category lang="ja">バラエティ</category>
-    <category lang="ja">トークバラエティ</category>
-    <category lang="ja">趣味/教育</category>
-    <category lang="ja">音楽・美術・工芸</category>
-    <episode-num system="nhk-id">r1-130-2026122771969</episode-num>
-  </programme>
-  <programme start="20261227175500 +0900" stop="20261227180003 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">気象情報・交通情報（関東）</title>
-    <sub-title lang="ja">2026年12月27日午後05時55分</sub-title>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">ローカル・地域</category>
-    <category lang="ja">定時・総合</category>
-    <episode-num system="nhk-id">r1-130-2026122771970</episode-num>
-  </programme>
-  <programme start="20261227180003 +0900" stop="20261227180500 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">ニュース</title>
-    <sub-title lang="ja">2026年12月27日午後06時00分</sub-title>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">定時・総合</category>
-    <episode-num system="nhk-id">r1-130-2026122771972</episode-num>
-  </programme>
-  <programme start="20261227180500 +0900" stop="20261227185000 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">ちきゅうラジオ　みなさんどんな１年でした？「ちきゅうラジオ」的振り返り</title>
-    <desc lang="ja">▽６時台もクイズがもりだくさん！　生放送中、ＴＯＢＩさん、ローズさん、ニャーるどのユニークな発言や、笑ってしまうやり取りが、今年もたくさんありました。そんな名場面、迷場面をクイズで振り返ります！　皆さんもぜひ挑戦を！　▽後半は、この一年を振り返ります。リスナーの皆さんはどんな一年でしたか？　お便りテーマは、「２０２６年」。今年最後の放送、一緒に楽しみましょう！　▽ＳＮＳは、＃ちきゅうラジオ</desc>
-    <credits>
-      <actor role="出演">當間ローズ</actor>
-      <actor role="出演">レ・ロマネスクＴＯＢＩ</actor>
-      <actor role="出演">吉岡麻耶</actor>
-      <actor role="アナウンサー">中村慶子</actor>
-    </credits>
-    <category lang="ja">情報/ワイドショー</category>
-    <category lang="ja">暮らし・住まい</category>
-    <category lang="ja">バラエティ</category>
-    <category lang="ja">トークバラエティ</category>
-    <category lang="ja">趣味/教育</category>
-    <category lang="ja">音楽・美術・工芸</category>
-    <episode-num system="nhk-id">r1-130-2026122771973</episode-num>
-  </programme>
-  <programme start="20261227185000 +0900" stop="20261227190003 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">ニュース・気象情報・交通情報（関東甲信越）</title>
-    <sub-title lang="ja">2026年12月27日午後06時50分</sub-title>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">ローカル・地域</category>
-    <category lang="ja">定時・総合</category>
-    <episode-num system="nhk-id">r1-130-2026122771975</episode-num>
-  </programme>
-  <programme start="20261227190003 +0900" stop="20261227192000 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">ニュース　ＮＨＫきょうのニュース</title>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">定時・総合</category>
-    <episode-num system="nhk-id">r1-130-2026122771978</episode-num>
-  </programme>
-  <programme start="20261227192000 +0900" stop="20261227192500 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">ニュース・気象情報（関東・山梨）</title>
-    <sub-title lang="ja">2026年12月27日午後07時20分</sub-title>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">ローカル・地域</category>
-    <category lang="ja">定時・総合</category>
-    <episode-num system="nhk-id">r1-130-2026122771979</episode-num>
-  </programme>
-  <programme start="20261227192500 +0900" stop="20261227195500 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">新日曜名作座「異色忠臣蔵大傑作集」🈡（６）</title>
-    <sub-title lang="ja">「異色忠臣蔵大傑作集」 (6)</sub-title>
-    <desc lang="ja">【原作】諸田玲子，【脚色】田中攝，【演出】川口泰典，【出演】竹下景子，段田安則，【音楽】日高哲英</desc>
-    <credits>
-      <actor role="原作">諸田玲子</actor>
-      <actor role="脚色">田中攝</actor>
-      <actor role="音楽">日高哲英</actor>
-      <actor role="出演">竹下景子</actor>
-      <actor role="出演">段田安則</actor>
-      <actor role="演出">川口泰典</actor>
-    </credits>
-    <category lang="ja">ドラマ</category>
-    <category lang="ja">その他</category>
-    <episode-num system="nhk-id">r1-130-2026122771980</episode-num>
-  </programme>
-  <programme start="20261227195500 +0900" stop="20261227200003 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">気象情報・交通情報（関東甲信越）</title>
-    <sub-title lang="ja">2026年12月27日午後07時55分</sub-title>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">ローカル・地域</category>
-    <category lang="ja">定時・総合</category>
-    <episode-num system="nhk-id">r1-130-2026122771981</episode-num>
-  </programme>
-  <programme start="20261227200003 +0900" stop="20261227200500 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">ニュース</title>
-    <sub-title lang="ja">2026年12月27日午後08時00分</sub-title>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">定時・総合</category>
-    <episode-num system="nhk-id">r1-130-2026122771984</episode-num>
-  </programme>
-  <programme start="20261227200500 +0900" stop="20261227205500 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">らじらー！　サンデー　８時台　五百城茉央　愛宕心響（乃木坂４６）</title>
-    <desc lang="ja">◇『ここねんが全力ダッシュしてひとこと！！』学生時代、毎朝ギリギリで駅まで走っていたというここねんがダッシュのイメージでひとこと！何と言ってくれる！？◇『アンダーライブ＆６期生全国ツアー　アフタートーーーク！』先日行われたライブのこと、ここねんにいろいろと聞いてみよう！◇『こんな日曜日に何が起きる！？』みんなに投稿してもらった設定で、ここねんとらじらー！メンバーがある日曜日を演じます！　</desc>
-    <credits>
-      <actor role="出演">オズワルド</actor>
-      <actor role="出演">五百城茉央</actor>
-      <actor role="出演">愛宕心響</actor>
-      <actor role="出演">菅良太郎</actor>
-    </credits>
-    <category lang="ja">バラエティ</category>
-    <category lang="ja">トークバラエティ</category>
-    <category lang="ja">音楽バラエティ</category>
-    <category lang="ja">趣味/教育</category>
-    <category lang="ja">中学生・高校生</category>
-    <episode-num system="nhk-id">r1-130-2026122771985</episode-num>
-  </programme>
-  <programme start="20261227205500 +0900" stop="20261227210003 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">全国気象情報・全国交通情報</title>
-    <sub-title lang="ja">2026年12月27日午後08時55分</sub-title>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">定時・総合</category>
-    <episode-num system="nhk-id">r1-130-2026122771986</episode-num>
-  </programme>
-  <programme start="20261227210003 +0900" stop="20261227210500 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">ニュース</title>
-    <sub-title lang="ja">2026年12月27日午後09時00分</sub-title>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">定時・総合</category>
-    <episode-num system="nhk-id">r1-130-2026122771988</episode-num>
-  </programme>
-  <programme start="20261227210500 +0900" stop="20261227215500 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">らじらー！サンデー９時台　五百城茉央　愛宕心響　一ノ瀬美空（乃木坂４６）</title>
-    <desc lang="ja">◇『まお＆ここねんが、関西から失礼すんで～』京都から登場のまおちゃんとここねんが関西からみんなに届くように、関西弁で叫びます！◇『みーきゅんが今年最後に今年最高の笑顔でひとこと！』みくちゃんのひとこと、お聴き逃しなく！◇『来年は未年だから…菅さんをひつじみたいにふわふわにさせちゃおう！』未年の来年、年女のみくちゃん！菅さんのことをひつじみたいなふわふわな気持ちにさせることはできる！？</desc>
-    <credits>
-      <actor role="出演">オズワルド</actor>
-      <actor role="出演">五百城茉央</actor>
-      <actor role="出演">愛宕心響</actor>
-      <actor role="出演">一ノ瀬美空</actor>
-      <actor role="出演">菅良太郎</actor>
-    </credits>
-    <category lang="ja">バラエティ</category>
-    <category lang="ja">トークバラエティ</category>
-    <category lang="ja">音楽バラエティ</category>
-    <category lang="ja">趣味/教育</category>
-    <category lang="ja">中学生・高校生</category>
-    <episode-num system="nhk-id">r1-130-2026122771989</episode-num>
-  </programme>
-  <programme start="20261227215500 +0900" stop="20261227220003 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">ニュース・海上気象情報・交通情報（関東甲信越）</title>
-    <sub-title lang="ja">2026年12月27日午後09時55分</sub-title>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">ローカル・地域</category>
-    <category lang="ja">定時・総合</category>
-    <episode-num system="nhk-id">r1-130-2026122771990</episode-num>
-  </programme>
-  <programme start="20261227220003 +0900" stop="20261227220500 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">ニュース</title>
-    <sub-title lang="ja">2026年12月27日午後10時00分</sub-title>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">定時・総合</category>
-    <episode-num system="nhk-id">r1-130-2026122771992</episode-num>
-  </programme>
-  <programme start="20261227220500 +0900" stop="20261227225500 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">らじらー！　サンデー　１０時台　五百城茉央　一ノ瀬美空（乃木坂４６）</title>
-    <desc lang="ja">◇『まおちゃんの〇〇アワード２０２６！』盛りだくさんだった２０２６年のまおちゃんの「今年一番」を発表してもらいます！◇『今年最後の告白対決！』今年最後の対決企画は、今年最後の「告白」で対決！！より上手に告白をすることができるのは、みくちゃん、まおちゃん…どちら！◇『らじらー、来年もよろしくね！』まおちゃん、みくちゃんから、来年もよろしく！という思い、かわいく届けます！</desc>
-    <credits>
-      <actor role="出演">オズワルド</actor>
-      <actor role="出演">五百城茉央</actor>
-      <actor role="出演">一ノ瀬美空</actor>
-      <actor role="出演">菅良太郎</actor>
-    </credits>
-    <category lang="ja">バラエティ</category>
-    <category lang="ja">トークバラエティ</category>
-    <category lang="ja">音楽バラエティ</category>
-    <category lang="ja">趣味/教育</category>
-    <category lang="ja">中学生・高校生</category>
-    <episode-num system="nhk-id">r1-130-2026122771993</episode-num>
-  </programme>
-  <programme start="20261227225500 +0900" stop="20261227230003 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">ニュース・気象情報（関東甲信越）</title>
-    <sub-title lang="ja">2026年12月27日午後10時55分</sub-title>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">ローカル・地域</category>
-    <category lang="ja">定時・総合</category>
-    <episode-num system="nhk-id">r1-130-2026122771994</episode-num>
-  </programme>
-  <programme start="20261227230003 +0900" stop="20261227230500 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">ニュース</title>
-    <sub-title lang="ja">2026年12月27日午後11時00分</sub-title>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">定時・総合</category>
-    <episode-num system="nhk-id">r1-130-2026122771996</episode-num>
-  </programme>
-  <programme start="20261227230500 +0900" stop="20261228000003 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">ラジオ深夜便▽こころの荷おろし深夜便・前半</title>
-    <desc lang="ja">▽こころの荷おろし深夜便・前半　▽天気概況・明日の日の出</desc>
-    <credits>
-      <actor role="アンカー">山下信</actor>
-      <actor role="出演">田中ウルヴェ京</actor>
-    </credits>
-    <category lang="ja">バラエティ</category>
-    <category lang="ja">トークバラエティ</category>
-    <category lang="ja">音楽</category>
-    <category lang="ja">その他</category>
-    <category lang="ja">ドキュメンタリー/教養</category>
-    <category lang="ja">カルチャー・伝統文化</category>
-    <episode-num system="nhk-id">r1-130-2026122771997</episode-num>
-  </programme>
-  <programme start="20261228000003 +0900" stop="20261228001000 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">ニュース</title>
-    <sub-title lang="ja">2026年12月28日午前00時00分</sub-title>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">定時・総合</category>
-    <episode-num system="nhk-id">r1-130-2026122872060</episode-num>
-  </programme>
-  <programme start="20261228001000 +0900" stop="20261228010003 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">ラジオ深夜便▽こころの荷おろし深夜便・後半</title>
-    <desc lang="ja">▽こころの荷おろし深夜便・後半　▽天気概況・世界の天気と予想気温</desc>
-    <credits>
-      <actor role="アンカー">山下信</actor>
-      <actor role="出演">田中ウルヴェ京</actor>
-    </credits>
-    <category lang="ja">バラエティ</category>
-    <category lang="ja">トークバラエティ</category>
-    <category lang="ja">音楽</category>
-    <category lang="ja">その他</category>
-    <category lang="ja">ドキュメンタリー/教養</category>
-    <category lang="ja">カルチャー・伝統文化</category>
-    <episode-num system="nhk-id">r1-130-2026122872061</episode-num>
-  </programme>
-  <programme start="20261228010003 +0900" stop="20261228010500 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">ニュース</title>
-    <sub-title lang="ja">2026年12月28日午前01時00分</sub-title>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">定時・総合</category>
-    <episode-num system="nhk-id">r1-130-2026122872063</episode-num>
-  </programme>
-  <programme start="20261228010500 +0900" stop="20261228020003 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">ラジオ深夜便▽ラジオ文芸館</title>
-    <desc lang="ja">▽ラジオ文芸館　吉村昭「熊撃ち」より「第五話　幸太郎」　▽深夜便のうた・天気概況</desc>
-    <credits>
-      <actor role="アンカー">山下信</actor>
-      <actor role="朗読">大木浩司</actor>
-    </credits>
-    <category lang="ja">バラエティ</category>
-    <category lang="ja">トークバラエティ</category>
-    <category lang="ja">音楽</category>
-    <category lang="ja">その他</category>
-    <category lang="ja">ドキュメンタリー/教養</category>
-    <category lang="ja">カルチャー・伝統文化</category>
-    <episode-num system="nhk-id">r1-130-2026122872064</episode-num>
-  </programme>
-  <programme start="20261228020003 +0900" stop="20261228020500 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">ニュース</title>
-    <sub-title lang="ja">2026年12月28日午前02時00分</sub-title>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">定時・総合</category>
-    <episode-num system="nhk-id">r1-130-2026122872065</episode-num>
-  </programme>
-  <programme start="20261228020500 +0900" stop="20261228030003 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">ラジオ深夜便▽ロマンチックコンサート</title>
-    <desc lang="ja">▽ロマンチックコンサート　「リラックス・サウンズ～チャールズ・チャップリン作品集」　▽天気概況</desc>
-    <credits>
-      <actor role="アンカー">山下信</actor>
-    </credits>
-    <category lang="ja">バラエティ</category>
-    <category lang="ja">トークバラエティ</category>
-    <category lang="ja">音楽</category>
-    <category lang="ja">その他</category>
-    <category lang="ja">ドキュメンタリー/教養</category>
-    <category lang="ja">カルチャー・伝統文化</category>
-    <episode-num system="nhk-id">r1-130-2026122872066</episode-num>
-  </programme>
-  <programme start="20261228030003 +0900" stop="20261228030500 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">ニュース</title>
-    <sub-title lang="ja">2026年12月28日午前03時00分</sub-title>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">定時・総合</category>
-    <episode-num system="nhk-id">r1-130-2026122872067</episode-num>
-  </programme>
-  <programme start="20261228030500 +0900" stop="20261228040003 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">ラジオ深夜便▽にっぽんの歌こころの歌</title>
-    <desc lang="ja">▽にっぽんの歌こころの歌　「作家でつづる流行歌～遠藤実作品集Ｐａｒｔ２」　▽天気概況・各地の天気と予想気温</desc>
-    <credits>
-      <actor role="アンカー">山下信</actor>
-    </credits>
-    <category lang="ja">バラエティ</category>
-    <category lang="ja">トークバラエティ</category>
-    <category lang="ja">音楽</category>
-    <category lang="ja">その他</category>
-    <category lang="ja">ドキュメンタリー/教養</category>
-    <category lang="ja">カルチャー・伝統文化</category>
-    <episode-num system="nhk-id">r1-130-2026122872068</episode-num>
-  </programme>
-  <programme start="20261228040003 +0900" stop="20261228040500 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">ニュース</title>
-    <sub-title lang="ja">2026年12月28日午前04時00分</sub-title>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">定時・総合</category>
-    <episode-num system="nhk-id">r1-130-2026122872069</episode-num>
-  </programme>
-  <programme start="20261228040500 +0900" stop="20261228050003 +0900" channel="NHKAM.Tokyo.jp">
-    <title lang="ja">ラジオ深夜便▽絶望名言</title>
-    <desc lang="ja">▽絶望名言　「フランソワーズ・サガン」　文学紹介者　頭木弘樹　▽誕生日の花・番組予告</desc>
-    <credits>
-      <actor role="アンカー">山下信</actor>
-      <actor role="出演">頭木弘樹</actor>
-      <actor role="きき手">川野一宇</actor>
-    </credits>
-    <category lang="ja">バラエティ</category>
-    <category lang="ja">トークバラエティ</category>
-    <category lang="ja">音楽</category>
-    <category lang="ja">その他</category>
-    <category lang="ja">ドキュメンタリー/教養</category>
-    <category lang="ja">カルチャー・伝統文化</category>
-    <episode-num system="nhk-id">r1-130-2026122872070</episode-num>
-  </programme>
   <programme start="20261228050003 +0900" stop="20261228055500 +0900" channel="NHKAM.Tokyo.jp">
     <title lang="ja">マイあさ！５時台ニュース・気象情報／たより：北海道・千葉／健康ライフ／何の日</title>
     <sub-title lang="ja">月曜5時台 ニュース・気象情報/たより:北海道・千葉/健康ライフ/何の日</sub-title>
@@ -5332,563 +4602,575 @@
     <category lang="ja">カルチャー・伝統文化</category>
     <episode-num system="nhk-id">r1-130-2027010373098</episode-num>
   </programme>
-  <programme start="20261227050003 +0900" stop="20261227053500 +0900" channel="NHKFM.Tokyo.jp">
-    <title lang="ja">リサイタル・パッシオ　篠崎史門（ティンパニ）</title>
-    <desc lang="ja">ティンパニ・デュオのための行進曲（フィリドール兄弟作曲）ティンパニのためのソナタ（ジョン・ベック）ティンパニは語り、そして呼びかける（池辺晋一郎）ティンパニ：篠崎史門　幼少よりバイオリンを始め父・篠崎史紀に師事、１８歳より打楽器を始め各地のプロオーケストラに出演。現在神奈川フィルハーモニー管弦楽団首席ティンパニ・打楽器奏者。共演：堀尾尚男　２０２６年１月１１日のアンコール</desc>
-    <credits>
-      <actor role="出演">篠崎史門</actor>
-      <actor role="出演">堀尾尚男</actor>
-      <actor role="司会">金子三勇士</actor>
-    </credits>
-    <category lang="ja">音楽</category>
-    <category lang="ja">クラシック・オペラ</category>
-    <category lang="ja">ライブ・コンサート</category>
-    <episode-num system="nhk-id">r3-130-2026122772011</episode-num>
-  </programme>
-  <programme start="20261227053500 +0900" stop="20261227054000 +0900" channel="NHKFM.Tokyo.jp">
-    <title lang="ja">音の風景「ご当地・音ぶらりー～広島編～」</title>
-    <sub-title lang="ja">「ご当地・音ぶらりー〜広島編〜」</sub-title>
-    <desc lang="ja">【初回放送】２０２６年１２月２１日【語り】後藤佑太郎　▽過去に放送したライブラリーから都道府県ごとの音をぎゅっと集めてお届けするシリーズ。今回旅するのは広島県。１９８９年放送の釣り人目当てに船でやってくるラーメン屋さん。２０１４年放送の「瀬戸内アマモの石風呂」より日本の古式サウナを楽しむ人々を。２００８年放送の「広島市民球場・最後の公式戦」から別れを惜しむファンの様子をお届けします。</desc>
-    <credits>
-      <actor role="語り">後藤佑太郎</actor>
-    </credits>
-    <category lang="ja">ドキュメンタリー/教養</category>
-    <category lang="ja">ドキュメンタリー全般</category>
-    <episode-num system="nhk-id">r3-130-2026122772012</episode-num>
-  </programme>
-  <programme start="20261227054000 +0900" stop="20261227055000 +0900" channel="NHKFM.Tokyo.jp">
-    <title lang="ja">名曲スケッチ「春の声」</title>
-    <sub-title lang="ja">「春の声」「ラデツキー行進曲」</sub-title>
-    <desc lang="ja">尾高忠明，黒岩英臣</desc>
-    <credits>
-      <actor>尾高忠明</actor>
-      <actor>黒岩英臣</actor>
-    </credits>
-    <category lang="ja">音楽</category>
-    <category lang="ja">クラシック・オペラ</category>
-    <episode-num system="nhk-id">r3-130-2026122772013</episode-num>
-  </programme>
-  <programme start="20261227055000 +0900" stop="20261227055500 +0900" channel="NHKFM.Tokyo.jp">
-    <title lang="ja">みんなのうた「アルプスの谷間」／「ペチカ」</title>
-    <desc lang="ja">「アルプスの谷間」（１９６４年）作詞：矢沢保、スイス民謡、編曲：小林秀雄、うた：西六郷少年少女合唱団／「ペチカ」（１９６５年）作詞：北原白秋、作曲：山田耕筰、編曲：小林秀雄、うた：東京放送児童合唱団</desc>
-    <category lang="ja">音楽</category>
-    <category lang="ja">国内ロック・ポップス</category>
-    <category lang="ja">童謡・キッズ</category>
-    <category lang="ja">バラエティ</category>
-    <category lang="ja">音楽バラエティ</category>
-    <episode-num system="nhk-id">r3-130-2026122772014</episode-num>
-  </programme>
-  <programme start="20261227055500 +0900" stop="20261227060003 +0900" channel="NHKFM.Tokyo.jp">
-    <title lang="ja">気象情報（関東甲信越）</title>
-    <sub-title lang="ja">2026年12月27日午前05時55分</sub-title>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">ローカル・地域</category>
-    <category lang="ja">定時・総合</category>
-    <episode-num system="nhk-id">r3-130-2026122771912</episode-num>
-  </programme>
-  <programme start="20261227060003 +0900" stop="20261227065000 +0900" channel="NHKFM.Tokyo.jp">
-    <title lang="ja">古家正亨のＰＯＰ★Ａ　１２月２０日　ＤＡＲＡさんが登場！</title>
-    <desc lang="ja">今週のゲストは、長年にわたりＫ－ＰＯＰシーンをリードしてきたカリスマグループ２ＮＥ１のメンバーでソロアーティストとしても活躍中のＤＡＲＡさんが初登場！２０２６年も締めくくりということで、ＤＡＲＡさん自身の今年のトピックスをピックアップ。また、番組恒例の音楽企画では３つのテーマで選曲をしていただきました！ほかにも、これからの活動、プライベートのお話など盛り沢山の５０分！どうぞお楽しみに！</desc>
-    <credits>
-      <actor role="司会">古家正亨</actor>
-      <actor role="ゲスト">ＤＡＲＡ（ｆｒｏｍ　２ＮＥ１）</actor>
-    </credits>
-    <category lang="ja">音楽</category>
-    <category lang="ja">海外ロック・ポップス</category>
-    <episode-num system="nhk-id">r3-130-2026122772016</episode-num>
-  </programme>
-  <programme start="20261227065000 +0900" stop="20261227065500 +0900" channel="NHKFM.Tokyo.jp">
-    <title lang="ja">みんなのうた「Ｋ２」／「願いの風と珊瑚礁」</title>
-    <desc lang="ja">「Ｋ２」うた：水曜日のカンパネラ。誰もが知るエベレストの陰でひっそりそびえる“世界第２位の山Ｋ２”の悲哀と誇りをユーモラスに歌う。／「願いの風と珊瑚礁」うた：高橋優。前向きなメッセージを歌い続けてきた高橋が、「願い」に思いを込め表現力豊かに歌いあげる。冬の日に、心温まる１曲をお届けする。</desc>
-    <category lang="ja">音楽</category>
-    <category lang="ja">国内ロック・ポップス</category>
-    <category lang="ja">童謡・キッズ</category>
-    <category lang="ja">バラエティ</category>
-    <category lang="ja">音楽バラエティ</category>
-    <episode-num system="nhk-id">r3-130-2026122772017</episode-num>
-  </programme>
-  <programme start="20261227065500 +0900" stop="20261227070003 +0900" channel="NHKFM.Tokyo.jp">
-    <title lang="ja">気象情報・交通情報（関東甲信越）</title>
-    <sub-title lang="ja">2026年12月27日午前06時55分</sub-title>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">ローカル・地域</category>
-    <category lang="ja">定時・総合</category>
-    <episode-num system="nhk-id">r3-130-2026122771918</episode-num>
-  </programme>
-  <programme start="20261227070003 +0900" stop="20261227071500 +0900" channel="NHKFM.Tokyo.jp">
-    <title lang="ja">マイあさ！▽ＮＨＫけさのニュース</title>
+  <programme start="20270103050003 +0900" stop="20270103050500 +0900" channel="NHKAM.Tokyo.jp">
+    <title lang="ja">ニュース</title>
+    <sub-title lang="ja">2027年01月03日午前05時00分</sub-title>
     <category lang="ja">ニュース/報道</category>
     <category lang="ja">定時・総合</category>
-    <category lang="ja">ドキュメンタリー/教養</category>
-    <category lang="ja">社会・時事</category>
-    <category lang="ja">情報/ワイドショー</category>
-    <category lang="ja">健康・医療</category>
-    <episode-num system="nhk-id">r3-130-2026122771920</episode-num>
+    <episode-num system="nhk-id">r1-130-2027010373101</episode-num>
   </programme>
-  <programme start="20261227071500 +0900" stop="20261227072000 +0900" channel="NHKFM.Tokyo.jp">
-    <title lang="ja">ニュース・気象情報（関東甲信越）</title>
-    <sub-title lang="ja">2026年12月27日午前07時15分</sub-title>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">ローカル・地域</category>
-    <category lang="ja">定時・総合</category>
-    <episode-num system="nhk-id">r3-130-2026122771921</episode-num>
-  </programme>
-  <programme start="20261227072000 +0900" stop="20261227081000 +0900" channel="NHKFM.Tokyo.jp">
-    <title lang="ja">ビバ！合唱　選　ハレルヤコーラスを聴こう</title>
-    <desc lang="ja">戸﨑文葉</desc>
-    <credits>
-      <actor>戸﨑文葉</actor>
-    </credits>
-    <category lang="ja">音楽</category>
-    <category lang="ja">クラシック・オペラ</category>
-    <category lang="ja">民族音楽・ワールドミュージック</category>
-    <category lang="ja">趣味/教育</category>
-    <category lang="ja">音楽・美術・工芸</category>
-    <episode-num system="nhk-id">r3-130-2026122772019</episode-num>
-  </programme>
-  <programme start="20261227081000 +0900" stop="20261227090003 +0900" channel="NHKFM.Tokyo.jp">
-    <title lang="ja">現代の音楽　最近の公演から　アンサンブル・ノマド第８８回定期演奏会（２）</title>
-    <desc lang="ja">白石美雪，アンサンブル・ノマド</desc>
-    <credits>
-      <actor role="出演">白石美雪</actor>
-      <actor role="演奏">アンサンブル・ノマド</actor>
-    </credits>
-    <category lang="ja">音楽</category>
-    <category lang="ja">クラシック・オペラ</category>
-    <episode-num system="nhk-id">r3-130-2026122772020</episode-num>
-  </programme>
-  <programme start="20261227090003 +0900" stop="20261227105500 +0900" channel="NHKFM.Tokyo.jp">
-    <title lang="ja">名演奏ライブラリー　チェロの可能性を求めて　ヨーヨー・マ</title>
-    <credits>
-      <presenter>満津岡信育</presenter>
-    </credits>
-    <category lang="ja">その他</category>
-    <category lang="ja">音楽</category>
-    <category lang="ja">クラシック・オペラ</category>
-    <episode-num system="nhk-id">r3-130-2026122772022</episode-num>
-  </programme>
-  <programme start="20261227105500 +0900" stop="20261227110003 +0900" channel="NHKFM.Tokyo.jp">
-    <title lang="ja">みんなのうた「ちちんぷいぷいケロケロりん」／「サマルカンドの猫の耳」</title>
-    <desc lang="ja">「ちちんぷいぷいケロケロりん」うた：どこでもジャンボリー！誰かを思う気持ちの暖かさを、明るいリズムにのせて歌いあげる。／「サマルカンドの猫の耳」うた：ヒカシュー、シルクロードの要衝として栄えたウズベキスタンの古都サマルカンド。悠久の時を生きる猫を主人公に、異国の風景と時を超える記憶を描き出す。</desc>
-    <category lang="ja">音楽</category>
-    <category lang="ja">国内ロック・ポップス</category>
-    <category lang="ja">童謡・キッズ</category>
-    <category lang="ja">バラエティ</category>
-    <category lang="ja">音楽バラエティ</category>
-    <episode-num system="nhk-id">r3-130-2026122772023</episode-num>
-  </programme>
-  <programme start="20261227110003 +0900" stop="20261227115000 +0900" channel="NHKFM.Tokyo.jp">
-    <title lang="ja">伊集院光の百年ラヂオ　昭和３８年放送・第１４回紅白歌合戦</title>
-    <desc lang="ja">今回は、昭和３８年の【第１４回紅白歌合戦】をお送りします！テレビの放送としては史上最高の視聴率を記録！大盛り上がりのステージを、かいつまんでチョット聴き！　▽弘田三枝子、田辺靖雄、北島三郎、坂本九、梓みちよ、三波春夫、美空ひばり　▽白組司会：宮田輝アナウンサー、紅組司会：江利チエミ　▼ご意見・ご感想は番組ホームページか：らお送り下さい！出演：伊集院光、大谷舞風</desc>
-    <credits>
-      <actor role="司会">伊集院光</actor>
-      <actor role="アナウンサー">大谷舞風</actor>
-    </credits>
-    <category lang="ja">その他</category>
-    <episode-num system="nhk-id">r3-130-2026122772025</episode-num>
-  </programme>
-  <programme start="20261227115000 +0900" stop="20261227120003 +0900" channel="NHKFM.Tokyo.jp">
-    <title lang="ja">気象情報・交通情報（関東甲信越）</title>
-    <sub-title lang="ja">2026年12月27日午前11時50分</sub-title>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">定時・総合</category>
-    <episode-num system="nhk-id">r3-130-2026122772026</episode-num>
-  </programme>
-  <programme start="20261227120003 +0900" stop="20261227121000 +0900" channel="NHKFM.Tokyo.jp">
-    <title lang="ja">ニュース　正午のＮＨＫニュース</title>
-    <desc lang="ja">▽最新のニュースは「らじる★らじる」やポッドキャスト「ＮＨＫラジオニュース」からもお聴きいただけます</desc>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">定時・総合</category>
-    <episode-num system="nhk-id">r3-130-2026122771946</episode-num>
-  </programme>
-  <programme start="20261227121000 +0900" stop="20261227121500 +0900" channel="NHKFM.Tokyo.jp">
-    <title lang="ja">ニュース（関東甲信越）</title>
-    <sub-title lang="ja">2026年12月27日午後00時10分</sub-title>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">ローカル・地域</category>
-    <category lang="ja">定時・総合</category>
-    <episode-num system="nhk-id">r3-130-2026122771947</episode-num>
-  </programme>
-  <programme start="20261227121500 +0900" stop="20261227130003 +0900" channel="NHKFM.Tokyo.jp">
-    <title lang="ja">名曲ヒットパレード「＃２　１９８１年」</title>
-    <desc lang="ja">誰の記憶にも刻まれた音楽、耳にしただけで当時の思い出がよみがえる歌があります。一時の時間旅行にいざなう、それが「名曲ヒットパレード」です。今回は１９８１年のヒットナンバーをご紹介します。</desc>
+  <programme start="20270103050500 +0900" stop="20270103055500 +0900" channel="NHKAM.Tokyo.jp">
+    <title lang="ja">名曲ヒットパレード「＃２０　１９９９年」</title>
+    <desc lang="ja">誰の記憶にも刻まれた音楽、耳にしただけで当時の思い出がよみがえる歌があります。一時の時間旅行にいざなう、それが「名曲ヒットパレード」です。今回は１９９９年のヒットナンバーをご紹介します。</desc>
     <credits>
       <actor role="アナウンサー">江崎史恵</actor>
     </credits>
     <category lang="ja">音楽</category>
     <category lang="ja">国内ロック・ポップス</category>
-    <episode-num system="nhk-id">r3-130-2026122772031</episode-num>
+    <episode-num system="nhk-id">r1-130-2027010373102</episode-num>
   </programme>
-  <programme start="20261227130003 +0900" stop="20261227135000 +0900" channel="NHKFM.Tokyo.jp">
-    <title lang="ja">ＴＨＥ　ＡＬＦＥＥ　終わらない夢“ＴＨＥ　ＡＬＦＥＥ　喫茶室”</title>
-    <desc lang="ja">　</desc>
-    <credits>
-      <actor role="出演">高見沢俊彦</actor>
-      <actor role="出演">桜井賢</actor>
-    </credits>
-    <category lang="ja">その他</category>
-    <episode-num system="nhk-id">r3-130-2026122772033</episode-num>
-  </programme>
-  <programme start="20261227135000 +0900" stop="20261227135500 +0900" channel="NHKFM.Tokyo.jp">
-    <title lang="ja">音の風景「ご当地・音ぶらりー～広島編～」</title>
-    <sub-title lang="ja">「ご当地・音ぶらりー〜広島編〜」</sub-title>
-    <desc lang="ja">【初回放送】２０２６年１２月２１日【語り】後藤佑太郎　▽過去に放送したライブラリーから都道府県ごとの音をぎゅっと集めてお届けするシリーズ。今回旅するのは広島県。１９８９年放送の釣り人目当てに船でやってくるラーメン屋さん。２０１４年放送の「瀬戸内アマモの石風呂」より日本の古式サウナを楽しむ人々を。２００８年放送の「広島市民球場・最後の公式戦」から別れを惜しむファンの様子をお届けします。</desc>
-    <credits>
-      <actor role="語り">後藤佑太郎</actor>
-    </credits>
-    <category lang="ja">ドキュメンタリー/教養</category>
-    <category lang="ja">ドキュメンタリー全般</category>
-    <episode-num system="nhk-id">r3-130-2026122772034</episode-num>
-  </programme>
-  <programme start="20261227135500 +0900" stop="20261227140003 +0900" channel="NHKFM.Tokyo.jp">
-    <title lang="ja">みんなのうた「親知らず」／「こころ」</title>
-    <desc lang="ja">「親知らず」（２０１８年）作詞：関取　花、作曲：関取　花、うた：関取　花／「こころ」（２０１５年）作詞：真戸原直人、作曲：真戸原直人、うた：アンダーグラフ</desc>
-    <credits>
-      <actor role="出演">関取花</actor>
-      <actor role="出演">アンダーグラフ</actor>
-    </credits>
-    <category lang="ja">音楽</category>
-    <category lang="ja">国内ロック・ポップス</category>
-    <category lang="ja">童謡・キッズ</category>
-    <category lang="ja">バラエティ</category>
-    <category lang="ja">音楽バラエティ</category>
-    <episode-num system="nhk-id">r3-130-2026122772035</episode-num>
-  </programme>
-  <programme start="20261227140003 +0900" stop="20261227155000 +0900" channel="NHKFM.Tokyo.jp">
-    <title lang="ja">×（かける）クラシック　第３１２駅　クラシック×締め括り２０２６（４）</title>
-    <desc lang="ja">まもなく終点、終点、今年もご乗車いただきありがとうございました…ってことで、今年最後の放送は恒例の「今年の１曲　２０２６」を開催！！レッスンに励んだ１曲、コンサートで涙した１曲、ヘビロテした１曲など、皆さんの２０２６年を彩った「今年の１曲」を詰め合わせてお届けします！▽ＭＣ２人の今年の１曲もドドンと発表！▽「今週の○○節」は、シリアスなリードの一面を味わえる名曲▽「川柳」は月間最優秀賞が決定！</desc>
-    <credits>
-      <actor>上野耕平</actor>
-      <actor>市川紗椰</actor>
-    </credits>
-    <category lang="ja">音楽</category>
-    <category lang="ja">クラシック・オペラ</category>
-    <episode-num system="nhk-id">r3-130-2026122772037</episode-num>
-  </programme>
-  <programme start="20261227155000 +0900" stop="20261227155500 +0900" channel="NHKFM.Tokyo.jp">
-    <title lang="ja">音の風景「盛岡の台所　神子田朝市～岩手～」</title>
-    <sub-title lang="ja">「盛岡の台所 神子田朝市〜岩手〜」</sub-title>
-    <desc lang="ja">【初回放送】２０１２年１月７日【語り】北郷三穂子　▽岩手県・盛岡の台所と言われる神子田（みこだ）朝市。地元産の食材が所狭しと並び、朝早くから元気な声が響きます。年間３００日も開かれる朝市の活気あふれる風景です。</desc>
-    <credits>
-      <actor role="語り">北郷三穂子</actor>
-    </credits>
-    <category lang="ja">ドキュメンタリー/教養</category>
-    <category lang="ja">ドキュメンタリー全般</category>
-    <episode-num system="nhk-id">r3-130-2026122772038</episode-num>
-  </programme>
-  <programme start="20261227155500 +0900" stop="20261227160003 +0900" channel="NHKFM.Tokyo.jp">
-    <title lang="ja">みんなのうた「Ｋ２」／「願いの風と珊瑚礁」</title>
-    <desc lang="ja">「Ｋ２」うた：水曜日のカンパネラ。誰もが知るエベレストの陰でひっそりそびえる“世界第２位の山Ｋ２”の悲哀と誇りをユーモラスに歌う。／「願いの風と珊瑚礁」うた：高橋優。前向きなメッセージを歌い続けてきた高橋が、「願い」に思いを込め表現力豊かに歌いあげる。冬の日に、心温まる１曲をお届けする。</desc>
-    <category lang="ja">音楽</category>
-    <category lang="ja">国内ロック・ポップス</category>
-    <category lang="ja">童謡・キッズ</category>
-    <category lang="ja">バラエティ</category>
-    <category lang="ja">音楽バラエティ</category>
-    <episode-num system="nhk-id">r3-130-2026122772039</episode-num>
-  </programme>
-  <programme start="20261227160003 +0900" stop="20261227165000 +0900" channel="NHKFM.Tokyo.jp">
-    <title lang="ja">伊藤政則のバンド・ラウンジ　‐５‐「ボーカル編」</title>
-    <desc lang="ja">【ＤＪ】伊藤政則</desc>
-    <credits>
-      <actor role="ＤＪ">伊藤政則</actor>
-    </credits>
-    <category lang="ja">音楽</category>
-    <category lang="ja">海外ロック・ポップス</category>
-    <episode-num system="nhk-id">r3-130-2026122772041</episode-num>
-  </programme>
-  <programme start="20261227165000 +0900" stop="20261227165500 +0900" channel="NHKFM.Tokyo.jp">
-    <title lang="ja">音の風景「ご当地・音ぶらりー～広島編～」</title>
-    <sub-title lang="ja">「ご当地・音ぶらりー〜広島編〜」</sub-title>
-    <desc lang="ja">【初回放送】２０２６年１２月２１日【語り】後藤佑太郎　▽過去に放送したライブラリーから都道府県ごとの音をぎゅっと集めてお届けするシリーズ。今回旅するのは広島県。１９８９年放送の釣り人目当てに船でやってくるラーメン屋さん。２０１４年放送の「瀬戸内アマモの石風呂」より日本の古式サウナを楽しむ人々を。２００８年放送の「広島市民球場・最後の公式戦」から別れを惜しむファンの様子をお届けします。</desc>
-    <credits>
-      <actor role="語り">後藤佑太郎</actor>
-    </credits>
-    <category lang="ja">ドキュメンタリー/教養</category>
-    <category lang="ja">ドキュメンタリー全般</category>
-    <episode-num system="nhk-id">r3-130-2026122772042</episode-num>
-  </programme>
-  <programme start="20261227165500 +0900" stop="20261227170003 +0900" channel="NHKFM.Tokyo.jp">
-    <title lang="ja">みんなのうた「ちちんぷいぷいケロケロりん」／「サマルカンドの猫の耳」</title>
-    <desc lang="ja">「ちちんぷいぷいケロケロりん」うた：どこでもジャンボリー！誰かを思う気持ちの暖かさを、明るいリズムにのせて歌いあげる。／「サマルカンドの猫の耳」うた：ヒカシュー、シルクロードの要衝として栄えたウズベキスタンの古都サマルカンド。悠久の時を生きる猫を主人公に、異国の風景と時を超える記憶を描き出す。</desc>
-    <category lang="ja">音楽</category>
-    <category lang="ja">国内ロック・ポップス</category>
-    <category lang="ja">童謡・キッズ</category>
-    <category lang="ja">バラエティ</category>
-    <category lang="ja">音楽バラエティ</category>
-    <episode-num system="nhk-id">r3-130-2026122772043</episode-num>
-  </programme>
-  <programme start="20261227170003 +0900" stop="20261227180003 +0900" channel="NHKFM.Tokyo.jp">
-    <title lang="ja">ＭＩＳＩＡ　星空のラジオ　～Ｓｕｎｄａｙ　Ｓｕｎｓｅｔ～　選　＃２０４</title>
-    <sub-title lang="ja">#204 2026年12月6日放送</sub-title>
-    <desc lang="ja">　</desc>
-    <credits>
-      <actor role="司会">ＭＩＳＩＡ</actor>
-    </credits>
-    <category lang="ja">音楽</category>
-    <category lang="ja">国内ロック・ポップス</category>
-    <category lang="ja">民族音楽・ワールドミュージック</category>
-    <category lang="ja">海外ロック・ポップス</category>
-    <episode-num system="nhk-id">r3-130-2026122772045</episode-num>
-  </programme>
-  <programme start="20261227180003 +0900" stop="20261227185000 +0900" channel="NHKFM.Tokyo.jp">
-    <title lang="ja">サカナクション・山口一郎～Ｎｉｇｈｔ　Ｆｉｓｈｉｎｇ　Ｒａｄｉｏ～</title>
-    <sub-title lang="ja">〜Night Fishing Radio〜</sub-title>
-    <desc lang="ja">毎回一枚の名盤を取り上げる「その時名盤は生まれた」今回は２００２年発表、くるりの「ＴＨＥ　ＷＯＲＬＤ　ＩＳ　ＭＩＮＥ」を特集。初の海外録音で生まれた、エレクトロニカ、フォーク、カントリー、ロック、民族音楽などが混然一体となった、まさにくるりオリジナルとしか言えない傑作の魅力を伝えます。【リポーター】石橋肯己　番組後半ではＤＪで音楽ライターの佐藤吉春さんが、最高のダンスミュージックを紹介します。</desc>
-    <credits>
-      <actor role="出演">山口一郎</actor>
-      <actor role="出演">佐藤吉春</actor>
-      <actor role="リポーター">石橋肯己</actor>
-    </credits>
-    <category lang="ja">音楽</category>
-    <category lang="ja">国内ロック・ポップス</category>
-    <category lang="ja">海外ロック・ポップス</category>
-    <episode-num system="nhk-id">r3-130-2026122772047</episode-num>
-  </programme>
-  <programme start="20261227185000 +0900" stop="20261227190003 +0900" channel="NHKFM.Tokyo.jp">
-    <title lang="ja">ニュース・気象情報・交通情報（関東甲信越）</title>
-    <sub-title lang="ja">2026年12月27日午後06時50分</sub-title>
+  <programme start="20270103055500 +0900" stop="20270103060003 +0900" channel="NHKAM.Tokyo.jp">
+    <title lang="ja">気象情報（関東甲信越）</title>
+    <sub-title lang="ja">2027年01月03日午前05時55分</sub-title>
     <category lang="ja">ニュース/報道</category>
     <category lang="ja">ローカル・地域</category>
     <category lang="ja">定時・総合</category>
-    <episode-num system="nhk-id">r3-130-2026122771975</episode-num>
+    <episode-num system="nhk-id">r1-130-2027010373103</episode-num>
   </programme>
-  <programme start="20261227190003 +0900" stop="20261227192000 +0900" channel="NHKFM.Tokyo.jp">
+  <programme start="20270103060003 +0900" stop="20270103060500 +0900" channel="NHKAM.Tokyo.jp">
+    <title lang="ja">ニュース</title>
+    <sub-title lang="ja">2027年01月03日午前06時00分</sub-title>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">定時・総合</category>
+    <episode-num system="nhk-id">r1-130-2027010373105</episode-num>
+  </programme>
+  <programme start="20270103060500 +0900" stop="20270103061500 +0900" channel="NHKAM.Tokyo.jp">
+    <title lang="ja">ミルクボーイのそれオカンに言うといて！　１０ミニッツ</title>
+    <desc lang="ja">ＮＨＫ－ＡＭで毎週土曜日午後８時５分から放送している「ミルクボーイのそれオカンに言うといて！」。毎回様々なジャンルで活躍する専門家をお招きし、ミルクボーイが“狭くて深～い”世界を掘り下げて、オカンにちょっとだけ言ってあげたいことを見つけるトーク番組です。今回は以前放送した「南米の不思議な魚『デンキウナギ』を研究する話」「皮膚から出てくる『体の匂い』を研究する話」を再編集。うんちく満載の１０分です。</desc>
+    <credits>
+      <actor role="出演">ミルクボーイ</actor>
+      <actor role="出演">一柳亜矢子</actor>
+      <actor role="ゲスト">飯田敦夫</actor>
+      <actor role="ゲスト">関根嘉香</actor>
+    </credits>
+    <category lang="ja">バラエティ</category>
+    <category lang="ja">トークバラエティ</category>
+    <category lang="ja">ドキュメンタリー/教養</category>
+    <category lang="ja">自然・動物・環境</category>
+    <category lang="ja">宇宙・科学・医学</category>
+    <episode-num system="nhk-id">r1-130-2027010373106</episode-num>
+  </programme>
+  <programme start="20270103061500 +0900" stop="20270103062500 +0900" channel="NHKAM.Tokyo.jp">
+    <title lang="ja">らじるの時間　～年末年始もＮＨＫラジオ～　２０２７年始編</title>
+    <sub-title lang="ja">〜年末年始もNHKラジオ〜 2027年始編</sub-title>
+    <desc lang="ja">ＮＨＫラジオでお送りする番組の聴きどころをご紹介。今回は、年始に放送する番組についてです。ご案内・礒野佑子アナウンサー</desc>
+    <credits>
+      <actor role="アナウンサー">礒野佑子</actor>
+    </credits>
+    <category lang="ja">その他</category>
+    <episode-num system="nhk-id">r1-130-2027010373107</episode-num>
+  </programme>
+  <programme start="20270103062500 +0900" stop="20270103063000 +0900" channel="NHKAM.Tokyo.jp">
+    <title lang="ja">ニュース・気象情報・交通情報（関東甲信越）</title>
+    <sub-title lang="ja">2027年01月03日午前06時25分</sub-title>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">ローカル・地域</category>
+    <category lang="ja">定時・総合</category>
+    <episode-num system="nhk-id">r1-130-2027010373108</episode-num>
+  </programme>
+  <programme start="20270103063000 +0900" stop="20270103064000 +0900" channel="NHKAM.Tokyo.jp">
+    <title lang="ja">ラジオ体操</title>
+    <sub-title lang="ja">日曜日</sub-title>
+    <desc lang="ja">おなじみの「ラジオ体操の歌」に続いて、「ラジオ体操第１」「ラジオ体操第２」をお送りします。</desc>
+    <credits>
+      <actor role="出演">岡本美佳</actor>
+      <actor role="出演">細貝柊</actor>
+    </credits>
+    <category lang="ja">スポーツ</category>
+    <category lang="ja">その他</category>
+    <category lang="ja">趣味/教育</category>
+    <category lang="ja">情報/ワイドショー</category>
+    <category lang="ja">健康・医療</category>
+    <episode-num system="nhk-id">r1-130-2027010373109</episode-num>
+  </programme>
+  <programme start="20270103064000 +0900" stop="20270103065500 +0900" channel="NHKAM.Tokyo.jp">
+    <title lang="ja">音の風景セレクション～年末年始特集２０２６～「新春音さんぽ」</title>
+    <sub-title lang="ja">セレクション〜年末年始特集2026〜 「新春音さんぽ」</sub-title>
+    <desc lang="ja">【初回放送】２０２７年１月１日【語り】後藤佑太郎　▽音の風景セレクション２０２６「新春音さんぽ」。日本各地の新年の風景を過去に放送した中から３本セレクトしてお届けします。「鎌倉の年明け」「吉備津の三味線もちつき」「乙女の舞　チャッキラコ」。ゆく年に思いを馳（は）せ、くる年に希望を抱く・・・。厳かに、そして華やかに新しい年を迎えた日本の音風景をお楽しみください。</desc>
+    <credits>
+      <actor role="語り">後藤佑太郎</actor>
+    </credits>
+    <category lang="ja">ドキュメンタリー/教養</category>
+    <category lang="ja">ドキュメンタリー全般</category>
+    <episode-num system="nhk-id">r1-130-2027010373110</episode-num>
+  </programme>
+  <programme start="20270103065500 +0900" stop="20270103070003 +0900" channel="NHKAM.Tokyo.jp">
+    <title lang="ja">気象情報・交通情報（関東甲信越）</title>
+    <sub-title lang="ja">2027年01月03日午前06時55分</sub-title>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">ローカル・地域</category>
+    <category lang="ja">定時・総合</category>
+    <episode-num system="nhk-id">r1-130-2027010373111</episode-num>
+  </programme>
+  <programme start="20270103070003 +0900" stop="20270103071500 +0900" channel="NHKAM.Tokyo.jp">
+    <title lang="ja">ニュース</title>
+    <sub-title lang="ja">2027年01月03日午前07時00分</sub-title>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">定時・総合</category>
+    <episode-num system="nhk-id">r1-130-2027010373113</episode-num>
+  </programme>
+  <programme start="20270103071500 +0900" stop="20270103072000 +0900" channel="NHKAM.Tokyo.jp">
+    <title lang="ja">ニュース・気象情報（関東甲信越）</title>
+    <sub-title lang="ja">2027年01月03日午前07時15分</sub-title>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">ローカル・地域</category>
+    <category lang="ja">定時・総合</category>
+    <episode-num system="nhk-id">r1-130-2027010373114</episode-num>
+  </programme>
+  <programme start="20270103072000 +0900" stop="20270103074000 +0900" channel="NHKAM.Tokyo.jp">
+    <title lang="ja">もうすぐ！箱根駅伝</title>
+    <desc lang="ja">１月２日、３日に行われる第１０３回箱根駅伝。前回、大会新記録で３連覇を果たした青山学院大学は４連覇を達成できるのか。出雲駅伝と全日本大学駅伝を制した早稲田大学は、大学駅伝３冠を成し遂げるのか。優勝争いの行方を占うとともに、出場各校の戦力や注目選手を紹介します。エースが集う花の２区、勝負の鍵を握る山上りと山下り、シード権争いなど、２日間にわたる箱根駅伝をより深く楽しむための見どころをお伝えします。</desc>
+    <credits>
+      <actor role="出演">道谷眞平</actor>
+    </credits>
+    <category lang="ja">スポーツ</category>
+    <category lang="ja">その他</category>
+    <episode-num system="nhk-id">r1-130-2027010373115</episode-num>
+  </programme>
+  <programme start="20270103074000 +0900" stop="20270103115500 +0900" channel="NHKAM.Tokyo.jp">
+    <title lang="ja">第１０３回東京箱根間往復大学駅伝　復路</title>
+    <desc lang="ja">出雲、全日本、箱根と大学三冠を達成した大学はこれまで５校ありますが「２回目の大学三冠」はありません。今大会で早稲田大学がこの偉業に挑みます。「箱根駅伝４連覇」に挑むのは青山学院大学。原監督が退任を発表しており、どんな戦いを見せるか、注目を集めています。国学院大学は出雲、全日本とも２位に入りました。ここで雪辱を果たすことができるか。注目の箱根駅伝復路です。</desc>
+    <credits>
+      <actor role="ゲスト">和田正人</actor>
+      <actor role="解説">金哲彦</actor>
+      <actor role="アナウンサー">三瓶宏志</actor>
+    </credits>
+    <category lang="ja">スポーツ</category>
+    <category lang="ja">その他</category>
+    <episode-num system="nhk-id">r1-130-2027010373117</episode-num>
+  </programme>
+  <programme start="20270103115500 +0900" stop="20270103120003 +0900" channel="NHKAM.Tokyo.jp">
+    <title lang="ja">気象情報・交通情報（関東甲信越）</title>
+    <sub-title lang="ja">2027年01月03日午前11時55分</sub-title>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">定時・総合</category>
+    <episode-num system="nhk-id">r1-130-2027010373118</episode-num>
+  </programme>
+  <programme start="20270103120003 +0900" stop="20270103121000 +0900" channel="NHKAM.Tokyo.jp">
+    <title lang="ja">ニュース　正午のＮＨＫニュース</title>
+    <desc lang="ja">▽最新のニュースは「らじる★らじる」やポッドキャスト「ＮＨＫラジオニュース」からもお聴きいただけます</desc>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">定時・総合</category>
+    <episode-num system="nhk-id">r1-130-2027010373121</episode-num>
+  </programme>
+  <programme start="20270103121000 +0900" stop="20270103121500 +0900" channel="NHKAM.Tokyo.jp">
+    <title lang="ja">ニュース（関東甲信越）</title>
+    <sub-title lang="ja">2027年01月03日午後00時10分</sub-title>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">ローカル・地域</category>
+    <category lang="ja">定時・総合</category>
+    <episode-num system="nhk-id">r1-130-2027010373122</episode-num>
+  </programme>
+  <programme start="20270103121500 +0900" stop="20270103140003 +0900" channel="NHKAM.Tokyo.jp">
+    <title lang="ja">第１０３回東京箱根間往復大学駅伝　復路</title>
+    <desc lang="ja">出雲、全日本、箱根と大学三冠を達成した大学はこれまで５校ありますが「２回目の大学三冠」はありません。今大会で早稲田大学がこの偉業に挑みます。「箱根駅伝４連覇」に挑むのは青山学院大学。原監督が退任を発表しており、どんな戦いを見せるか、注目を集めています。国学院大学は出雲、全日本とも２位に入りました。ここで雪辱を果たすことができるか。注目の箱根駅伝復路です。［延伸のとき以降の番組に変更あり］</desc>
+    <credits>
+      <actor role="ゲスト">和田正人</actor>
+      <actor role="解説">金哲彦</actor>
+      <actor role="アナウンサー">三瓶宏志</actor>
+    </credits>
+    <category lang="ja">スポーツ</category>
+    <category lang="ja">その他</category>
+    <episode-num system="nhk-id">r1-130-2027010373123</episode-num>
+  </programme>
+  <programme start="20270103140003 +0900" stop="20270103140500 +0900" channel="NHKAM.Tokyo.jp">
+    <title lang="ja">ニュース</title>
+    <sub-title lang="ja">2027年01月03日午後02時00分</sub-title>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">定時・総合</category>
+    <episode-num system="nhk-id">r1-130-2027010373124</episode-num>
+  </programme>
+  <programme start="20270103140500 +0900" stop="20270103144000 +0900" channel="NHKAM.Tokyo.jp">
+    <title lang="ja">スポーツジョッキー</title>
+    <category lang="ja">スポーツ</category>
+    <category lang="ja">スポーツニュース</category>
+    <category lang="ja">その他</category>
+    <episode-num system="nhk-id">r1-130-2027010373125</episode-num>
+  </programme>
+  <programme start="20270103144000 +0900" stop="20270103145500 +0900" channel="NHKAM.Tokyo.jp">
+    <title lang="ja">音の風景セレクション～年末年始特集２０２６～「音の風景誕生の年」</title>
+    <sub-title lang="ja">セレクション〜年末年始特集2026〜 「音の風景誕生の年」</sub-title>
+    <desc lang="ja">【初回放送】２０２６年１２月３０日　【語り】後藤佑太郎　▽音の風景セレクション２０２６「音の風景誕生の年」。１９８５年（昭和６０年）に始まった「音の風景」。番組１年目に放送された中から選び抜いた「山中湖畔　野鳥の水浴び」「石垣島」「オホーツクの夏」「尾道の朝」「秋田杉」の５本です。昭和の風情・自然・営みを記録した「音の風景」の原点をお楽しみください。</desc>
+    <credits>
+      <actor role="語り">後藤佑太郎</actor>
+    </credits>
+    <category lang="ja">ドキュメンタリー/教養</category>
+    <category lang="ja">ドキュメンタリー全般</category>
+    <episode-num system="nhk-id">r1-130-2027010373126</episode-num>
+  </programme>
+  <programme start="20270103145500 +0900" stop="20270103150003 +0900" channel="NHKAM.Tokyo.jp">
+    <title lang="ja">気象情報・交通情報（関東甲信越）</title>
+    <sub-title lang="ja">2027年01月03日午後02時55分</sub-title>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">ローカル・地域</category>
+    <category lang="ja">定時・総合</category>
+    <episode-num system="nhk-id">r1-130-2027010373127</episode-num>
+  </programme>
+  <programme start="20270103150003 +0900" stop="20270103150500 +0900" channel="NHKAM.Tokyo.jp">
+    <title lang="ja">ニュース</title>
+    <sub-title lang="ja">2027年01月03日午後03時00分</sub-title>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">定時・総合</category>
+    <episode-num system="nhk-id">r1-130-2027010373129</episode-num>
+  </programme>
+  <programme start="20270103150500 +0900" stop="20270103155500 +0900" channel="NHKAM.Tokyo.jp">
+    <title lang="ja">ハッキヨイ！もっと大相撲　あけまして！２０２７年新春スペシャル</title>
+    <desc lang="ja">大相撲ファンにお届けする新春スペシャル！能町みね子さん、琴風さん、安治川親方を迎え、力のこもった技の応酬や注目のライバル対決など、２０２６年の名勝負を振り返ります。そして、２０２７年はどんな年になるのか。新年の大相撲の見どころを熱く語り合います。総合テレビ「午後ＬＩＶＥニュースーン」の人気コーナー「ＳＯＯＮ相撲部」とコラボ！新年の大相撲への期待やごひいきの力士への応援メッセージもお待ちしています。</desc>
+    <credits>
+      <actor>能町みね子</actor>
+      <actor>中山浩一</actor>
+      <actor>安治川竜児</actor>
+      <actor>髙木優吾</actor>
+    </credits>
+    <category lang="ja">スポーツ</category>
+    <category lang="ja">スポーツニュース</category>
+    <episode-num system="nhk-id">r1-130-2027010373130</episode-num>
+  </programme>
+  <programme start="20270103155500 +0900" stop="20270103160003 +0900" channel="NHKAM.Tokyo.jp">
+    <title lang="ja">全国気象情報・全国交通情報</title>
+    <sub-title lang="ja">2027年01月03日午後03時55分</sub-title>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">定時・総合</category>
+    <episode-num system="nhk-id">r1-130-2027010373131</episode-num>
+  </programme>
+  <programme start="20270103160003 +0900" stop="20270103160500 +0900" channel="NHKAM.Tokyo.jp">
+    <title lang="ja">ニュース</title>
+    <sub-title lang="ja">2027年01月03日午後04時00分</sub-title>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">定時・総合</category>
+    <episode-num system="nhk-id">r1-130-2027010373133</episode-num>
+  </programme>
+  <programme start="20270103160500 +0900" stop="20270103165500 +0900" channel="NHKAM.Tokyo.jp">
+    <title lang="ja">ハッキヨイ！もっと大相撲　あけまして！２０２７年新春スペシャル</title>
+    <desc lang="ja">大相撲ファンにお届けする新春スペシャル！能町みね子さん、琴風さん、安治川親方を迎え、力のこもった技の応酬や注目のライバル対決など、２０２６年の名勝負を振り返ります。そして、２０２７年はどんな年になるのか。新年の大相撲の見どころを熱く語り合います。総合テレビ「午後ＬＩＶＥニュースーン」の人気コーナー「ＳＯＯＮ相撲部」とコラボ！新年の大相撲への期待やごひいきの力士への応援メッセージもお待ちしています。</desc>
+    <credits>
+      <actor>能町みね子</actor>
+      <actor>中山浩一</actor>
+      <actor>安治川竜児</actor>
+      <actor>髙木優吾</actor>
+    </credits>
+    <category lang="ja">スポーツ</category>
+    <category lang="ja">スポーツニュース</category>
+    <episode-num system="nhk-id">r1-130-2027010373134</episode-num>
+  </programme>
+  <programme start="20270103165500 +0900" stop="20270103170003 +0900" channel="NHKAM.Tokyo.jp">
+    <title lang="ja">ニュース・交通情報（関東甲信越）</title>
+    <sub-title lang="ja">2027年01月03日午後04時55分</sub-title>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">ローカル・地域</category>
+    <category lang="ja">定時・総合</category>
+    <episode-num system="nhk-id">r1-130-2027010373135</episode-num>
+  </programme>
+  <programme start="20270103170003 +0900" stop="20270103170500 +0900" channel="NHKAM.Tokyo.jp">
+    <title lang="ja">ニュース</title>
+    <sub-title lang="ja">2027年01月03日午後05時00分</sub-title>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">定時・総合</category>
+    <episode-num system="nhk-id">r1-130-2027010373137</episode-num>
+  </programme>
+  <programme start="20270103170500 +0900" stop="20270103172500 +0900" channel="NHKAM.Tokyo.jp">
+    <title lang="ja">気象通報</title>
+    <sub-title lang="ja">2027年01月03日午後05時05分</sub-title>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">天気</category>
+    <episode-num system="nhk-id">r1-130-2027010373138</episode-num>
+  </programme>
+  <programme start="20270103172500 +0900" stop="20270103175500 +0900" channel="NHKAM.Tokyo.jp">
+    <title lang="ja">斎藤幸平が掘る！日本の現場～「住民参加」で変わる地方自治～</title>
+    <desc lang="ja">いま、地方自治の新たなあり方が注目されている。選挙による民主主義だけに頼らず、地域での住民参加や人々の声も積極的に取り入れ、政治に生かそうという動きだ。地方自治をめぐる新たな潮流は、世界の各地で広がり、日本でも東京・杉並区などで、町作りを話し合う「デザイン会議」や「気候区民会議」など、様々な取り組みが始まっている。経済思想家の斎藤幸平さんが東京・杉並区の現場を訪ね、新たな地方自治の可能性を考える。</desc>
+    <credits>
+      <actor role="出演">斎藤幸平</actor>
+      <actor role="出演">内田聖子</actor>
+      <actor role="出演">西本千尋</actor>
+    </credits>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">特集・ドキュメント</category>
+    <episode-num system="nhk-id">r1-130-2027010373139</episode-num>
+  </programme>
+  <programme start="20270103175500 +0900" stop="20270103180003 +0900" channel="NHKAM.Tokyo.jp">
+    <title lang="ja">気象情報・交通情報（関東）</title>
+    <sub-title lang="ja">2027年01月03日午後05時55分</sub-title>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">ローカル・地域</category>
+    <category lang="ja">定時・総合</category>
+    <episode-num system="nhk-id">r1-130-2027010373140</episode-num>
+  </programme>
+  <programme start="20270103180003 +0900" stop="20270103180500 +0900" channel="NHKAM.Tokyo.jp">
+    <title lang="ja">ニュース</title>
+    <sub-title lang="ja">2027年01月03日午後06時00分</sub-title>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">定時・総合</category>
+    <episode-num system="nhk-id">r1-130-2027010373142</episode-num>
+  </programme>
+  <programme start="20270103180500 +0900" stop="20270103185000 +0900" channel="NHKAM.Tokyo.jp">
+    <title lang="ja">斎藤幸平が掘る！日本の現場～「住民参加」で変わる地方自治～</title>
+    <desc lang="ja">いま、地方自治の新たなあり方が注目されている。選挙による民主主義だけに頼らず、地域での住民参加や人々の声も積極的に取り入れ、政治に生かそうという動きだ。地方自治をめぐる新たな潮流は、世界の各地で広がり、日本でも東京・杉並区などで、町作りを話し合う「デザイン会議」や「気候区民会議」など、様々な取り組みが始まっている。経済思想家の斎藤幸平さんが東京・杉並区の現場を訪ね、新たな地方自治の可能性を考える。</desc>
+    <credits>
+      <actor role="出演">斎藤幸平</actor>
+      <actor role="出演">内田聖子</actor>
+      <actor role="出演">西本千尋</actor>
+    </credits>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">特集・ドキュメント</category>
+    <episode-num system="nhk-id">r1-130-2027010373143</episode-num>
+  </programme>
+  <programme start="20270103185000 +0900" stop="20270103190003 +0900" channel="NHKAM.Tokyo.jp">
+    <title lang="ja">ニュース・気象情報・交通情報（関東甲信越）</title>
+    <sub-title lang="ja">2027年01月03日午後06時50分</sub-title>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">ローカル・地域</category>
+    <category lang="ja">定時・総合</category>
+    <episode-num system="nhk-id">r1-130-2027010373144</episode-num>
+  </programme>
+  <programme start="20270103190003 +0900" stop="20270103192000 +0900" channel="NHKAM.Tokyo.jp">
     <title lang="ja">ニュース　ＮＨＫきょうのニュース</title>
     <category lang="ja">ニュース/報道</category>
     <category lang="ja">定時・総合</category>
-    <episode-num system="nhk-id">r3-130-2026122771978</episode-num>
+    <episode-num system="nhk-id">r1-130-2027010373147</episode-num>
   </programme>
-  <programme start="20261227192000 +0900" stop="20261227192500 +0900" channel="NHKFM.Tokyo.jp">
+  <programme start="20270103192000 +0900" stop="20270103192500 +0900" channel="NHKAM.Tokyo.jp">
     <title lang="ja">ニュース・気象情報（関東・山梨）</title>
-    <sub-title lang="ja">2026年12月27日午後07時20分</sub-title>
+    <sub-title lang="ja">2027年01月03日午後07時20分</sub-title>
     <category lang="ja">ニュース/報道</category>
     <category lang="ja">ローカル・地域</category>
     <category lang="ja">定時・総合</category>
-    <episode-num system="nhk-id">r3-130-2026122771979</episode-num>
+    <episode-num system="nhk-id">r1-130-2027010373148</episode-num>
   </programme>
-  <programme start="20261227192500 +0900" stop="20261227202500 +0900" channel="NHKFM.Tokyo.jp">
-    <title lang="ja">ブラボー！オーケストラ　選　首席指揮者グランディが指揮する札幌交響楽団（１）</title>
-    <desc lang="ja">柴辻純子</desc>
+  <programme start="20270103192500 +0900" stop="20270103195500 +0900" channel="NHKAM.Tokyo.jp">
+    <title lang="ja">新日曜名作座　選「藤沢周平短編集」（１）</title>
+    <desc lang="ja">【原作】藤沢周平，【脚色】大橋泰彦，【演出】川口泰典，【出演】西田敏行，竹下景子，【音楽】池辺晋一郎，</desc>
     <credits>
-      <actor>柴辻純子</actor>
-    </credits>
-    <category lang="ja">音楽</category>
-    <category lang="ja">クラシック・オペラ</category>
-    <category lang="ja">ライブ・コンサート</category>
-    <episode-num system="nhk-id">r3-130-2026122772050</episode-num>
-  </programme>
-  <programme start="20261227202500 +0900" stop="20261227210003 +0900" channel="NHKFM.Tokyo.jp">
-    <title lang="ja">リサイタル・パッシオ　選　砂田　愛梨（ソプラノ）</title>
-    <desc lang="ja">【曲目】歌劇「ジャンニ・スキッキ」（プッチーニ）「ウェルテル」（マスネ）「ドン・ジョヴァンニ」（モーツァルト）「ファルスタッフ」（ヴェルディ）「サン・ドミンゴ島の怒れる男」（ドニゼッティ）から／砂田愛梨：２０２５年第９４回日本音楽コンクール第１位、２０２５年Ｎ響「第９」出演。イタリアと日本を拠点にし、歌劇「ボエーム」、「ジャンニ・スキッキ」など、数々のオペラに出演／ピアノ：矢野雄太</desc>
-    <credits>
-      <actor role="出演">砂田愛梨</actor>
-      <actor role="出演">矢野雄太</actor>
-      <actor role="司会">金子三勇士</actor>
-    </credits>
-    <category lang="ja">音楽</category>
-    <category lang="ja">クラシック・オペラ</category>
-    <category lang="ja">ライブ・コンサート</category>
-    <episode-num system="nhk-id">r3-130-2026122772051</episode-num>
-  </programme>
-  <programme start="20261227210003 +0900" stop="20261227215000 +0900" channel="NHKFM.Tokyo.jp">
-    <title lang="ja">吉井和哉のヨーガクＪＡＭ　ＪＡＭ２</title>
-    <desc lang="ja">吉井和哉</desc>
-    <credits>
-      <actor role="ＤＪ">吉井和哉</actor>
-    </credits>
-    <episode-num system="nhk-id">r3-130-2026122772053</episode-num>
-  </programme>
-  <programme start="20261227215000 +0900" stop="20261227224000 +0900" channel="NHKFM.Tokyo.jp">
-    <title lang="ja">古家正亨のＰＯＰ★Ａ　１２月２７日　ＭＩＮＺＹさんが登場！</title>
-    <desc lang="ja">今週のゲストは、先週に続き、長年にわたりＫ－ＰＯＰシーンをリードしてきたカリスマグループ２ＮＥ１のメンバーから、ソロアーティストとしても活躍されているＭＩＮＺＹさんが初登場！音楽の視点からアーティストの個性をひも解く企画では、３つのテーマで選曲をしていただきました！サプライズありの盛り沢山の５０分！どうぞお楽しみに！</desc>
-    <credits>
-      <actor role="司会">古家正亨</actor>
-      <actor role="ゲスト">ＭＩＮＺＹ（ｆｒｏｍ　２ＮＥ１）</actor>
-    </credits>
-    <category lang="ja">音楽</category>
-    <category lang="ja">海外ロック・ポップス</category>
-    <episode-num system="nhk-id">r3-130-2026122772054</episode-num>
-  </programme>
-  <programme start="20261227224000 +0900" stop="20261227233000 +0900" channel="NHKFM.Tokyo.jp">
-    <title lang="ja">エイジアン・ミュージック・ニュー・ヴァイブズ　年末スペシャル！</title>
-    <sub-title lang="ja">年末スペシャル!アジアの音楽&amp;カルチャーを振り返る</sub-title>
-    <desc lang="ja">年末スペシャル！豪華ゲストとのＳＰトークやアジアの音楽＆カルチャーの魅力を振り返り▼ＫＩＲＩＮＪＩ堀込高樹、Ｎｉｇｈｔ　Ｔｅｍｐｏ、曽我部恵一、ＳＴＵＴＳ、ｉｍａｓｅほか、多彩なゲストとのトーク＆個性豊かなアジアの音楽をお届け▼アジア各地のユニークな年末年始の話題も！◆リクエスト＆メッセージは番組ＨＰから、感想は＃ＡＭＮＶで募集中◆セットリストはＨＰ「よくあるご質問」をご覧ください</desc>
-    <credits>
-      <actor role="司会">森崎ウィン</actor>
-      <actor role="解説">大石始</actor>
-    </credits>
-    <category lang="ja">その他</category>
-    <episode-num system="nhk-id">r3-130-2026122772055</episode-num>
-  </programme>
-  <programme start="20261227233000 +0900" stop="20261228010003 +0900" channel="NHKFM.Tokyo.jp">
-    <title lang="ja">眠れない貴女（あなた）へ【ゲスト】さとうみき</title>
-    <desc lang="ja">案内役：村山由佳、ハピネスミュージックのテーマは「２０２６マイベスト」。サロン・ド・ビジューのコーナーは、認知症の啓発活動に携わっているさとうみきさんにお話を伺いました。</desc>
-    <credits>
-      <actor role="ＤＪ">村山由佳</actor>
-      <actor role="ゲスト">さとうみき</actor>
-    </credits>
-    <category lang="ja">音楽</category>
-    <category lang="ja">その他</category>
-    <category lang="ja">ドキュメンタリー/教養</category>
-    <category lang="ja">インタビュー・討論</category>
-    <category lang="ja">福祉</category>
-    <category lang="ja">社会福祉</category>
-    <episode-num system="nhk-id">r3-130-2026122772056</episode-num>
-  </programme>
-  <programme start="20261228010003 +0900" stop="20261228011500 +0900" channel="NHKFM.Tokyo.jp">
-    <title lang="ja">まいにちハングル講座　あなたと語る１００のことば（５６）</title>
-    <desc lang="ja">【講師】九州大学大学院准教授…辻野裕紀，【出演】イ・ユンジョン，イ・ドンホン</desc>
-    <credits>
-      <actor role="講師">辻野裕紀</actor>
-      <actor role="出演">イ・ユンジョン</actor>
-      <actor role="出演">イ・ドンホン</actor>
-    </credits>
-    <category lang="ja">趣味/教育</category>
-    <category lang="ja">会話・語学</category>
-    <category lang="ja">生涯教育・資格</category>
-    <category lang="ja">大学生・受験</category>
-    <episode-num system="nhk-id">r3-130-2026122872170</episode-num>
-  </programme>
-  <programme start="20261228011500 +0900" stop="20261228013000 +0900" channel="NHKFM.Tokyo.jp">
-    <title lang="ja">まいにち中国語　言いたいことを「完コピ」しよう！第１週の復習プラスα</title>
-    <sub-title lang="ja">言いたいことを「完コピ」しよう! 6月第1週の復習プラスα</sub-title>
-    <desc lang="ja">第１週の復習プラスα</desc>
-    <credits>
-      <actor role="講師">高木美鳥</actor>
-      <actor role="出演">呉志剛</actor>
-      <actor role="出演">劉セイラ</actor>
-    </credits>
-    <category lang="ja">趣味/教育</category>
-    <category lang="ja">会話・語学</category>
-    <category lang="ja">生涯教育・資格</category>
-    <category lang="ja">大学生・受験</category>
-    <episode-num system="nhk-id">r3-130-2026122872171</episode-num>
-  </programme>
-  <programme start="20261228013000 +0900" stop="20261228014500 +0900" channel="NHKFM.Tokyo.jp">
-    <title lang="ja">まいにちドイツ語　初級編　声に出して楽しいドイツ語（３４）</title>
-    <desc lang="ja">　</desc>
-    <credits>
-      <actor role="講師">草本晶</actor>
-      <actor role="出演">Ｊｅｎｎａ　Ｒ</actor>
-      <actor role="出演">Ｎｉｋｌａｓ　Ｈｕｄａ</actor>
-    </credits>
-    <category lang="ja">趣味/教育</category>
-    <category lang="ja">会話・語学</category>
-    <category lang="ja">生涯教育・資格</category>
-    <category lang="ja">大学生・受験</category>
-    <episode-num system="nhk-id">r3-130-2026122872172</episode-num>
-  </programme>
-  <programme start="20261228014500 +0900" stop="20261228020003 +0900" channel="NHKFM.Tokyo.jp">
-    <title lang="ja">まいにちスペイン語　初級編　話したくなるスペイン語（３４）</title>
-    <desc lang="ja">　</desc>
-    <credits>
-      <actor role="講師">齋藤華子</actor>
-      <actor role="出演">ＰＡＬＯＭＡ　ＴＲＥＮＡＤＯ</actor>
-      <actor role="出演">イルヴィン孝次</actor>
-    </credits>
-    <category lang="ja">趣味/教育</category>
-    <category lang="ja">会話・語学</category>
-    <category lang="ja">生涯教育・資格</category>
-    <category lang="ja">大学生・受験</category>
-    <episode-num system="nhk-id">r3-130-2026122872173</episode-num>
-  </programme>
-  <programme start="20261228020003 +0900" stop="20261228021500 +0900" channel="NHKFM.Tokyo.jp">
-    <title lang="ja">まいにちフランス語　初級編　つながる！自己表現の会話術（３４）</title>
-    <desc lang="ja">　</desc>
-    <credits>
-      <actor role="講師">中條健志</actor>
-      <actor role="出演">コリーヌ・マユ</actor>
-    </credits>
-    <category lang="ja">趣味/教育</category>
-    <category lang="ja">会話・語学</category>
-    <category lang="ja">生涯教育・資格</category>
-    <category lang="ja">大学生・受験</category>
-    <episode-num system="nhk-id">r3-130-2026122872175</episode-num>
-  </programme>
-  <programme start="20261228021500 +0900" stop="20261228023000 +0900" channel="NHKFM.Tokyo.jp">
-    <title lang="ja">まいにちイタリア語　初級編　“らしさ”でひもとくイタリア語（３４）</title>
-    <credits>
-      <actor role="講師">朝比奈佳尉</actor>
-      <actor role="出演">チンツィア・ミーナ</actor>
-      <actor role="出演">フェリーチェ・アンジェリーニ</actor>
-    </credits>
-    <category lang="ja">趣味/教育</category>
-    <category lang="ja">会話・語学</category>
-    <category lang="ja">生涯教育・資格</category>
-    <category lang="ja">大学生・受験</category>
-    <episode-num system="nhk-id">r3-130-2026122872176</episode-num>
-  </programme>
-  <programme start="20261228023000 +0900" stop="20261228024500 +0900" channel="NHKFM.Tokyo.jp">
-    <title lang="ja">まいにちロシア語　初級編　音楽のロシア語、ロシア語の音楽（３４）</title>
-    <desc lang="ja">　</desc>
-    <credits>
-      <actor role="講師">高橋健一郎</actor>
-      <actor role="出演">ウラノフスカヤ・キセニア</actor>
-      <actor role="出演">ヴィタリ・ユシュマノフ</actor>
-    </credits>
-    <category lang="ja">趣味/教育</category>
-    <category lang="ja">会話・語学</category>
-    <category lang="ja">大学生・受験</category>
-    <category lang="ja">生涯教育・資格</category>
-    <episode-num system="nhk-id">r3-130-2026122872177</episode-num>
-  </programme>
-  <programme start="20261228024500 +0900" stop="20261228030003 +0900" channel="NHKFM.Tokyo.jp">
-    <title lang="ja">お話でてこい「うそつきのやぎ」</title>
-    <desc lang="ja">【脚色】さとうまきこ【語り】佐野浅夫</desc>
-    <credits>
-      <actor role="語り">佐野浅夫</actor>
-      <actor role="脚色">さとうまきこ</actor>
-    </credits>
-    <category lang="ja">趣味/教育</category>
-    <category lang="ja">幼児・小学生</category>
-    <category lang="ja">ドキュメンタリー/教養</category>
-    <category lang="ja">文学・文芸</category>
-    <episode-num system="nhk-id">r3-130-2026122872178</episode-num>
-  </programme>
-  <programme start="20261228030003 +0900" stop="20261228031500 +0900" channel="NHKFM.Tokyo.jp">
-    <title lang="ja">おしゃべりな古典教室「江戸の年越し（１）」</title>
-    <desc lang="ja">江戸時代の年末年始も慌ただしいものでした。今回は歳時記を手がかりに、江戸の年越しの様子を見ていく前編です。いまに残る風習や、消えてしまった習慣など、江戸の風物を味わいます。エンディング曲はユニコーン「雪が降る町」です。</desc>
-    <credits>
-      <actor role="出演">木ノ下裕一</actor>
-      <actor role="出演">南沢奈央</actor>
-    </credits>
-    <category lang="ja">ドキュメンタリー/教養</category>
-    <category lang="ja">カルチャー・伝統文化</category>
-    <episode-num system="nhk-id">r3-130-2026122872180</episode-num>
-  </programme>
-  <programme start="20261228031500 +0900" stop="20261228033000 +0900" channel="NHKFM.Tokyo.jp">
-    <title lang="ja">おしゃべりな古典教室「江戸の年越し（２）」</title>
-    <desc lang="ja">歳時記を手がかりに、江戸の年末年始を見ていくシリーズの後編です。「日記買ふ」「賀状書く」など現代でもわかる季語がある一方、「衣配（きぬくばり）」などあまり聞かれなくなった言葉もあります。しばし江戸の年越しに思いをはせましょう。エンディング曲は菊原光治「都十二月」です。</desc>
-    <credits>
-      <actor role="出演">木ノ下裕一</actor>
-      <actor role="出演">南沢奈央</actor>
-    </credits>
-    <category lang="ja">ドキュメンタリー/教養</category>
-    <category lang="ja">カルチャー・伝統文化</category>
-    <episode-num system="nhk-id">r3-130-2026122872181</episode-num>
-  </programme>
-  <programme start="20261228033000 +0900" stop="20261228040003 +0900" channel="NHKFM.Tokyo.jp">
-    <title lang="ja">カルチャーラジオ　大人のための国語教室（４）「書く」</title>
-    <desc lang="ja">第４回は「書く」がテーマです。詩人の向坂くじらさんは、自分の中の確固としたものを正確に「言語化」できるのか？と問いかけます。「書く」ことは取捨選択すること、試行錯誤すること。自分は間違っているかもしれないと思いながら、修正を重ね、しっくりした言葉を探すこと。その言葉に責任を持つこと。尾形亀之助「恋愛後記」、吉野せい「洟をたらした神」などを引用しながら、「書く」とは何か、考えていきます。</desc>
-    <credits>
-      <actor role="出演">向坂くじら</actor>
-    </credits>
-    <category lang="ja">ドキュメンタリー/教養</category>
-    <category lang="ja">カルチャー・伝統文化</category>
-    <category lang="ja">文学・文芸</category>
-    <category lang="ja">自然・動物・環境</category>
-    <episode-num system="nhk-id">r3-130-2026122872182</episode-num>
-  </programme>
-  <programme start="20261228040003 +0900" stop="20261228050003 +0900" channel="NHKFM.Tokyo.jp">
-    <title lang="ja">朗読の世界ワンアワー　宮本輝「錦繡」（３）</title>
-    <desc lang="ja">「錦繡」とは辞書によると錦と刺繍を施した美しい織物・衣服、転じて美しい紅葉や花などの比喩表現を意味するとあります。この宮本輝著「錦繡」は今から丁度４０年前に発刊された別れた夫婦の往復書簡だけによる珍しい形式の小説です。現代風メールでは必ずしも味わえない、相手の返事を待つような待たないような、その行間に垣間見える人間の感情の全てと言ってもよいあらゆる思いが炸裂する息もつかせぬ朗読です。</desc>
-    <credits>
-      <actor role="朗読">石田ゆり子</actor>
-      <actor role="朗読">松尾スズキ</actor>
+      <actor role="原作">藤沢周平</actor>
+      <actor role="脚色">大橋泰彦</actor>
+      <actor role="音楽">池辺晋一郎</actor>
+      <actor role="出演">西田敏行</actor>
+      <actor role="出演">竹下景子</actor>
+      <actor role="演出">川口泰典</actor>
     </credits>
     <category lang="ja">ドラマ</category>
     <category lang="ja">その他</category>
-    <episode-num system="nhk-id">r3-130-2026122872184</episode-num>
+    <episode-num system="nhk-id">r1-130-2027010373149</episode-num>
+  </programme>
+  <programme start="20270103195500 +0900" stop="20270103200003 +0900" channel="NHKAM.Tokyo.jp">
+    <title lang="ja">気象情報・交通情報（関東甲信越）</title>
+    <sub-title lang="ja">2027年01月03日午後07時55分</sub-title>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">ローカル・地域</category>
+    <category lang="ja">定時・総合</category>
+    <episode-num system="nhk-id">r1-130-2027010373150</episode-num>
+  </programme>
+  <programme start="20270103200003 +0900" stop="20270103200500 +0900" channel="NHKAM.Tokyo.jp">
+    <title lang="ja">ニュース</title>
+    <sub-title lang="ja">2027年01月03日午後08時00分</sub-title>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">定時・総合</category>
+    <episode-num system="nhk-id">r1-130-2027010373153</episode-num>
+  </programme>
+  <programme start="20270103200500 +0900" stop="20270103205500 +0900" channel="NHKAM.Tokyo.jp">
+    <title lang="ja">天才ピアニストの今夜もグッジョブ　＃６９「宇宙飛行士」にグッジョブ！</title>
+    <desc lang="ja">お笑いコンビ・天才ピアニストが送る勤労感謝トークバラエティー。今回のテーマは、「宇宙飛行士」。日本人初の職業宇宙飛行士で、宇宙飛行時間１９日と４時間９分の毛利衛さんをゲストにお仕事の苦労や魅力などを伺う。バラエティー番組に初出演の毛利さんが、リスナーからの「宇宙でうれしかったことは？」「どんな宇宙食があるの？」「宇宙人はいるの？」などの質問にも答える。前後編２本立ての前半。後半はニュースの後！</desc>
+    <credits>
+      <actor role="出演">天才ピアニスト</actor>
+      <actor role="ゲスト">毛利衛</actor>
+    </credits>
+    <category lang="ja">バラエティ</category>
+    <category lang="ja">トークバラエティ</category>
+    <category lang="ja">お笑い・コメディ</category>
+    <category lang="ja">趣味/教育</category>
+    <category lang="ja">その他</category>
+    <episode-num system="nhk-id">r1-130-2027010373154</episode-num>
+  </programme>
+  <programme start="20270103205500 +0900" stop="20270103210003 +0900" channel="NHKAM.Tokyo.jp">
+    <title lang="ja">全国気象情報・全国交通情報</title>
+    <sub-title lang="ja">2027年01月03日午後08時55分</sub-title>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">定時・総合</category>
+    <episode-num system="nhk-id">r1-130-2027010373155</episode-num>
+  </programme>
+  <programme start="20270103210003 +0900" stop="20270103210500 +0900" channel="NHKAM.Tokyo.jp">
+    <title lang="ja">ニュース</title>
+    <sub-title lang="ja">2027年01月03日午後09時00分</sub-title>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">定時・総合</category>
+    <episode-num system="nhk-id">r1-130-2027010373157</episode-num>
+  </programme>
+  <programme start="20270103210500 +0900" stop="20270103215500 +0900" channel="NHKAM.Tokyo.jp">
+    <title lang="ja">天才ピアニストの今夜もグッジョブ　＃６９「宇宙飛行士」にグッジョブ！</title>
+    <desc lang="ja">お笑いコンビ・天才ピアニストが送る勤労感謝トークバラエティー。今回のテーマは、「宇宙飛行士」。日本人初の職業宇宙飛行士で、宇宙飛行時間１９日と４時間９分の毛利衛さんをゲストにお仕事の苦労ややりがい、魅力などを伺う。「妄想お仕事あるあるジャッジ」のコーナーでは天才ピアニストが考えた宇宙飛行士のお仕事あるあるを毛利さんが判定！天才ピアニストによる「宇宙飛行士」をテーマにしたお年玉の新作漫才も。</desc>
+    <credits>
+      <actor role="出演">天才ピアニスト</actor>
+      <actor role="ゲスト">毛利衛</actor>
+    </credits>
+    <category lang="ja">バラエティ</category>
+    <category lang="ja">トークバラエティ</category>
+    <category lang="ja">お笑い・コメディ</category>
+    <category lang="ja">趣味/教育</category>
+    <category lang="ja">その他</category>
+    <episode-num system="nhk-id">r1-130-2027010373158</episode-num>
+  </programme>
+  <programme start="20270103215500 +0900" stop="20270103220003 +0900" channel="NHKAM.Tokyo.jp">
+    <title lang="ja">ニュース・海上気象情報・交通情報（関東甲信越）</title>
+    <sub-title lang="ja">2027年01月03日午後09時55分</sub-title>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">ローカル・地域</category>
+    <category lang="ja">定時・総合</category>
+    <episode-num system="nhk-id">r1-130-2027010373159</episode-num>
+  </programme>
+  <programme start="20270103220003 +0900" stop="20270103220500 +0900" channel="NHKAM.Tokyo.jp">
+    <title lang="ja">ニュース</title>
+    <sub-title lang="ja">2027年01月03日午後10時00分</sub-title>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">定時・総合</category>
+    <episode-num system="nhk-id">r1-130-2027010373161</episode-num>
+  </programme>
+  <programme start="20270103220500 +0900" stop="20270103225500 +0900" channel="NHKAM.Tokyo.jp">
+    <title lang="ja">ヤマザキマリラジオ　＃２４　フランス文学者　中条省平が登場！</title>
+    <desc lang="ja">『テルマエ・ロマエ』を手掛ける漫画家・文筆家・画家のヤマザキマリが、今気になるゲストと語り合う！▽フランス文学者・中条省平が登場。文学・映画・漫画を縦横に語る！</desc>
+    <credits>
+      <actor role="出演">ヤマザキマリ</actor>
+      <actor role="出演">中条省平</actor>
+    </credits>
+    <category lang="ja">その他</category>
+    <episode-num system="nhk-id">r1-130-2027010373754</episode-num>
+  </programme>
+  <programme start="20270103225500 +0900" stop="20270103230003 +0900" channel="NHKAM.Tokyo.jp">
+    <title lang="ja">ニュース・気象情報（関東甲信越）</title>
+    <sub-title lang="ja">2027年01月03日午後10時55分</sub-title>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">ローカル・地域</category>
+    <category lang="ja">定時・総合</category>
+    <episode-num system="nhk-id">r1-130-2027010373163</episode-num>
+  </programme>
+  <programme start="20270103230003 +0900" stop="20270103230500 +0900" channel="NHKAM.Tokyo.jp">
+    <title lang="ja">ニュース</title>
+    <sub-title lang="ja">2027年01月03日午後11時00分</sub-title>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">定時・総合</category>
+    <episode-num system="nhk-id">r1-130-2027010373165</episode-num>
+  </programme>
+  <programme start="20270103230500 +0900" stop="20270104000003 +0900" channel="NHKAM.Tokyo.jp">
+    <title lang="ja">ラジオ深夜便▽旅の達人・前半</title>
+    <desc lang="ja">▽旅の達人・前半　▽天気概況・明日の日の出</desc>
+    <credits>
+      <actor role="アンカー">徳田章</actor>
+      <actor role="出演">宮村一夫</actor>
+    </credits>
+    <category lang="ja">バラエティ</category>
+    <category lang="ja">トークバラエティ</category>
+    <category lang="ja">音楽</category>
+    <category lang="ja">その他</category>
+    <category lang="ja">ドキュメンタリー/教養</category>
+    <category lang="ja">カルチャー・伝統文化</category>
+    <episode-num system="nhk-id">r1-130-2027010373166</episode-num>
+  </programme>
+  <programme start="20270104000003 +0900" stop="20270104001000 +0900" channel="NHKAM.Tokyo.jp">
+    <title lang="ja">ニュース</title>
+    <sub-title lang="ja">2027年01月04日午前00時00分</sub-title>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">定時・総合</category>
+    <episode-num system="nhk-id">r1-130-2027010473217</episode-num>
+  </programme>
+  <programme start="20270104001000 +0900" stop="20270104010003 +0900" channel="NHKAM.Tokyo.jp">
+    <title lang="ja">ラジオ深夜便▽旅の達人・後半</title>
+    <desc lang="ja">▽旅の達人・後半　▽天気概況・世界の天気と予想気温</desc>
+    <credits>
+      <actor role="アンカー">徳田章</actor>
+      <actor role="出演">宮村一夫</actor>
+    </credits>
+    <category lang="ja">バラエティ</category>
+    <category lang="ja">トークバラエティ</category>
+    <category lang="ja">音楽</category>
+    <category lang="ja">その他</category>
+    <category lang="ja">ドキュメンタリー/教養</category>
+    <category lang="ja">カルチャー・伝統文化</category>
+    <episode-num system="nhk-id">r1-130-2027010473218</episode-num>
+  </programme>
+  <programme start="20270104010003 +0900" stop="20270104010500 +0900" channel="NHKAM.Tokyo.jp">
+    <title lang="ja">ニュース</title>
+    <sub-title lang="ja">2027年01月04日午前01時00分</sub-title>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">定時・総合</category>
+    <episode-num system="nhk-id">r1-130-2027010473220</episode-num>
+  </programme>
+  <programme start="20270104010500 +0900" stop="20270104020003 +0900" channel="NHKAM.Tokyo.jp">
+    <title lang="ja">ラジオ深夜便▽ラジオ文芸館</title>
+    <desc lang="ja">▽ラジオ文芸館　山本巧次「向こうの窓の彼女　阪急電車」　▽深夜便のうた・天気概況</desc>
+    <credits>
+      <actor role="アンカー">徳田章</actor>
+      <actor role="朗読">小林将純</actor>
+    </credits>
+    <category lang="ja">バラエティ</category>
+    <category lang="ja">トークバラエティ</category>
+    <category lang="ja">音楽</category>
+    <category lang="ja">その他</category>
+    <category lang="ja">ドキュメンタリー/教養</category>
+    <category lang="ja">カルチャー・伝統文化</category>
+    <episode-num system="nhk-id">r1-130-2027010473221</episode-num>
+  </programme>
+  <programme start="20270104020003 +0900" stop="20270104020500 +0900" channel="NHKAM.Tokyo.jp">
+    <title lang="ja">ニュース</title>
+    <sub-title lang="ja">2027年01月04日午前02時00分</sub-title>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">定時・総合</category>
+    <episode-num system="nhk-id">r1-130-2027010473222</episode-num>
+  </programme>
+  <programme start="20270104020500 +0900" stop="20270104030003 +0900" channel="NHKAM.Tokyo.jp">
+    <title lang="ja">ラジオ深夜便▽ロマンチックコンサート</title>
+    <desc lang="ja">▽ロマンチックコンサート　「ポピュラー名曲アルバム～懐かしのカントリー・ミュージック」　▽天気概況</desc>
+    <credits>
+      <actor role="アンカー">徳田章</actor>
+    </credits>
+    <category lang="ja">バラエティ</category>
+    <category lang="ja">トークバラエティ</category>
+    <category lang="ja">音楽</category>
+    <category lang="ja">その他</category>
+    <category lang="ja">ドキュメンタリー/教養</category>
+    <category lang="ja">カルチャー・伝統文化</category>
+    <episode-num system="nhk-id">r1-130-2027010473223</episode-num>
+  </programme>
+  <programme start="20270104030003 +0900" stop="20270104030500 +0900" channel="NHKAM.Tokyo.jp">
+    <title lang="ja">ニュース</title>
+    <sub-title lang="ja">2027年01月04日午前03時00分</sub-title>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">定時・総合</category>
+    <episode-num system="nhk-id">r1-130-2027010473224</episode-num>
+  </programme>
+  <programme start="20270104030500 +0900" stop="20270104040003 +0900" channel="NHKAM.Tokyo.jp">
+    <title lang="ja">ラジオ深夜便▽にっぽんの歌こころの歌</title>
+    <desc lang="ja">▽にっぽんの歌こころの歌　「正月特集～地域別・ご当地ソング作品集（２）～関東編」　▽天気概況・各地の天気と予想気温</desc>
+    <credits>
+      <actor role="アンカー">徳田章</actor>
+    </credits>
+    <category lang="ja">バラエティ</category>
+    <category lang="ja">トークバラエティ</category>
+    <category lang="ja">音楽</category>
+    <category lang="ja">その他</category>
+    <category lang="ja">ドキュメンタリー/教養</category>
+    <category lang="ja">カルチャー・伝統文化</category>
+    <episode-num system="nhk-id">r1-130-2027010473225</episode-num>
+  </programme>
+  <programme start="20270104040003 +0900" stop="20270104040500 +0900" channel="NHKAM.Tokyo.jp">
+    <title lang="ja">ニュース</title>
+    <sub-title lang="ja">2027年01月04日午前04時00分</sub-title>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">定時・総合</category>
+    <episode-num system="nhk-id">r1-130-2027010473226</episode-num>
+  </programme>
+  <programme start="20270104040500 +0900" stop="20270104050003 +0900" channel="NHKAM.Tokyo.jp">
+    <title lang="ja">ラジオ深夜便▽明日へのことば</title>
+    <desc lang="ja">▽明日へのことば　「真っすぐに、飾らずに暮らす」　女優・タレント　浅田美代子　▽誕生日の花・番組予告</desc>
+    <credits>
+      <actor role="アンカー">徳田章</actor>
+      <actor role="出演">浅田美代子</actor>
+      <actor role="きき手">迎康子</actor>
+    </credits>
+    <category lang="ja">バラエティ</category>
+    <category lang="ja">トークバラエティ</category>
+    <category lang="ja">音楽</category>
+    <category lang="ja">その他</category>
+    <category lang="ja">ドキュメンタリー/教養</category>
+    <category lang="ja">カルチャー・伝統文化</category>
+    <episode-num system="nhk-id">r1-130-2027010473227</episode-num>
   </programme>
   <programme start="20261228050003 +0900" stop="20261228055500 +0900" channel="NHKFM.Tokyo.jp">
     <title lang="ja">古楽の楽しみ　いざ来ませ、楽の音豊けき年（１）</title>
@@ -9581,5 +8863,552 @@
     <category lang="ja">ドラマ</category>
     <category lang="ja">その他</category>
     <episode-num system="nhk-id">r3-130-2027010373179</episode-num>
+  </programme>
+  <programme start="20270103050003 +0900" stop="20270103053500 +0900" channel="NHKFM.Tokyo.jp">
+    <title lang="ja">リサイタル・パッシオ　砂田　愛梨（ソプラノ）</title>
+    <desc lang="ja">【曲目】歌劇「ジャンニ・スキッキ」（プッチーニ）「ウェルテル」（マスネ）「ドン・ジョヴァンニ」（モーツァルト）「ファルスタッフ」（ヴェルディ）「サン・ドミンゴ島の怒れる男」（ドニゼッティ）から／砂田愛梨：２０２５年第９４回日本音楽コンクール第１位、２０２５年Ｎ響「第９」出演。イタリアと日本を拠点にし、歌劇「ボエーム」、「ジャンニ・スキッキ」など、数々のオペラに出演／ピアノ：矢野雄太</desc>
+    <credits>
+      <actor role="出演">砂田愛梨</actor>
+      <actor role="出演">矢野雄太</actor>
+      <actor role="司会">金子三勇士</actor>
+    </credits>
+    <category lang="ja">音楽</category>
+    <category lang="ja">クラシック・オペラ</category>
+    <category lang="ja">ライブ・コンサート</category>
+    <episode-num system="nhk-id">r3-130-2027010373182</episode-num>
+  </programme>
+  <programme start="20270103053500 +0900" stop="20270103054000 +0900" channel="NHKFM.Tokyo.jp">
+    <title lang="ja">音の風景「ＳＬ銀河　最後の輝き　前編～岩手～」</title>
+    <sub-title lang="ja">「SL銀河 最後の輝き 前編〜岩手〜」</sub-title>
+    <desc lang="ja">【初回放送】２０２３年８月２８日【語り】中條誠子　▽２０２３年６月。岩手県を走るＳＬ銀河がラストランを迎えました。岩手・花巻に生まれた作家・宮沢賢治の「銀河鉄道の夜」の世界から抜け出たかのような夢の列車は運行を通して震災復興を支えました。最終日、別れの様子を通してＳＬ銀河の輝きを届けます。</desc>
+    <credits>
+      <actor role="語り">中條誠子</actor>
+    </credits>
+    <category lang="ja">ドキュメンタリー/教養</category>
+    <category lang="ja">ドキュメンタリー全般</category>
+    <episode-num system="nhk-id">r3-130-2027010373183</episode-num>
+  </programme>
+  <programme start="20270103054000 +0900" stop="20270103055000 +0900" channel="NHKFM.Tokyo.jp">
+    <title lang="ja">名曲スケッチ「交響曲“ロンドン”」「交響曲　第７番」</title>
+    <desc lang="ja">「交響曲第７番」ベートーベン：作曲，（指揮）円光寺雅彦，（管弦楽）東京フィルハーモニー交響楽団</desc>
+    <credits>
+      <actor>円光寺雅彦</actor>
+      <actor>東京フィルハーモニー交響楽団</actor>
+    </credits>
+    <category lang="ja">音楽</category>
+    <category lang="ja">クラシック・オペラ</category>
+    <episode-num system="nhk-id">r3-130-2027010373184</episode-num>
+  </programme>
+  <programme start="20270103055000 +0900" stop="20270103055500 +0900" channel="NHKFM.Tokyo.jp">
+    <title lang="ja">みんなのうた「アルプスの谷間」／「ペチカ」</title>
+    <desc lang="ja">「アルプスの谷間」（１９６４年）作詞：矢沢保、スイス民謡、編曲：小林秀雄、うた：西六郷少年少女合唱団／「ペチカ」（１９６５年）作詞：北原白秋、作曲：山田耕筰、編曲：小林秀雄、うた：東京放送児童合唱団</desc>
+    <category lang="ja">音楽</category>
+    <category lang="ja">国内ロック・ポップス</category>
+    <category lang="ja">童謡・キッズ</category>
+    <category lang="ja">バラエティ</category>
+    <category lang="ja">音楽バラエティ</category>
+    <episode-num system="nhk-id">r3-130-2027010373185</episode-num>
+  </programme>
+  <programme start="20270103055500 +0900" stop="20270103060003 +0900" channel="NHKFM.Tokyo.jp">
+    <title lang="ja">気象情報（関東甲信越）</title>
+    <sub-title lang="ja">2027年01月03日午前05時55分</sub-title>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">ローカル・地域</category>
+    <category lang="ja">定時・総合</category>
+    <episode-num system="nhk-id">r3-130-2027010373103</episode-num>
+  </programme>
+  <programme start="20270103060003 +0900" stop="20270103065000 +0900" channel="NHKFM.Tokyo.jp">
+    <title lang="ja">古家正亨のＰＯＰ★Ａ　１２月２７日　ＭＩＮＺＹさんが登場！</title>
+    <desc lang="ja">今週のゲストは、先週に続き、長年にわたりＫ－ＰＯＰシーンをリードしてきたカリスマグループ２ＮＥ１のメンバーから、ソロアーティストとしても活躍されているＭＩＮＺＹさんが初登場！音楽の視点からアーティストの個性をひも解く企画では、３つのテーマで選曲をしていただきました！サプライズありの盛り沢山の５０分！どうぞお楽しみに！</desc>
+    <credits>
+      <actor role="司会">古家正亨</actor>
+      <actor role="ゲスト">ＭＩＮＺＹ（ｆｒｏｍ　２ＮＥ１）</actor>
+    </credits>
+    <category lang="ja">音楽</category>
+    <category lang="ja">海外ロック・ポップス</category>
+    <episode-num system="nhk-id">r3-130-2027010373187</episode-num>
+  </programme>
+  <programme start="20270103065000 +0900" stop="20270103065500 +0900" channel="NHKFM.Tokyo.jp">
+    <title lang="ja">みんなのうた「Ｋ２」／「願いの風と珊瑚礁」</title>
+    <desc lang="ja">「Ｋ２」うた：水曜日のカンパネラ。誰もが知るエベレストの陰でひっそりそびえる“世界第２位の山Ｋ２”の悲哀と誇りをユーモラスに歌う。／「願いの風と珊瑚礁」うた：高橋優。前向きなメッセージを歌い続けてきた高橋が、「願い」に思いを込め表現力豊かに歌いあげる。冬の日に、心温まる１曲をお届けする。</desc>
+    <category lang="ja">音楽</category>
+    <category lang="ja">国内ロック・ポップス</category>
+    <category lang="ja">童謡・キッズ</category>
+    <category lang="ja">バラエティ</category>
+    <category lang="ja">音楽バラエティ</category>
+    <episode-num system="nhk-id">r3-130-2027010373188</episode-num>
+  </programme>
+  <programme start="20270103065500 +0900" stop="20270103070003 +0900" channel="NHKFM.Tokyo.jp">
+    <title lang="ja">気象情報・交通情報（関東甲信越）</title>
+    <sub-title lang="ja">2027年01月03日午前06時55分</sub-title>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">ローカル・地域</category>
+    <category lang="ja">定時・総合</category>
+    <episode-num system="nhk-id">r3-130-2027010373111</episode-num>
+  </programme>
+  <programme start="20270103070003 +0900" stop="20270103071500 +0900" channel="NHKFM.Tokyo.jp">
+    <title lang="ja">ニュース</title>
+    <sub-title lang="ja">2027年01月03日午前07時00分</sub-title>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">定時・総合</category>
+    <episode-num system="nhk-id">r3-130-2027010373113</episode-num>
+  </programme>
+  <programme start="20270103071500 +0900" stop="20270103072000 +0900" channel="NHKFM.Tokyo.jp">
+    <title lang="ja">ニュース・気象情報（関東甲信越）</title>
+    <sub-title lang="ja">2027年01月03日午前07時15分</sub-title>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">ローカル・地域</category>
+    <category lang="ja">定時・総合</category>
+    <episode-num system="nhk-id">r3-130-2027010373114</episode-num>
+  </programme>
+  <programme start="20270103072000 +0900" stop="20270103082000 +0900" channel="NHKFM.Tokyo.jp">
+    <title lang="ja">新春謡曲狂言　番囃子「雲林院」（観世流）</title>
+    <desc lang="ja">観世流番囃子「雲林院」シテと地頭：梅若紀彰（うめわかきしょう）ワキ：宝生欣哉（ほうしょうきんや）ワキツレ：宝生朝哉（ほうしょうともや）笛：一噌隆之（いっそうたかゆき）小鼓：曽和正博（そわまさひろ）大鼓：柿原弘和（かきはらひろかず）太鼓：金春惣右衛門（こんぱるそうえもん）地謡：山崎正道（やまざきまさみち）角当直隆（かくとうなおたか）山中が晶（やまなかがしょう）川口晃平（かわぐちこうへい）</desc>
+    <credits>
+      <actor role="出演">梅若紀彰</actor>
+      <actor role="出演">宝生欣哉</actor>
+      <actor role="出演">宝生朝哉</actor>
+      <actor role="出演">一噌隆之</actor>
+      <actor role="出演">曽和正博</actor>
+      <actor role="出演">柿原弘和</actor>
+      <actor role="出演">金春惣右衛門</actor>
+      <actor role="出演">山崎正道</actor>
+      <actor role="出演">角当直隆</actor>
+      <actor role="出演">山中迓晶</actor>
+      <actor role="出演">川口晃平</actor>
+      <actor role="司会">水谷彰宏</actor>
+    </credits>
+    <category lang="ja">音楽</category>
+    <category lang="ja">民謡・邦楽</category>
+    <episode-num system="nhk-id">r3-130-2027010373190</episode-num>
+  </programme>
+  <programme start="20270103082000 +0900" stop="20270103083500 +0900" channel="NHKFM.Tokyo.jp">
+    <title lang="ja">新春吟詠　新年を寿ぐ</title>
+    <desc lang="ja">和田彩楓，土澤美岳，浅田聖謙，原田光玲子，伊東響峰，綿谷芳由，石垣清美，河野正明，石垣征山，【司会】浅野吏英</desc>
+    <credits>
+      <actor role="出演">和田彩楓</actor>
+      <actor role="出演">土澤美岳</actor>
+      <actor role="出演">浅田聖謙</actor>
+      <actor role="出演">原田光玲子</actor>
+      <actor role="出演">伊東響峰</actor>
+      <actor role="出演">綿谷芳由</actor>
+      <actor role="出演">石垣清美</actor>
+      <actor role="出演">河野正明</actor>
+      <actor role="出演">石垣征山</actor>
+      <actor role="司会">浅野吏英</actor>
+    </credits>
+    <episode-num system="nhk-id">r3-130-2027010373191</episode-num>
+  </programme>
+  <programme start="20270103083500 +0900" stop="20270103085000 +0900" channel="NHKFM.Tokyo.jp">
+    <title lang="ja">音の風景セレクション～年末年始特集２０２６～「新春音さんぽ」</title>
+    <sub-title lang="ja">セレクション〜年末年始特集2026〜 「新春音さんぽ」</sub-title>
+    <desc lang="ja">【初回放送】２０２７年１月１日【語り】後藤佑太郎　▽音の風景セレクション２０２６「新春音さんぽ」。日本各地の新年の風景を過去に放送した中から３本セレクトしてお届けします。「鎌倉の年明け」「吉備津の三味線もちつき」「乙女の舞　チャッキラコ」。ゆく年に思いを馳（は）せ、くる年に希望を抱く・・・。厳かに、そして華やかに新しい年を迎えた日本の音風景をお楽しみください。</desc>
+    <credits>
+      <actor role="語り">後藤佑太郎</actor>
+    </credits>
+    <category lang="ja">ドキュメンタリー/教養</category>
+    <category lang="ja">ドキュメンタリー全般</category>
+    <episode-num system="nhk-id">r3-130-2027010373192</episode-num>
+  </programme>
+  <programme start="20270103085000 +0900" stop="20270103090003 +0900" channel="NHKFM.Tokyo.jp">
+    <title lang="ja">らじるの時間　～年末年始もＮＨＫラジオ～　２０２７年始編</title>
+    <sub-title lang="ja">〜年末年始もNHKラジオ〜 2027年始編</sub-title>
+    <desc lang="ja">ＮＨＫラジオでお送りする番組の聴きどころをご紹介。今回は、年始に放送する番組についてです。ご案内・礒野佑子アナウンサー</desc>
+    <credits>
+      <actor role="アナウンサー">礒野佑子</actor>
+    </credits>
+    <category lang="ja">その他</category>
+    <episode-num system="nhk-id">r3-130-2027010373193</episode-num>
+  </programme>
+  <programme start="20270103090003 +0900" stop="20270103105500 +0900" channel="NHKFM.Tokyo.jp">
+    <title lang="ja">名演奏ライブラリー　選　日本を代表するフルート奏者　吉田雅夫</title>
+    <credits>
+      <presenter>満津岡信育</presenter>
+    </credits>
+    <category lang="ja">その他</category>
+    <category lang="ja">音楽</category>
+    <category lang="ja">クラシック・オペラ</category>
+    <episode-num system="nhk-id">r3-130-2027010373195</episode-num>
+  </programme>
+  <programme start="20270103105500 +0900" stop="20270103110003 +0900" channel="NHKFM.Tokyo.jp">
+    <title lang="ja">みんなのうた「ちちんぷいぷいケロケロりん」／「サマルカンドの猫の耳」</title>
+    <desc lang="ja">「ちちんぷいぷいケロケロりん」うた：どこでもジャンボリー！誰かを思う気持ちの暖かさを、明るいリズムにのせて歌いあげる。／「サマルカンドの猫の耳」うた：ヒカシュー、シルクロードの要衝として栄えたウズベキスタンの古都サマルカンド。悠久の時を生きる猫を主人公に、異国の風景と時を超える記憶を描き出す。</desc>
+    <category lang="ja">音楽</category>
+    <category lang="ja">国内ロック・ポップス</category>
+    <category lang="ja">童謡・キッズ</category>
+    <category lang="ja">バラエティ</category>
+    <category lang="ja">音楽バラエティ</category>
+    <episode-num system="nhk-id">r3-130-2027010373196</episode-num>
+  </programme>
+  <programme start="20270103110003 +0900" stop="20270103115000 +0900" channel="NHKFM.Tokyo.jp">
+    <title lang="ja">モノミユザーン　テリー・ライリーさんと物見遊山</title>
+    <desc lang="ja">２０２７年のお正月にふさわしい第７回のゲストは、正真正銘のレジェンド音楽家、テリー・ライリーさん！今回は渋谷のスタジオではなくテリーさんの現在の地元、山梨県は小淵沢をお訪ねします。普段は飄々としているＵ－ｚｈａａｎさんもやや緊張の面持ち▽ありがたくも無駄気味なお話、そして即興とは思えない演奏をたっぷりと▽番組後半は　テリーさんのお弟子さんのサラさんを加えインドの伝統音楽をじっくりお届けします。</desc>
+    <credits>
+      <actor role="司会">Ｕ－ｚｈａａｎ</actor>
+      <actor role="ゲスト">テリー・ライリー</actor>
+      <actor role="ゲスト">サラ</actor>
+    </credits>
+    <category lang="ja">その他</category>
+    <episode-num system="nhk-id">r3-130-2027010373198</episode-num>
+  </programme>
+  <programme start="20270103115000 +0900" stop="20270103115500 +0900" channel="NHKFM.Tokyo.jp">
+    <title lang="ja">みんなのうた「親知らず」／「こころ」</title>
+    <desc lang="ja">「親知らず」（２０１８年）作詞：関取　花、作曲：関取　花、うた：関取　花／「こころ」（２０１５年）作詞：真戸原直人、作曲：真戸原直人、うた：アンダーグラフ</desc>
+    <credits>
+      <actor role="出演">関取花</actor>
+      <actor role="出演">アンダーグラフ</actor>
+    </credits>
+    <category lang="ja">音楽</category>
+    <category lang="ja">国内ロック・ポップス</category>
+    <category lang="ja">童謡・キッズ</category>
+    <category lang="ja">バラエティ</category>
+    <category lang="ja">音楽バラエティ</category>
+    <episode-num system="nhk-id">r3-130-2027010373199</episode-num>
+  </programme>
+  <programme start="20270103115500 +0900" stop="20270103120003 +0900" channel="NHKFM.Tokyo.jp">
+    <title lang="ja">気象情報・交通情報（関東甲信越）</title>
+    <sub-title lang="ja">2027年01月03日午前11時55分</sub-title>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">定時・総合</category>
+    <episode-num system="nhk-id">r3-130-2027010373118</episode-num>
+  </programme>
+  <programme start="20270103120003 +0900" stop="20270103121000 +0900" channel="NHKFM.Tokyo.jp">
+    <title lang="ja">ニュース　正午のＮＨＫニュース</title>
+    <desc lang="ja">▽最新のニュースは「らじる★らじる」やポッドキャスト「ＮＨＫラジオニュース」からもお聴きいただけます</desc>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">定時・総合</category>
+    <episode-num system="nhk-id">r3-130-2027010373121</episode-num>
+  </programme>
+  <programme start="20270103121000 +0900" stop="20270103121500 +0900" channel="NHKFM.Tokyo.jp">
+    <title lang="ja">ニュース（関東甲信越）</title>
+    <sub-title lang="ja">2027年01月03日午後00時10分</sub-title>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">ローカル・地域</category>
+    <category lang="ja">定時・総合</category>
+    <episode-num system="nhk-id">r3-130-2027010373122</episode-num>
+  </programme>
+  <programme start="20270103121500 +0900" stop="20270103123000 +0900" channel="NHKFM.Tokyo.jp">
+    <title lang="ja">音の風景セレクション～年末年始特集２０２６～「波のまにまに」</title>
+    <sub-title lang="ja">セレクション〜年末年始特集2026〜 「波のまにまに」</sub-title>
+    <desc lang="ja">【初回放送】２０２６年１２月２９日【語り】後藤佑太郎　▽音の風景セレクション２０２６「波のまにまに」。過去に放送したシリーズ「波のまにまに」から３本をお届けします。北海道・宗谷岬から小笠原諸島父島、沖縄県・名護市の海岸など、日本各地の波の音に耳をすまし、ゆったりとくつろぐ癒しの１５分。極上のサウンドトリップをお楽しみください。</desc>
+    <credits>
+      <actor role="語り">後藤佑太郎</actor>
+    </credits>
+    <category lang="ja">ドキュメンタリー/教養</category>
+    <category lang="ja">ドキュメンタリー全般</category>
+    <episode-num system="nhk-id">r3-130-2027010373202</episode-num>
+  </programme>
+  <programme start="20270103123000 +0900" stop="20270103180003 +0900" channel="NHKFM.Tokyo.jp">
+    <title lang="ja">第８０回全日本学生音楽コンクール全国大会</title>
+    <desc lang="ja">２０２６年１１月２６日～１２月２日　横浜みなとみらいホール　小ホールで収録</desc>
+    <credits>
+      <actor role="アナウンサー">浅野里香</actor>
+    </credits>
+    <episode-num system="nhk-id">r3-130-2027010373203</episode-num>
+  </programme>
+  <programme start="20270103180003 +0900" stop="20270103185000 +0900" channel="NHKFM.Tokyo.jp">
+    <title lang="ja">岡田惠和　今宵、ロックバーで（４７１）</title>
+    <credits>
+      <actor role="ＤＪ">岡田惠和</actor>
+    </credits>
+    <category lang="ja">音楽</category>
+    <category lang="ja">国内ロック・ポップス</category>
+    <category lang="ja">海外ロック・ポップス</category>
+    <category lang="ja">ドラマ</category>
+    <category lang="ja">国内ドラマ</category>
+    <episode-num system="nhk-id">r3-130-2027010373205</episode-num>
+  </programme>
+  <programme start="20270103185000 +0900" stop="20270103190003 +0900" channel="NHKFM.Tokyo.jp">
+    <title lang="ja">ニュース・気象情報・交通情報（関東甲信越）</title>
+    <sub-title lang="ja">2027年01月03日午後06時50分</sub-title>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">ローカル・地域</category>
+    <category lang="ja">定時・総合</category>
+    <episode-num system="nhk-id">r3-130-2027010373144</episode-num>
+  </programme>
+  <programme start="20270103190003 +0900" stop="20270103192000 +0900" channel="NHKFM.Tokyo.jp">
+    <title lang="ja">ニュース　ＮＨＫきょうのニュース</title>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">定時・総合</category>
+    <episode-num system="nhk-id">r3-130-2027010373147</episode-num>
+  </programme>
+  <programme start="20270103192000 +0900" stop="20270103192500 +0900" channel="NHKFM.Tokyo.jp">
+    <title lang="ja">ニュース・気象情報（関東・山梨）</title>
+    <sub-title lang="ja">2027年01月03日午後07時20分</sub-title>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">ローカル・地域</category>
+    <category lang="ja">定時・総合</category>
+    <episode-num system="nhk-id">r3-130-2027010373148</episode-num>
+  </programme>
+  <programme start="20270103192500 +0900" stop="20270103202500 +0900" channel="NHKFM.Tokyo.jp">
+    <title lang="ja">ブラボー！オーケストラ　選　首席指揮者グランディが指揮する札幌交響楽団（２）</title>
+    <desc lang="ja">柴辻純子</desc>
+    <credits>
+      <actor>柴辻純子</actor>
+    </credits>
+    <category lang="ja">音楽</category>
+    <category lang="ja">クラシック・オペラ</category>
+    <category lang="ja">ライブ・コンサート</category>
+    <episode-num system="nhk-id">r3-130-2027010373208</episode-num>
+  </programme>
+  <programme start="20270103202500 +0900" stop="20270103203500 +0900" channel="NHKFM.Tokyo.jp">
+    <title lang="ja">らじるの時間　～年末年始もＮＨＫラジオ～　２０２７年始編</title>
+    <sub-title lang="ja">〜年末年始もNHKラジオ〜 2027年始編</sub-title>
+    <desc lang="ja">ＮＨＫラジオでお送りする番組の聴きどころをご紹介。今回は、年始に放送する番組についてです。ご案内・礒野佑子アナウンサー</desc>
+    <credits>
+      <actor role="アナウンサー">礒野佑子</actor>
+    </credits>
+    <category lang="ja">その他</category>
+    <episode-num system="nhk-id">r3-130-2027010373209</episode-num>
+  </programme>
+  <programme start="20270103203500 +0900" stop="20270103204500 +0900" channel="NHKFM.Tokyo.jp">
+    <title lang="ja">又吉・児玉・向井のあとは寝るだけの時間～１０ｍｉｎ．～</title>
+    <sub-title lang="ja">〜10min.〜</sub-title>
+    <desc lang="ja">ＮＨＫラジオの人気番組「又吉・児玉・向井のあとは寝るだけの時間」の空気を感じ、体験して頂く１０分間です！毎週月曜夜２１時５分から２１時５５分までＮＨＫＡＭの生放送でもお待ちしております！</desc>
+    <credits>
+      <actor role="出演">又吉直樹</actor>
+      <actor role="出演">向井慧</actor>
+      <actor role="出演">児玉智洋</actor>
+    </credits>
+    <category lang="ja">その他</category>
+    <episode-num system="nhk-id">r3-130-2027010373210</episode-num>
+  </programme>
+  <programme start="20270103204500 +0900" stop="20270103210003 +0900" channel="NHKFM.Tokyo.jp">
+    <title lang="ja">ジャズＳＰアワー１５ｍｉｎ．　＃８　ハリー・ジェイムス楽団</title>
+    <desc lang="ja">【ＤＪ】瀬谷徹</desc>
+    <credits>
+      <actor role="ＤＪ">瀬谷徹</actor>
+    </credits>
+    <category lang="ja">音楽</category>
+    <category lang="ja">ジャズ・フュージョン</category>
+    <episode-num system="nhk-id">r3-130-2027010373211</episode-num>
+  </programme>
+  <programme start="20270103210003 +0900" stop="20270103215000 +0900" channel="NHKFM.Tokyo.jp">
+    <title lang="ja">望海風斗のサウンドイマジン　アンコール　読売演劇大賞受賞特集</title>
+    <desc lang="ja">今夜は、望海が受賞した「読売演劇大賞」受賞記念回の再放送です</desc>
+    <credits>
+      <actor role="司会">望海風斗</actor>
+    </credits>
+    <category lang="ja">音楽</category>
+    <category lang="ja">国内ロック・ポップス</category>
+    <category lang="ja">劇場/公演</category>
+    <category lang="ja">ミュージカル</category>
+    <episode-num system="nhk-id">r3-130-2027010373213</episode-num>
+  </programme>
+  <programme start="20270103215000 +0900" stop="20270103224000 +0900" channel="NHKFM.Tokyo.jp">
+    <title lang="ja">挾間美帆のジャズ・ヴォヤージュ　＃１０９　モチベーションを上げるＪＡＺＺ</title>
+    <desc lang="ja">２０２７年最初の放送は「モチベーションを上げるＪＡＺＺ」特集。リスナーのみなさんからのリクエスト、メッセージと共にお送りします。初めて聴いてからずっと心に残っているナンバーやゴキゲンな演奏。やる気やテンションが上がること間違いなしの巨匠ジャズミュージシャンたちによる名曲がそろっています。新しい年の始まりにぜひお楽しみください！</desc>
+    <credits>
+      <actor>挾間美帆</actor>
+    </credits>
+    <category lang="ja">音楽</category>
+    <category lang="ja">ジャズ・フュージョン</category>
+    <episode-num system="nhk-id">r3-130-2027010373214</episode-num>
+  </programme>
+  <programme start="20270103224000 +0900" stop="20270103233000 +0900" channel="NHKFM.Tokyo.jp">
+    <title lang="ja">江﨑文武のＢｏｒｄｅｒｌｅｓｓ　Ｍｕｓｉｃ　Ｄｉｇ！</title>
+    <sub-title lang="ja">Hit Music Dig! 〜『結び』&amp;『悲しみがとまらない』パート2</sub-title>
+    <desc lang="ja">ヒット曲を出発点にその影響やルーツをたどる「Ｈｉｔ　Ｍｕｓｉｃ　Ｄｉｇ！」。前回に引き続きＡｙｕｍｕ　Ｉｍａｚｕ『結び』と、杏里『悲しみがとまらない』、２つの楽曲を様々な角度から掘り下げます。ＮＨＫ紅白歌合戦出場も話題となったＡｙｕｍｕ　Ｉｍａｚｕと杏里。２人の楽曲にはどんな工夫が施されているか。時代やジャンルも違う２曲を行き来しながら、ポップミュージックの面白さを見つめます。</desc>
+    <credits>
+      <actor role="ＤＪ">江﨑文武</actor>
+    </credits>
+    <category lang="ja">音楽</category>
+    <category lang="ja">国内ロック・ポップス</category>
+    <category lang="ja">海外ロック・ポップス</category>
+    <category lang="ja">趣味/教育</category>
+    <category lang="ja">音楽・美術・工芸</category>
+    <episode-num system="nhk-id">r3-130-2027010373215</episode-num>
+  </programme>
+  <programme start="20270103233000 +0900" stop="20270104010003 +0900" channel="NHKFM.Tokyo.jp">
+    <title lang="ja">眠れない貴女（あなた）へ　セレクション【ゲスト】コカドケンタロウ</title>
+    <desc lang="ja">２０２６年８月に放送した回を再び。ハピネスミュージックのテーマは「珍道中」。サロン・ド・ビジューのコーナーは、夏休みプチスペシャルということで、ロッチのコカドケンタロウさんをスタジオにお迎えしての対談。コカドさんが芸人になった経緯、中岡創一さんとコンビを組んだきっかけ、趣味がなかなか長続きしない中で、純粋に好きなものを見つけようと考えミシンにたどり着いたことなど、興味深いお話を伺いました。　　</desc>
+    <credits>
+      <actor role="ＤＪ">和田明日香</actor>
+      <actor role="ゲスト">コカドケンタロウ</actor>
+    </credits>
+    <category lang="ja">音楽</category>
+    <category lang="ja">その他</category>
+    <category lang="ja">ドキュメンタリー/教養</category>
+    <category lang="ja">インタビュー・討論</category>
+    <category lang="ja">福祉</category>
+    <category lang="ja">社会福祉</category>
+    <episode-num system="nhk-id">r3-130-2027010373216</episode-num>
+  </programme>
+  <programme start="20270104010003 +0900" stop="20270104011500 +0900" channel="NHKFM.Tokyo.jp">
+    <title lang="ja">まいにちハングル講座　あなたと語る１００のことば（６１）</title>
+    <desc lang="ja">【講師】九州大学大学院准教授…辻野裕紀，【出演】イ・ユンジョン，イ・ドンホン</desc>
+    <credits>
+      <actor role="講師">辻野裕紀</actor>
+      <actor role="出演">イ・ユンジョン</actor>
+      <actor role="出演">イ・ドンホン</actor>
+    </credits>
+    <category lang="ja">趣味/教育</category>
+    <category lang="ja">会話・語学</category>
+    <category lang="ja">生涯教育・資格</category>
+    <category lang="ja">大学生・受験</category>
+    <episode-num system="nhk-id">r3-130-2027010473328</episode-num>
+  </programme>
+  <programme start="20270104011500 +0900" stop="20270104013000 +0900" channel="NHKFM.Tokyo.jp">
+    <title lang="ja">まいにち中国語　言いたいことを「完コピ」しよう！（３７）</title>
+    <sub-title lang="ja">言いたいことを「完コピ」しよう! (37)もしもし、...</sub-title>
+    <desc lang="ja">第３３課　もしもし、…</desc>
+    <credits>
+      <actor role="講師">高木美鳥</actor>
+      <actor role="出演">呉志剛</actor>
+      <actor role="出演">劉セイラ</actor>
+    </credits>
+    <category lang="ja">趣味/教育</category>
+    <category lang="ja">会話・語学</category>
+    <category lang="ja">生涯教育・資格</category>
+    <category lang="ja">大学生・受験</category>
+    <episode-num system="nhk-id">r3-130-2027010473329</episode-num>
+  </programme>
+  <programme start="20270104013000 +0900" stop="20270104014500 +0900" channel="NHKFM.Tokyo.jp">
+    <title lang="ja">まいにちドイツ語　初級編　声に出して楽しいドイツ語（３７）</title>
+    <desc lang="ja">　</desc>
+    <credits>
+      <actor role="講師">草本晶</actor>
+      <actor role="出演">Ｊｅｎｎａ　Ｒ</actor>
+      <actor role="出演">Ｎｉｋｌａｓ　Ｈｕｄａ</actor>
+    </credits>
+    <category lang="ja">趣味/教育</category>
+    <category lang="ja">会話・語学</category>
+    <category lang="ja">生涯教育・資格</category>
+    <category lang="ja">大学生・受験</category>
+    <episode-num system="nhk-id">r3-130-2027010473330</episode-num>
+  </programme>
+  <programme start="20270104014500 +0900" stop="20270104020003 +0900" channel="NHKFM.Tokyo.jp">
+    <title lang="ja">まいにちスペイン語　初級編　話したくなるスペイン語（３７）</title>
+    <desc lang="ja">　</desc>
+    <credits>
+      <actor role="講師">齋藤華子</actor>
+      <actor role="出演">ＰＡＬＯＭＡ　ＴＲＥＮＡＤＯ</actor>
+      <actor role="出演">イルヴィン孝次</actor>
+    </credits>
+    <category lang="ja">趣味/教育</category>
+    <category lang="ja">会話・語学</category>
+    <category lang="ja">生涯教育・資格</category>
+    <category lang="ja">大学生・受験</category>
+    <episode-num system="nhk-id">r3-130-2027010473331</episode-num>
+  </programme>
+  <programme start="20270104020003 +0900" stop="20270104021500 +0900" channel="NHKFM.Tokyo.jp">
+    <title lang="ja">まいにちフランス語　初級編　つながる！自己表現の会話術（３７）</title>
+    <desc lang="ja">　</desc>
+    <credits>
+      <actor role="講師">中條健志</actor>
+      <actor role="出演">コリーヌ・マユ</actor>
+    </credits>
+    <category lang="ja">趣味/教育</category>
+    <category lang="ja">会話・語学</category>
+    <category lang="ja">生涯教育・資格</category>
+    <category lang="ja">大学生・受験</category>
+    <episode-num system="nhk-id">r3-130-2027010473333</episode-num>
+  </programme>
+  <programme start="20270104021500 +0900" stop="20270104023000 +0900" channel="NHKFM.Tokyo.jp">
+    <title lang="ja">まいにちイタリア語　初級編　声に出そう！イタリア語（１）</title>
+    <credits>
+      <actor role="講師">張あさ子</actor>
+      <actor role="出演">アンナマリアマッツオーネ</actor>
+    </credits>
+    <category lang="ja">趣味/教育</category>
+    <category lang="ja">会話・語学</category>
+    <category lang="ja">生涯教育・資格</category>
+    <category lang="ja">大学生・受験</category>
+    <episode-num system="nhk-id">r3-130-2027010473334</episode-num>
+  </programme>
+  <programme start="20270104023000 +0900" stop="20270104024500 +0900" channel="NHKFM.Tokyo.jp">
+    <title lang="ja">まいにちロシア語　初級編　音楽のロシア語、ロシア語の音楽（３７）</title>
+    <desc lang="ja">　</desc>
+    <credits>
+      <actor role="講師">高橋健一郎</actor>
+      <actor role="出演">ウラノフスカヤ・キセニア</actor>
+      <actor role="出演">ヴィタリ・ユシュマノフ</actor>
+    </credits>
+    <category lang="ja">趣味/教育</category>
+    <category lang="ja">会話・語学</category>
+    <category lang="ja">大学生・受験</category>
+    <category lang="ja">生涯教育・資格</category>
+    <episode-num system="nhk-id">r3-130-2027010473335</episode-num>
+  </programme>
+  <programme start="20270104024500 +0900" stop="20270104030003 +0900" channel="NHKFM.Tokyo.jp">
+    <title lang="ja">お話でてこい「北風に会いにいった男の子」</title>
+    <desc lang="ja">【脚色】横山一真【語り】香椎くに子</desc>
+    <credits>
+      <actor role="語り">香椎くに子</actor>
+      <actor role="脚色">横山一真</actor>
+    </credits>
+    <category lang="ja">趣味/教育</category>
+    <category lang="ja">幼児・小学生</category>
+    <category lang="ja">ドキュメンタリー/教養</category>
+    <category lang="ja">文学・文芸</category>
+    <episode-num system="nhk-id">r3-130-2027010473336</episode-num>
+  </programme>
+  <programme start="20270104030003 +0900" stop="20270104031500 +0900" channel="NHKFM.Tokyo.jp">
+    <title lang="ja">おしゃべりな古典教室　落語で年越し・初笑い（１）</title>
+    <desc lang="ja">あけましておめでとうございます。庶民にとって年越しが、現代よりも大切な季節だった江戸時代以来、寄席では年末年始に特別な噺（はなし）が語られています。師走半ばのすす払いが終わると「笑い納め」。年が明ければ「笑い初め・初笑い」。まずは江戸落語、お正月のめでたい滑稽話「御慶（ぎょけい）」を、柳家小さん、昭和４４年の名演でお聴きください。明るい新年になりますように。</desc>
+    <credits>
+      <actor role="出演">木ノ下裕一</actor>
+      <actor role="出演">南沢奈央</actor>
+      <actor role="語り">柳家小さん</actor>
+    </credits>
+    <category lang="ja">ドキュメンタリー/教養</category>
+    <category lang="ja">カルチャー・伝統文化</category>
+    <category lang="ja">文学・文芸</category>
+    <category lang="ja">趣味/教育</category>
+    <category lang="ja">生涯教育・資格</category>
+    <episode-num system="nhk-id">r3-130-2027010473338</episode-num>
+  </programme>
+  <programme start="20270104031500 +0900" stop="20270104033000 +0900" channel="NHKFM.Tokyo.jp">
+    <title lang="ja">おしゃべりな古典教室　落語で年越し・初笑い（２）</title>
+    <desc lang="ja">年越し・初笑いの落語を楽しむ後半は上方落語です。大晦日の寺院での出来事を描いた人情・怪談話「除夜の雪」。桂米朝、平成２年の録音をお楽しみください。エンディング曲はゴスペラーズの「Ａ　ＨＡＰＰＹ　ＮＥＷ　ＹＥＡＲ」です。</desc>
+    <credits>
+      <actor role="出演">木ノ下裕一</actor>
+      <actor role="出演">南沢奈央</actor>
+      <actor role="語り">桂米朝</actor>
+    </credits>
+    <category lang="ja">ドキュメンタリー/教養</category>
+    <category lang="ja">カルチャー・伝統文化</category>
+    <category lang="ja">文学・文芸</category>
+    <category lang="ja">趣味/教育</category>
+    <category lang="ja">生涯教育・資格</category>
+    <episode-num system="nhk-id">r3-130-2027010473339</episode-num>
+  </programme>
+  <programme start="20270104033000 +0900" stop="20270104040003 +0900" channel="NHKFM.Tokyo.jp">
+    <title lang="ja">カルチャーラジオ　ベートーヴェン　名曲でたどるその生涯（１）若き天才</title>
+    <sub-title lang="ja">ベートーヴェン 名曲でたどるその生涯 (1)若き天才、ウィーンへ</sub-title>
+    <desc lang="ja">２０２７年は作曲家ベートーヴェン没後２００年の節目の年です。その音楽はなぜ時代を越えて今なお私たちの心を動かすのでしょうか。ピアニストで作曲家の中山博之さんが実際に演奏しながら解説しますｓ第１回は幼少期のエピソードからウィーンで注目されるまでの歩み。演奏する曲は「ピアノソナタ第８番『悲愴』」です。幼少期からウィーンでの新生活までの経験が、ハ短調で始まる冒頭部分にどう反映されているのかを考察します。</desc>
+    <credits>
+      <actor role="出演">中山博之</actor>
+    </credits>
+    <category lang="ja">ドキュメンタリー/教養</category>
+    <category lang="ja">カルチャー・伝統文化</category>
+    <category lang="ja">文学・文芸</category>
+    <category lang="ja">自然・動物・環境</category>
+    <episode-num system="nhk-id">r3-130-2027010473340</episode-num>
+  </programme>
+  <programme start="20270104040003 +0900" stop="20270104045000 +0900" channel="NHKFM.Tokyo.jp">
+    <title lang="ja">リワインドタイム　言葉</title>
+    <desc lang="ja">“あのころの私…”　いつか聴いたメロディーが、過ぎ去った日の自身を思い浮かばせます。”この曲は…なに？”　初めて聴いた歌声から、きっと何かが見つかります。</desc>
+    <category lang="ja">音楽</category>
+    <category lang="ja">国内ロック・ポップス</category>
+    <category lang="ja">海外ロック・ポップス</category>
+    <category lang="ja">その他</category>
+    <episode-num system="nhk-id">r3-130-2027010473342</episode-num>
+  </programme>
+  <programme start="20270104045000 +0900" stop="20270104045500 +0900" channel="NHKFM.Tokyo.jp">
+    <title lang="ja">エターナル　ナンバーズ５ｍｉｎ．　▽＃１９　リベルタンゴ</title>
+    <desc lang="ja">中條誠子</desc>
+    <credits>
+      <actor role="アナウンサー">中條誠子</actor>
+    </credits>
+    <category lang="ja">音楽</category>
+    <category lang="ja">その他</category>
+    <episode-num system="nhk-id">r3-130-2027010473343</episode-num>
+  </programme>
+  <programme start="20270104045500 +0900" stop="20270104050003 +0900" channel="NHKFM.Tokyo.jp">
+    <title lang="ja">音楽</title>
+    <category lang="ja">音楽</category>
+    <category lang="ja">その他</category>
+    <episode-num system="nhk-id">r3-130-2027010473344</episode-num>
   </programme>
 </tv>
