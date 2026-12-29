@@ -1,7 +1,7 @@
 {
   "WAVVE": {
-    "UPDATED": "2026-12-23T23:50:45.893173",
-    "TOTAL": 171,
+    "UPDATED": "2026-12-29T02:35:48.307689",
+    "TOTAL": 170,
     "CHANNELS": [
       { "Name": "KBS 1TV", "Icon_url": "https://image.wavve.com/channel_mgmt/image/K01_square_20250731211949.png", "ServiceId": "K01" },
       { "Name": "KBS 2TV", "Icon_url": "https://image.wavve.com/channel_mgmt/image/K02_square_20250731212021.png", "ServiceId": "K02" },
@@ -52,7 +52,6 @@
       { "Name": "MBC Drama", "Icon_url": "https://image.wavve.com/channel_mgmt/image/M02_square_20250801143309.png", "ServiceId": "M02" },
       { "Name": "MBC Every1", "Icon_url": "https://image.wavve.com/channel_mgmt/image/M03_square_20250801143347.png", "ServiceId": "M03" },
       { "Name": "MBC ON", "Icon_url": "https://image.wavve.com/channel_mgmt/image/M14_square_20250801143717.png", "ServiceId": "M14" },
-      { "Name": "MBN 플러스", "Icon_url": "https://image.wavve.com/channel_mgmt/image/C2402_square_20250731141453.png", "ServiceId": "C2402" },
       { "Name": "채널A 플러스", "Icon_url": "https://image.wavve.com/channel_mgmt/image/C2502_square_20250731141641.png", "ServiceId": "C2502" },
       { "Name": "TV CHOSUN2", "Icon_url": "https://image.wavve.com/channel_mgmt/image/C2602_square_20250731141731.png", "ServiceId": "C2602" },
       { "Name": "EDGETV", "Icon_url": "https://image.wavve.com/channel_mgmt/image/X01_square_20250801151403.png", "ServiceId": "X01" },
@@ -850,7 +849,7 @@
     ]
   },
   "LG": {
-    "UPDATED": "2026-12-23T23:50:45.893206",
+    "UPDATED": "2026-12-29T03:01:02.918959",
     "TOTAL": 347,
     "CHANNELS": [
       { "Name": "CJ온스타일플러스", "No": "0", "ServiceId": "781", "Category": "홈쇼핑" },
