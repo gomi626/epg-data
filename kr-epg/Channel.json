@@ -856,8 +856,8 @@
     ]
   },
   "TVING": {
-    "UPDATED": "2026-12-27T23:13:52.198796",
-    "TOTAL": 188,
+    "UPDATED": "2027-01-01T00:55:00.080173",
+    "TOTAL": 195,
     "CHANNELS": [
       {
         "Name": "tvN",
@@ -1260,6 +1260,12 @@
         "Icon_url": "https://image.tving.com/ntgs/contents/CTC/caic/CAIC0100/ko/20251022/0134/C52194.png",
         "ServiceId": "C52194",
         "Category": "음악/오락"
+      },
+      {
+        "Name": "2026-2027 KCC 프로농구",
+        "Icon_url": "https://image.tving.com/ntgs/contents/CTC/caic/CAIC2300/ko/20260922/2332/C52207.png",
+        "ServiceId": "C52207",
+        "Category": "스포츠/취미"
       },
       {
         "Name": "삼시세끼 Light",
@@ -1706,6 +1712,42 @@
         "Category": "드라마"
       },
       {
+        "Name": "100일의 거짓말",
+        "Icon_url": "https://image.tving.com/ntgs/contents/CTC/caic/CAIC0100/ko/20261231/0038/C52611.png",
+        "ServiceId": "C52611",
+        "Category": "드라마"
+      },
+      {
+        "Name": "두 번째 시그널",
+        "Icon_url": "https://image.tving.com/ntgs/contents/CTC/caic/CAIC0100/ko/20261231/0042/C52612.png",
+        "ServiceId": "C52612",
+        "Category": "드라마"
+      },
+      {
+        "Name": "뜨거운 안녕",
+        "Icon_url": "https://image.tving.com/ntgs/contents/CTC/caic/CAIC0100/ko/20261231/0047/C52613.png",
+        "ServiceId": "C52613",
+        "Category": "드라마"
+      },
+      {
+        "Name": "보검매직컬2",
+        "Icon_url": "https://image.tving.com/ntgs/contents/CTC/caic/CAIC0100/ko/20261231/0052/C52614.png",
+        "ServiceId": "C52614",
+        "Category": "음악/오락"
+      },
+      {
+        "Name": "그냥사람친구",
+        "Icon_url": "https://image.tving.com/ntgs/contents/CTC/caic/CAIC0100/ko/20261231/0055/C52615.png",
+        "ServiceId": "C52615",
+        "Category": "음악/오락"
+      },
+      {
+        "Name": "무쇠소녀단3",
+        "Icon_url": "https://image.tving.com/ntgs/contents/CTC/caic/CAIC0100/ko/20261231/0058/C52616.png",
+        "ServiceId": "C52616",
+        "Category": "음악/오락"
+      },
+      {
         "Name": "응답하라 1997",
         "Icon_url": "https://image.tving.com/ntgs/contents/CTC/caic/CAIC0100/ko/20241024/1001/C04761.png",
         "ServiceId": "C04761",
@@ -1990,7 +2032,7 @@
     ]
   },
   "NAVER": {
-    "UPDATED": "2026-12-27T23:13:52.198841",
+    "UPDATED": "2027-01-01T00:55:00.080208",
     "TOTAL": 473,
     "CHANNELS": [
       {
