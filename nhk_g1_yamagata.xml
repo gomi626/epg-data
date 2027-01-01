@@ -6,671 +6,6 @@
     <display-name>NHK G</display-name>
     <icon src="https://img.nhk.jp/common/broadcastservice/bs/g1/g1-logo_1080x1080.png" />
   </channel>
-  <programme start="20261231050000 +0900" stop="20261231051000 +0900" channel="NHKG.Yamagata.jp">
-    <title lang="ja">ニュース・気象情報</title>
-    <sub-title lang="ja">2026年12月31日午前05時00分</sub-title>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">定時・総合</category>
-    <episode-num system="nhk-id">g1-060-2026123104553</episode-num>
-  </programme>
-  <programme start="20261231051000 +0900" stop="20261231054900 +0900" channel="NHKG.Yamagata.jp">
-    <title lang="ja">皇室この一年</title>
-    <desc lang="ja">ことしも国内外へ足を運び様々な立場の人たちと交流を深められた天皇皇后両陛下と皇族方。両陛下は９月に熊本地震の被災地を訪ね、避難生活を続ける人たちに言葉をかけられた。また日本と戦火を交えた歴史があるオランダを訪問し、戦没者記念碑に花を供えられた。秋篠宮ご夫妻は能登地方を訪ね、国の天然記念物・トキの保護活動に取り組む人たちを労われた。若い皇族の方々も活動の幅を広げられた令和８年、皇室の一年を見つめる。</desc>
-    <credits>
-      <actor role="語り">兼清麻美</actor>
-    </credits>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">特集・ドキュメント</category>
-    <episode-num system="nhk-id">g1-060-2026123104554</episode-num>
-  </programme>
-  <programme start="20261231054900 +0900" stop="20261231055000 +0900" channel="NHKG.Yamagata.jp">
-    <title lang="ja">紅白なび　ピンク・レディー</title>
-    <sub-title lang="ja">1分 ピンク・レディー</sub-title>
-    <desc lang="ja">２６年ぶりに紅白のステージにピンク・レディーが帰ってくる！</desc>
-    <credits>
-      <actor role="出演">未唯</actor>
-      <actor role="出演">増田恵子</actor>
-    </credits>
-    <category lang="ja">音楽</category>
-    <category lang="ja">国内ロック・ポップス</category>
-    <episode-num system="nhk-id">g1-060-2026123111023</episode-num>
-  </programme>
-  <programme start="20261231055000 +0900" stop="20261231055100 +0900" channel="NHKG.Yamagata.jp">
-    <title lang="ja">天皇杯・皇后杯サッカーＰＲ</title>
-    <sub-title lang="ja">天皇杯・皇后杯サッカー1分PR</sub-title>
-    <desc lang="ja">２０２７年元日、男女のサッカー日本一が決まる！第１０６回天皇杯、第４８回皇后杯。１５年ぶりの決勝同日開催！数々の日本を代表する選手たちがタイトルに挑み、歴史に名を刻んできた。元日決勝に進んできたチームによる一発勝、どんなドラマが生まれるのか！２つの大会を総合テレビで生中継、ＮＨＫ　ＯＮＥでも同時・見逃し配信！</desc>
-    <credits>
-      <actor role="語り">濱野大輝</actor>
-    </credits>
-    <category lang="ja">情報/ワイドショー</category>
-    <category lang="ja">番組紹介・お知らせ</category>
-    <category lang="ja">スポーツ</category>
-    <category lang="ja">サッカー</category>
-    <episode-num system="nhk-id">g1-060-2026123110015</episode-num>
-  </programme>
-  <programme start="20261231055100 +0900" stop="20261231055300 +0900" channel="NHKG.Yamagata.jp">
-    <title lang="ja">正月時代劇「復讐の追憶」　２分ＰＲ</title>
-    <desc lang="ja">実録時代小説の傑作、吉村昭「敵討」を豪華キャストで完全映像化！幕末に実在した復讐劇を、戦慄の政治的陰謀、年齢を超えた男同士の友情と壮絶なアクションでスリリングに描く。【出演】渡辺謙／柿澤勇人／萩原聖人　要潤　矢本悠馬　矢野聖人　神尾佑　高岡早紀／髙嶋政宏・風間杜夫／相島一之　羽場裕一　中原丈雄　加藤雅也　滝藤賢一／中村勘九郎ほか　２０２７年元日夜９時　総合／ＢＳＰ４Ｋで放送。</desc>
-    <credits>
-      <actor role="出演">渡辺謙</actor>
-      <actor role="出演">柿澤勇人</actor>
-      <actor role="出演">中村勘九郎</actor>
-    </credits>
-    <category lang="ja">ドラマ</category>
-    <category lang="ja">国内ドラマ</category>
-    <category lang="ja">情報/ワイドショー</category>
-    <category lang="ja">番組紹介・お知らせ</category>
-    <episode-num system="nhk-id">g1-060-2026123110018</episode-num>
-  </programme>
-  <programme start="20261231055300 +0900" stop="20261231055400 +0900" channel="NHKG.Yamagata.jp">
-    <title lang="ja">「ＳＥＣＲＥＴ　ＳＵＳＨＩ」１分ＰＲ</title>
-    <sub-title lang="ja">1分PR ver.2</sub-title>
-    <category lang="ja">情報/ワイドショー</category>
-    <category lang="ja">番組紹介・お知らせ</category>
-    <category lang="ja">ドキュメンタリー/教養</category>
-    <category lang="ja">カルチャー・伝統文化</category>
-    <episode-num system="nhk-id">g1-060-2026123110016</episode-num>
-  </programme>
-  <programme start="20261231055400 +0900" stop="20261231060000 +0900" channel="NHKG.Yamagata.jp">
-    <title lang="ja">冬のアニメまとめＰＲ　１月スタート！注目の４番組</title>
-    <sub-title lang="ja">1月スタート!注目の4番組 「if魔フィア」「マロニエ」「もういっぽん!」「ひらやすみ」</sub-title>
-    <desc lang="ja">＜冬のＮＨＫアニメ＞４番組の見どころを紹介▼１／４スタート！総合テレビ　毎週（月）夜１１：００「魔入りました！入間くん　ｉｆ　Ｅｐｉｓｏｄｅ　ｏｆ　魔フィア」▼Ｅテレ　毎週（土）午後６：２５放送中「マロニエ王国の七人の騎士」▼１／３スタート！Ｅテレ　毎週（日）午後５：００「もういっぽん！」▼１／９スタート！総合テレビ　毎週（土）夜１１：４５「ひらやすみ」●ＮＨＫ　ＯＮＥ配信視聴でもご覧いただけます</desc>
-    <credits>
-      <actor role="語り">庄司宇芽香</actor>
-    </credits>
-    <category lang="ja">情報/ワイドショー</category>
-    <category lang="ja">番組紹介・お知らせ</category>
-    <category lang="ja">アニメ/特撮</category>
-    <category lang="ja">国内アニメ</category>
-    <episode-num system="nhk-id">g1-060-2026123110019</episode-num>
-  </programme>
-  <programme start="20261231060000 +0900" stop="20261231061000 +0900" channel="NHKG.Yamagata.jp">
-    <title lang="ja">ニュース</title>
-    <sub-title lang="ja">2026年12月31日午前06時00分</sub-title>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">定時・総合</category>
-    <episode-num system="nhk-id">g1-060-2026123104556</episode-num>
-  </programme>
-  <programme start="20261231061000 +0900" stop="20261231064800 +0900" channel="NHKG.Yamagata.jp">
-    <title lang="ja">令和８年　大相撲この１年</title>
-    <sub-title lang="ja">大相撲この一年</sub-title>
-    <desc lang="ja">ことしの大相撲は６場所中４場所で優勝決定戦までもつれ込む大混戦！前半で安青錦、霧島、若隆景が賜杯を手にする一方で、２人の横綱、大の里と豊昇龍はケガや不調に苦しんだ。それぞれの苦難や試練をどう乗り越えようとしていたのか？大の里と豊昇龍のインタビューを通じて２人の横綱の思いに迫る。優勝争いを演じた熱海富士、若元春、幕内最年長４２歳の玉鷲、最年少２１歳の藤ノ川ら注目力士の奮闘ぶりも！</desc>
-    <credits>
-      <actor role="出演">大の里泰輝</actor>
-      <actor role="出演">豊昇龍智勝</actor>
-      <actor role="語り">斎藤希実子</actor>
-    </credits>
-    <category lang="ja">スポーツ</category>
-    <category lang="ja">相撲・格闘技</category>
-    <episode-num system="nhk-id">g1-060-2026123105685</episode-num>
-  </programme>
-  <programme start="20261231064800 +0900" stop="20261231065400 +0900" channel="NHKG.Yamagata.jp">
-    <title lang="ja">紅白歌合戦司会の堺雅人さん出演ＮＨＫスペシャル「シリーズ文明の起源」</title>
-    <sub-title lang="ja">4分PR</sub-title>
-    <desc lang="ja">紅白歌合戦の司会を務める堺雅人さん。来年２月、堺さんがナビゲーターとして出演するＮＨＫスペシャルのシリーズ「文明の起源」がスタート。世界各地の新発見から、古代文明の知られざる源流を描く。南米の密林に眠っていた、アマゾンの古代都市。ヨーロッパの古代文明の礎となった、謎多き海の民・フェニキア。日本のルーツ・縄文時代に秘められた、超持続社会の知恵と技術。人類史の常識をくつがえす、新シリーズを紹介する。</desc>
-    <category lang="ja">情報/ワイドショー</category>
-    <category lang="ja">番組紹介・お知らせ</category>
-    <category lang="ja">ドキュメンタリー/教養</category>
-    <category lang="ja">歴史・紀行</category>
-    <category lang="ja">カルチャー・伝統文化</category>
-    <episode-num system="nhk-id">g1-060-2026123110024</episode-num>
-  </programme>
-  <programme start="20261231065400 +0900" stop="20261231065600 +0900" channel="NHKG.Yamagata.jp">
-    <title lang="ja">気象情報</title>
-    <sub-title lang="ja">2026年12月31日午前06時54分</sub-title>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">天気</category>
-    <episode-num system="nhk-id">g1-060-2026123104558</episode-num>
-  </programme>
-  <programme start="20261231065600 +0900" stop="20261231070000 +0900" channel="NHKG.Yamagata.jp">
-    <title lang="ja">気象情報（東北）</title>
-    <sub-title lang="ja">2026年12月31日午前06時56分</sub-title>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">天気</category>
-    <episode-num system="nhk-id">g1-060-2026123140860</episode-num>
-  </programme>
-  <programme start="20261231070000 +0900" stop="20261231071500 +0900" channel="NHKG.Yamagata.jp">
-    <title lang="ja">ニュース</title>
-    <sub-title lang="ja">2026年12月31日午前07時00分</sub-title>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">定時・総合</category>
-    <episode-num system="nhk-id">g1-060-2026123104564</episode-num>
-  </programme>
-  <programme start="20261231071500 +0900" stop="20261231072000 +0900" channel="NHKG.Yamagata.jp">
-    <title lang="ja">ニュース・気象情報（東北）</title>
-    <sub-title lang="ja">2026年12月31日午前07時15分</sub-title>
-    <desc lang="ja">▽最新のニュース　▽気象情報</desc>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">ローカル・地域</category>
-    <episode-num system="nhk-id">g1-060-2026123140861</episode-num>
-  </programme>
-  <programme start="20261231072000 +0900" stop="20261231081900 +0900" channel="NHKG.Yamagata.jp">
-    <title lang="ja">ＮＨＫスペシャル　大谷翔平２０２６ロングインタビュー　岐路に立つ二刀流</title>
-    <sub-title lang="ja">メジャーリーガー大谷翔平 2026 岐路に立つ二刀流</sub-title>
-    <desc lang="ja">開幕直後の快進撃から一転、度重なる故障と不振に苦しんだ２０２６年の大谷翔平。現地メディアから「二刀流限界論」も吹き荒れた。これは二刀流の終わりの始まりか、それとも進化の過程なのかー。ロングインタビューで語ったのは、過酷な現代野球の中で高みを目指す冷徹な視線、そして不振の裏にあった知られざる葛藤や覚悟。ドジャース首脳陣や恩師・栗山英樹の視点も交え、大谷だけが見つめる“誰も見たことのない景色”に迫る。</desc>
-    <category lang="ja">スポーツ</category>
-    <category lang="ja">野球</category>
-    <category lang="ja">ドキュメンタリー/教養</category>
-    <category lang="ja">ドキュメンタリー全般</category>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">報道特番</category>
-    <episode-num system="nhk-id">g1-060-2026123104566</episode-num>
-  </programme>
-  <programme start="20261231081900 +0900" stop="20261231082000 +0900" channel="NHKG.Yamagata.jp">
-    <title lang="ja">「よみがえる新日本紀行」見逃し配信中</title>
-    <sub-title lang="ja">12/27〜1/3午前</sub-title>
-    <category lang="ja">情報/ワイドショー</category>
-    <category lang="ja">番組紹介・お知らせ</category>
-    <episode-num system="nhk-id">g1-060-2026123142191</episode-num>
-  </programme>
-  <programme start="20261231082000 +0900" stop="20261231093800 +0900" channel="NHKG.Yamagata.jp">
-    <title lang="ja">子犬が家にやってきた！１０</title>
-    <desc lang="ja">四男四女の子どもがいる大家族が夢だったゴールデンレトリーバーの子犬をお迎え！弱いものを思いやる気持ちを持ってほしいという両親の期待に子どもたちはこたえられるのか！？▽障害のある保護犬を受け入れ、ひたすら愛情を注ぐ女性の思いとは！？▽アイルランドと日本の熟年国際結婚夫婦の理想のワンコはアイルランドの牧羊犬！？高めの目標を達成すべく、ご夫婦が取り入れた秘策とは！？心あたたまるワンコドキュメンタリー</desc>
-    <credits>
-      <actor role="司会">鈴木福</actor>
-      <actor role="ゲスト">足立梨花</actor>
-      <actor role="ゲスト">新川優愛</actor>
-      <actor role="解説">鹿野正顕</actor>
-      <actor role="解説">菊水建史</actor>
-      <actor role="語り">杉本哲太</actor>
-      <actor role="語り">鈴木梨央</actor>
-    </credits>
-    <category lang="ja">ドキュメンタリー/教養</category>
-    <category lang="ja">ドキュメンタリー全般</category>
-    <episode-num system="nhk-id">g1-060-2026123104571</episode-num>
-  </programme>
-  <programme start="20261231093800 +0900" stop="20261231094000 +0900" channel="NHKG.Yamagata.jp">
-    <title lang="ja">東北のおすすめ番組　見逃し配信中</title>
-    <sub-title lang="ja">12/26〜1/1</sub-title>
-    <category lang="ja">情報/ワイドショー</category>
-    <category lang="ja">番組紹介・お知らせ</category>
-    <episode-num system="nhk-id">g1-060-2026123145338</episode-num>
-  </programme>
-  <programme start="20261231094000 +0900" stop="20261231100000 +0900" channel="NHKG.Yamagata.jp">
-    <title lang="ja">わんおし！（１）</title>
-    <desc lang="ja">テレビプロデューサー・佐久間宣行が、ＮＨＫの番組から見るべきオススメのコンテンツを熱くプレゼンする番組。紅白直前、新浜レオンがプレゼンに緊急参戦！一体、何をオススメする！？▽「７２時間」をプレゼンするのは恒例のあの人…！▽工場、大使館、家族の歴史など、年末に見たいコンテンツがせいぞろい。</desc>
-    <credits>
-      <actor role="出演">田中卓志</actor>
-      <actor role="出演">佐久間宣行</actor>
-      <actor role="出演">新浜レオン</actor>
-    </credits>
-    <category lang="ja">情報/ワイドショー</category>
-    <category lang="ja">番組紹介・お知らせ</category>
-    <episode-num system="nhk-id">g1-060-2026123106635</episode-num>
-  </programme>
-  <programme start="20261231100000 +0900" stop="20261231100500 +0900" channel="NHKG.Yamagata.jp">
-    <title lang="ja">ニュース・気象情報</title>
-    <sub-title lang="ja">2026年12月31日午前10時00分</sub-title>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">定時・総合</category>
-    <category lang="ja">天気</category>
-    <episode-num system="nhk-id">g1-060-2026123104573</episode-num>
-  </programme>
-  <programme start="20261231100500 +0900" stop="20261231111800 +0900" channel="NHKG.Yamagata.jp">
-    <title lang="ja">あの人に会いたい　追悼２０２６</title>
-    <desc lang="ja">２０２６年、各界で活躍した方々が旅立っていった。歌と言葉で人々を励まし続けた美輪明宏さん。「水玉の女王」と呼ばれ、絵画や彫刻など幅広い表現で注目された草間彌生さん。テレビドラマで、幸せとは何かを追求した倉本聰さん。被爆の恐怖と闘いながら、プロ野球最多安打記録に輝いた張本勲さん。他にも多くの方々のお宝映像や珠玉の言葉を、ＮＨＫが誇る膨大なアーカイブス映像から紹介し、その足跡とメッセージを振り返る。</desc>
-    <credits>
-      <actor role="出演">太田裕美</actor>
-      <actor role="出演">美輪明宏</actor>
-      <actor role="出演">草間彌生</actor>
-      <actor role="出演">利根川進</actor>
-      <actor role="出演">佐藤愛子</actor>
-      <actor role="出演">山田五郎</actor>
-      <actor role="出演">篠原勝之</actor>
-      <actor role="出演">菅原洋一</actor>
-      <actor role="出演">岸恵子</actor>
-      <actor role="出演">倉本聰</actor>
-      <actor role="出演">中山律子</actor>
-      <actor role="出演">若嶋津</actor>
-      <actor role="出演">ガッツ石松</actor>
-      <actor role="出演">塚原光男</actor>
-      <actor role="出演">山口良治</actor>
-      <actor role="出演">張本勲</actor>
-      <actor role="出演">鈴木敏文</actor>
-      <actor role="出演">久米宏</actor>
-      <actor role="出演">東野圭吾</actor>
-      <actor role="出演">加藤一二三</actor>
-      <actor role="出演">祖父江慎</actor>
-      <actor role="出演">辰巳芳子</actor>
-      <actor role="出演">村上龍</actor>
-      <actor role="出演">岡野弘彦</actor>
-      <actor role="出演">ちばてつや</actor>
-      <actor role="語り">加賀美幸子</actor>
-      <actor role="語り">高瀬耕造</actor>
-    </credits>
-    <category lang="ja">ドキュメンタリー/教養</category>
-    <category lang="ja">インタビュー・討論</category>
-    <episode-num system="nhk-id">g1-060-2026123104954</episode-num>
-  </programme>
-  <programme start="20261231111800 +0900" stop="20261231115400 +0900" channel="NHKG.Yamagata.jp">
-    <title lang="ja">六サテ！～九州沖縄サテライブ～紅白出場歌手・モナキ特別編</title>
-    <sub-title lang="ja">珍解答連発!?紅白出場モナキが九州沖縄クイズに挑戦</sub-title>
-    <desc lang="ja">今年デビューするや瞬く間に人気者になった４人組「モナキ」。今年の紅白出場も決定し、流行語大賞にもノミネートされた彼らが、メンバー・ケンケンの地元で早押しクイズに挑戦！九州沖縄のあるある知識王者の栄冠？は誰の手に。おヨネが独唱し、ケンケンが特技の歯笛も披露。ＨＫＴ４８・今村麻莉愛が若者の「証明写真ブーム」をお届け。モナキの活動コンセプトともつながりの深い、流行の真相を解剖！</desc>
-    <credits>
-      <actor role="司会">パラシュート部隊</actor>
-      <actor role="ゲスト">モナキ</actor>
-      <actor role="ゲスト">今村麻莉愛</actor>
-    </credits>
-    <category lang="ja">音楽</category>
-    <category lang="ja">国内ロック・ポップス</category>
-    <category lang="ja">ライブ・コンサート</category>
-    <category lang="ja">バラエティ</category>
-    <category lang="ja">音楽バラエティ</category>
-    <episode-num system="nhk-id">g1-060-2026123109264</episode-num>
-  </programme>
-  <programme start="20261231115400 +0900" stop="20261231120000 +0900" channel="NHKG.Yamagata.jp">
-    <title lang="ja">気象情報</title>
-    <sub-title lang="ja">2026年12月31日午前11時54分</sub-title>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">天気</category>
-    <episode-num system="nhk-id">g1-060-2026123104576</episode-num>
-  </programme>
-  <programme start="20261231120000 +0900" stop="20261231121000 +0900" channel="NHKG.Yamagata.jp">
-    <title lang="ja">ニュース</title>
-    <sub-title lang="ja">2026年12月31日午後00時00分</sub-title>
-    <desc lang="ja">【キャスター】合原明子</desc>
-    <credits>
-      <presenter>合原明子</presenter>
-    </credits>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">定時・総合</category>
-    <episode-num system="nhk-id">g1-060-2026123104578</episode-num>
-  </programme>
-  <programme start="20261231121000 +0900" stop="20261231121500 +0900" channel="NHKG.Yamagata.jp">
-    <title lang="ja">ニュース（東北）</title>
-    <sub-title lang="ja">2026年12月31日午後00時10分</sub-title>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">ローカル・地域</category>
-    <episode-num system="nhk-id">g1-060-2026123140863</episode-num>
-  </programme>
-  <programme start="20261231121500 +0900" stop="20261231124400 +0900" channel="NHKG.Yamagata.jp">
-    <title lang="ja">ニッポンふきにくいビル名鑑　新宿　コクーンタワー　</title>
-    <desc lang="ja">魅力的なデザインや高度な技術で世界的に注目を集める日本のビル建築。斬新で奇抜な形状のものも増えてきたが、どうやって窓を拭いているのか、想像がつかないものも多い。実は窓ふきを入り口にして見ていくとビルの奥深い魅力に気づく。今回は西新宿のシンボル的な高層ビル、コクーンタワーが舞台。地上５０階、高さ２００ｍの繭のような不思議な形。その窓ふきに挑む職人たちの姿と、その形に隠された豊かな設計思想を深堀する。</desc>
-    <credits>
-      <actor role="司会">矢作兼</actor>
-      <actor role="司会">櫻井梨央</actor>
-      <actor role="ゲスト">丹下憲孝</actor>
-      <actor role="ゲスト">宮沢洋</actor>
-    </credits>
-    <category lang="ja">ドキュメンタリー/教養</category>
-    <category lang="ja">カルチャー・伝統文化</category>
-    <episode-num system="nhk-id">g1-060-2026123105687</episode-num>
-  </programme>
-  <programme start="20261231124400 +0900" stop="20261231124500 +0900" channel="NHKG.Yamagata.jp">
-    <title lang="ja">「よみがえる新日本紀行」見逃し配信中</title>
-    <sub-title lang="ja">12/27〜1/3午前</sub-title>
-    <category lang="ja">情報/ワイドショー</category>
-    <category lang="ja">番組紹介・お知らせ</category>
-    <episode-num system="nhk-id">g1-060-2026123145339</episode-num>
-  </programme>
-  <programme start="20261231124500 +0900" stop="20261231130000 +0900" channel="NHKG.Yamagata.jp">
-    <title lang="ja">全国自治宝くじ　年末ジャンボ宝くじ　抽せん会</title>
-    <desc lang="ja">１等と前後賞合わせて１０億円の当せん金となる年末ジャンボ宝くじ。大きな夢が膨らむ中、抽せん会が１２月３１日に都内で行われる。抽せんの模様を会場からの生中継でお届けし、宝くじ幸運アンバサダーとともに当せん番号をいち早く伝える。</desc>
-    <credits>
-      <actor role="司会">松尾剛</actor>
-      <actor role="出演">吉田梨乃</actor>
-    </credits>
-    <category lang="ja">情報/ワイドショー</category>
-    <category lang="ja">イベント</category>
-    <episode-num system="nhk-id">g1-060-2026123104581</episode-num>
-  </programme>
-  <programme start="20261231130000 +0900" stop="20261231130500 +0900" channel="NHKG.Yamagata.jp">
-    <title lang="ja">ニュース</title>
-    <sub-title lang="ja">2026年12月31日午後01時00分</sub-title>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">定時・総合</category>
-    <episode-num system="nhk-id">g1-060-2026123104586</episode-num>
-  </programme>
-  <programme start="20261231130500 +0900" stop="20261231150000 +0900" channel="NHKG.Yamagata.jp">
-    <title lang="ja">午後ＬＩＶＥ　ニュースーン　大みそかスペシャル　第１部</title>
-    <desc lang="ja">今年は第１部・２部合わせて４時間の生放送！▽スペシャルゲストは俳優としても大活躍！イモトアヤコ▽純烈の弟分モナキ生出演！紅白初出場への意気込み▽夫婦役を演じるベンガル・丘みつ子が大河ドラマ「逆賊の幕臣」見どころを語る▽気象予報士３姉妹が冬の新潟へ！「ぶり起こし」を探る旅▽生中継！マグロ飛び交う“ハマのアメ横”・雪の小樽・京都祇園の花びら餅・地震から５か月の熊本・韓国ソウルの年の瀬▽３が日の全国天気</desc>
-    <credits>
-      <actor role="ゲスト">イモトアヤコ</actor>
-      <actor role="ゲスト">モナキ</actor>
-      <actor role="ゲスト">ベンガル</actor>
-      <actor role="ゲスト">丘みつ子</actor>
-      <presenter>池田伸子</presenter>
-      <presenter>伊藤海彦</presenter>
-      <presenter>田中美都</presenter>
-      <actor role="リポーター">久保井朝美</actor>
-      <actor role="リポーター">黒田菜月</actor>
-      <actor role="リポーター">矢野尚平</actor>
-      <actor role="リポーター">柴田祐規子</actor>
-      <actor role="リポーター">向井一弘</actor>
-      <actor role="リポーター">堀伸浩</actor>
-      <actor role="リポーター">三平泰丈</actor>
-      <actor role="リポーター">藤原陸遊</actor>
-      <actor role="出演">勝田夏子</actor>
-    </credits>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">定時・総合</category>
-    <episode-num system="nhk-id">g1-060-2026123104587</episode-num>
-  </programme>
-  <programme start="20261231150000 +0900" stop="20261231150500 +0900" channel="NHKG.Yamagata.jp">
-    <title lang="ja">ニュース・気象情報</title>
-    <sub-title lang="ja">2026年12月31日午後03時00分</sub-title>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">定時・総合</category>
-    <episode-num system="nhk-id">g1-060-2026123104588</episode-num>
-  </programme>
-  <programme start="20261231150500 +0900" stop="20261231170000 +0900" channel="NHKG.Yamagata.jp">
-    <title lang="ja">午後ＬＩＶＥ　ニュースーン　大みそかスペシャル　第二部</title>
-    <sub-title lang="ja">大みそかスペシャル 第2部</sub-title>
-    <desc lang="ja">大みそかもやります！大好評のＳＯＯＮ相撲部▽新しい年を読み解く！スーパーエルニーニョで食料品の価格は？▽ホルムズ海峡封鎖で日本のエネルギーは？原油タンカーに乗船取材▽急速進化のＡＩこの先どうなる？米テクノロジー企業の幹部に単独インタビュー▽生中継！タイ・バンコクの寺院ワット・サケットからの絶景▽ウクライナ・キーウは今▽千葉・熊本被災地の年越し▽小樽運河・ブルーアワーは見られるか！？▽初日の出は？</desc>
-    <credits>
-      <actor role="ゲスト">イモトアヤコ</actor>
-      <actor role="出演">能町みね子</actor>
-      <presenter>池田伸子</presenter>
-      <presenter>伊藤海彦</presenter>
-      <presenter>豊永博隆</presenter>
-      <presenter>田中美都</presenter>
-      <actor role="解説">岸正浩</actor>
-      <actor role="解説">南利幸</actor>
-      <actor role="リポーター">赤井麻衣子</actor>
-      <actor role="リポーター">金知英</actor>
-      <actor role="リポーター">横山寛生</actor>
-      <actor role="リポーター">堀伸浩</actor>
-      <actor role="リポーター">藤原陸遊</actor>
-      <actor role="リポーター">道上美璃</actor>
-    </credits>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">定時・総合</category>
-    <episode-num system="nhk-id">g1-060-2026123104589</episode-num>
-  </programme>
-  <programme start="20261231170000 +0900" stop="20261231180000 +0900" channel="NHKG.Yamagata.jp">
-    <title lang="ja">まもなく紅白！今年もすごいぞスペシャル２０２６</title>
-    <sub-title lang="ja">出場歌手が続々登場!ホール生中継!</sub-title>
-    <desc lang="ja">紅白本番まであと２時間あまり！総勢２４組の出場歌手をゲストにお迎えして、直前に迫った紅白の見どころ、そして、パフォーマンスにかける意気込みを語ってもらいます！ＮＨＫホールからは阿佐ヶ谷姉妹が生リポート！スタジオでは、司会の山里亮太が本番を直前に控えた出場歌手に直撃インタビュー！本番ステージのヒミツに迫ります！？そして、懐かしの紅白の名曲・名場面も一挙放送！これを見れば紅白をもっと楽しめる！</desc>
-    <credits>
-      <actor role="出演">ＩＬＬＩＴ</actor>
-      <actor role="出演">Ａｙｕｍｕ　Ｉｍａｚｕ</actor>
-      <actor role="出演">＝ＬＯＶＥ</actor>
-      <actor role="出演">石川さゆり</actor>
-      <actor role="出演">ＡＫＢ４８</actor>
-      <actor role="出演">ＥＢｉＤＡＮ</actor>
-      <actor role="出演">＆ＴＥＡＭ</actor>
-      <actor role="出演">ＣＵＴＩＥ　ＳＴＲＥＥＴ</actor>
-      <actor role="出演">坂本冬美</actor>
-      <actor role="出演">鈴木雅之</actor>
-      <actor role="出演">Ｔ．Ｍ．Ｒｅｖｏｌｕｔｉｏｎ</actor>
-      <actor role="出演">新浜レオン</actor>
-      <actor role="出演">乃木坂４６</actor>
-      <actor role="出演">ＢＥ：ＦＩＲＳＴ</actor>
-      <actor role="出演">ＦＲＵＩＴＳ　ＺＩＰＰＥＲ</actor>
-      <actor role="出演">マカロニえんぴつ</actor>
-      <actor role="出演">モナキ</actor>
-      <actor role="出演">阿佐ヶ谷姉妹</actor>
-      <actor role="司会">山里亮太</actor>
-      <actor role="アナウンサー">塚原愛</actor>
-      <actor role="アナウンサー">山中翔太</actor>
-    </credits>
-    <category lang="ja">音楽</category>
-    <category lang="ja">国内ロック・ポップス</category>
-    <category lang="ja">歌謡曲・演歌</category>
-    <category lang="ja">バラエティ</category>
-    <category lang="ja">トークバラエティ</category>
-    <episode-num system="nhk-id">g1-060-2026123108107</episode-num>
-  </programme>
-  <programme start="20261231180000 +0900" stop="20261231180500 +0900" channel="NHKG.Yamagata.jp">
-    <title lang="ja">ニュース</title>
-    <sub-title lang="ja">2026年12月31日午後06時00分</sub-title>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">定時・総合</category>
-    <episode-num system="nhk-id">g1-060-2026123104591</episode-num>
-  </programme>
-  <programme start="20261231180500 +0900" stop="20261231185000 +0900" channel="NHKG.Yamagata.jp">
-    <title lang="ja">まもなく紅白！今年もすごいぞスペシャル２０２６</title>
-    <sub-title lang="ja">出場歌手が続々登場!懐かしの名曲・名場面</sub-title>
-    <desc lang="ja">紅白本番まであと１時間あまり！総勢２４組の出場歌手をゲストにお迎えして、直前に迫った紅白の見どころ、そして、パフォーマンスにかける意気込みを語ってもらいます！スタジオでは、司会の山里亮太が、本番を直前に控えた出場歌手に直撃インタビュー！本番ステージのヒミツに迫ります！？そして、懐かしの紅白の名曲・名場面も一挙放送！これを見れば紅白をもっと楽しめる！</desc>
-    <credits>
-      <actor role="出演">Ａぇ！ｇｒｏｕｐ</actor>
-      <actor role="出演">Ｋｉｎｇ　＆　Ｐｒｉｎｃｅ</actor>
-      <actor role="出演">純烈</actor>
-      <actor role="出演">高田みづえ</actor>
-      <actor role="出演">新浜レオン</actor>
-      <actor role="出演">水森かおり</actor>
-      <actor role="出演">Ｍ！ＬＫ</actor>
-      <actor role="出演">渡辺美里</actor>
-      <actor role="出演">阿佐ヶ谷姉妹</actor>
-      <actor role="司会">山里亮太</actor>
-      <actor role="アナウンサー">塚原愛</actor>
-      <actor role="アナウンサー">山中翔太</actor>
-    </credits>
-    <category lang="ja">音楽</category>
-    <category lang="ja">国内ロック・ポップス</category>
-    <category lang="ja">歌謡曲・演歌</category>
-    <category lang="ja">バラエティ</category>
-    <category lang="ja">トークバラエティ</category>
-    <episode-num system="nhk-id">g1-060-2026123108108</episode-num>
-  </programme>
-  <programme start="20261231185000 +0900" stop="20261231190000 +0900" channel="NHKG.Yamagata.jp">
-    <title lang="ja">ニュース・気象情報（東北）</title>
-    <sub-title lang="ja">2026年12月31日午後06時50分</sub-title>
-    <desc lang="ja">▽最新のニュース　▽気象情報</desc>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">ローカル・地域</category>
-    <episode-num system="nhk-id">g1-060-2026123140864</episode-num>
-  </programme>
-  <programme start="20261231190000 +0900" stop="20261231192000 +0900" channel="NHKG.Yamagata.jp">
-    <title lang="ja">ＮＨＫニュース７</title>
-    <sub-title lang="ja">2026年12月31日午後07時00分</sub-title>
-    <desc lang="ja">３０分できょうが分かる日本、そして世界の今と“これから”を読み解く確かな情報を届けます。　【キャスター】糸井羊司，副島萌生，【気象キャスター】向笠康二郎
-３０分できょうが分かる　日本、そして世界の今と“これから”を
-読み解く確かな情報を届けます。</desc>
-    <credits>
-      <presenter>糸井羊司</presenter>
-      <presenter>副島萌生</presenter>
-      <presenter>向笠康二郎</presenter>
-    </credits>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">定時・総合</category>
-    <category lang="ja">天気</category>
-    <category lang="ja">スポーツ</category>
-    <category lang="ja">スポーツニュース</category>
-    <episode-num system="nhk-id">g1-060-2026123104596</episode-num>
-  </programme>
-  <programme start="20261231192000 +0900" stop="20261231234500 +0900" channel="NHKG.Yamagata.jp">
-    <title lang="ja">第７７回ＮＨＫ紅白歌合戦　司会は芦田愛菜・堺雅人・二宮和也</title>
-    <desc lang="ja">「こえていこう、歌とともに。」オープニングは時代や国境をこえる名曲メドレー▽紅白最高齢小林旭・５０周年ピンクレディー▽ちいかわ・マリオ・ピカチュウ登場！▽さだまさしＴＭＮＥＴＷＯＲＫ杏里ラルクＫｉｎｇＧｎｕキンプリＳｉｘＴＯＮＥＳちゃんみなＨＡＮＡイコラブＥＢｉＤＡＮ石川さゆり▽きゃりー×パンどろぼう▽モナキ×純烈▽ウラトークはオードリー▽審査員は加賀まりこ・浜辺美波・松坂桃李・りくりゅう他
-※副音声は紅白ウラトークチャンネル</desc>
-    <credits>
-      <actor role="司会">芦田愛菜</actor>
-      <actor role="司会">堺雅人</actor>
-      <actor role="司会">二宮和也</actor>
-      <actor role="司会">鈴木奈穂子</actor>
-      <actor role="出演">ＩＬＬＩＴ</actor>
-      <actor role="出演">Ａｄｏ</actor>
-      <actor role="出演">Ａｙｕｍｕ　Ｉｍａｚｕ</actor>
-      <actor role="出演">杏里</actor>
-      <actor role="出演">＝ＬＯＶＥ</actor>
-      <actor role="出演">石川さゆり</actor>
-      <actor role="出演">稲葉浩志</actor>
-      <actor role="出演">ＡＫＢ４８</actor>
-      <actor role="出演">Ａぇ！ｇｒｏｕｐ</actor>
-      <actor role="出演">ＥＢｉＤＡＮ</actor>
-      <actor role="出演">＆ＴＥＡＭ</actor>
-      <actor role="出演">きゃりーぱみゅぱみゅ</actor>
-      <actor role="出演">ＣＵＴＩＥ　ＳＴＲＥＥＴ</actor>
-      <actor role="出演">Ｋｉｎｇ　＆　Ｐｒｉｎｃｅ</actor>
-      <actor role="出演">Ｋｉｎｇ　Ｇｎｕ</actor>
-      <actor role="出演">小林旭</actor>
-      <actor role="出演">サカナクション</actor>
-      <actor role="出演">坂本冬美</actor>
-      <actor role="出演">さだまさし</actor>
-      <actor role="出演">純烈</actor>
-      <actor role="出演">鈴木雅之</actor>
-      <actor role="出演">ＳｉｘＴＯＮＥＳ</actor>
-      <actor role="出演">高田みづえ</actor>
-      <actor role="出演">玉置浩二</actor>
-      <actor role="出演">ちゃんみな</actor>
-      <actor role="出演">ＴＭＮＥＴＷＯＲＫ</actor>
-      <actor role="出演">Ｔ．Ｍ．Ｒｅｖｏｌｕｔｉｏｎ</actor>
-      <actor role="出演">天童よしみ</actor>
-      <actor role="出演">中島みゆき</actor>
-      <actor role="出演">新浜レオン</actor>
-      <actor role="出演">乃木坂４６</actor>
-      <actor role="出演">ＨＡＮＡ</actor>
-      <actor role="出演">Ｖａｕｎｄｙ</actor>
-      <actor role="出演">ＢＥ：ＦＩＲＳＴ</actor>
-      <actor role="出演">ピンク・レディー</actor>
-      <actor role="出演">福山雅治</actor>
-      <actor role="出演">ＦＲＵＩＴＳ　ＺＩＰＰＥＲ</actor>
-      <actor role="出演">マカロニえんぴつ</actor>
-      <actor role="出演">ＭＩＳＩＡ</actor>
-      <actor role="出演">水森かおり</actor>
-      <actor role="出演">Ｍｒｓ．ＧＲＥＥＮ　ＡＰＰＬＥ</actor>
-      <actor role="出演">Ｍ！ＬＫ</actor>
-      <actor role="出演">モナキ</actor>
-      <actor role="出演">森山良子</actor>
-      <actor role="出演">ゆず</actor>
-      <actor role="出演">ＹＯＡＳＯＢＩ</actor>
-      <actor role="出演">Ｌ’Ａｒｃ－ｅｎ－Ｃｉｅｌ</actor>
-      <actor role="出演">渡辺美里</actor>
-      <actor role="出演">鈴木聖美</actor>
-      <actor role="出演">指原莉乃</actor>
-      <actor role="出演">青木マッチョ</actor>
-      <actor role="出演">野田クリスタル</actor>
-      <actor role="出演">寺田心</actor>
-      <actor role="出演">麻布大学野鳥研究部</actor>
-      <actor role="ゲスト">オードリー</actor>
-      <actor role="リポーター">荒木さくら</actor>
-      <actor role="リポーター">瀬戸光</actor>
-      <actor role="リポーター">浅田春奈</actor>
-      <actor role="審査員">朝井リョウ</actor>
-      <actor role="審査員">加賀まりこ</actor>
-      <actor role="審査員">木原龍一</actor>
-      <actor role="審査員">髙木美帆</actor>
-      <actor role="審査員">浜辺美波</actor>
-      <actor role="審査員">松坂桃李</actor>
-      <actor role="審査員">三浦璃来</actor>
-      <actor role="審査員">村上宗隆</actor>
-      <actor role="出演">都倉俊一</actor>
-      <actor role="出演">小室哲哉</actor>
-      <actor role="出演">キタニタツヤ</actor>
-    </credits>
-    <category lang="ja">音楽</category>
-    <category lang="ja">国内ロック・ポップス</category>
-    <episode-num system="nhk-id">g1-060-2026123104597</episode-num>
-  </programme>
-  <programme start="20261231234500 +0900" stop="20270101001500 +0900" channel="NHKG.Yamagata.jp">
-    <title lang="ja">ゆく年くる年２０２６</title>
-    <desc lang="ja">全国の年越しの情景を伝える「ゆく年くる年」。最大震度７を観測した令和８年熊本地震、千葉や北陸を襲った記録的豪雨など災害が相次ぎ、自然の脅威があらわになった２０２６年。「新年こそは穏やかで安心して暮らしたい」との願いを込めて、「それぞれの希望を灯（とも）して」をテーマに、千葉県の成田山新勝寺と全国各地を結んでお伝えします。進行役は高井　正智、中山　果奈両アナウンサーが務めます。</desc>
-    <category lang="ja">ドキュメンタリー/教養</category>
-    <category lang="ja">カルチャー・伝統文化</category>
-    <episode-num system="nhk-id">g1-060-2026123104601</episode-num>
-  </programme>
-  <programme start="20270101001500 +0900" stop="20270101002000 +0900" channel="NHKG.Yamagata.jp">
-    <title lang="ja">ニュース・気象情報</title>
-    <sub-title lang="ja">2027年01月01日午前00時15分</sub-title>
-    <category lang="ja">ニュース/報道</category>
-    <category lang="ja">定時・総合</category>
-    <episode-num system="nhk-id">g1-060-2027010104971</episode-num>
-  </programme>
-  <programme start="20270101002000 +0900" stop="20270101023000 +0900" channel="NHKG.Yamagata.jp">
-    <title lang="ja">２０２７新春生放送！年の初めはさだまさし</title>
-    <desc lang="ja">２００６年にスタートし毎年恒例となった「年の初めはさだまさし」。紅白出場とカウントダウンコンサートを終えたばかりのさだまさしが、両国技館から軽快なトークや生歌で笑いと元気をお届けします！▽ＰＲコーナーでは小野文惠アナウンサーが正月のオススメ番組をご紹介！▽井上芳雄、河井勇人、立川談春、テツａｎｄトモ、平原綾香、柳家小せんなど豪華ゲストを迎えて、今年も華やかな１年がスタートします！　　　　</desc>
-    <credits>
-      <presenter>さだまさし</presenter>
-      <actor role="出演">井上知幸</actor>
-      <actor role="出演">住吉昇</actor>
-      <actor role="出演">井上芳雄</actor>
-      <actor role="出演">河井勇人</actor>
-      <actor role="出演">立川談春</actor>
-      <actor role="出演">テツａｎｄトモ</actor>
-      <actor role="出演">平原綾香</actor>
-      <actor role="出演">柳家小せん</actor>
-    </credits>
-    <category lang="ja">バラエティ</category>
-    <category lang="ja">トークバラエティ</category>
-    <episode-num system="nhk-id">g1-060-2027010106628</episode-num>
-  </programme>
-  <programme start="20270101023000 +0900" stop="20270101031700 +0900" channel="NHKG.Yamagata.jp">
-    <title lang="ja">歴史探偵　熊野　１０００年の聖地</title>
-    <desc lang="ja">世界遺産・熊野。なぜこの地は千年以上にわたり、日本を代表する聖地であり続けたのか。その謎を追う。平安時代、上皇や貴族たちは往復６００キロ、１か月近い旅をしてまで熊野を目指した。番組では熊野詣でを追体験し、人々が抱えた切実な苦悩に迫る。さらに源平合戦を左右した熊野水軍の実像や、衰退の危機に直面した熊野を支えた信仰の力を徹底調査。熊野が人々を引きつけ続けた理由や、未来へ受け継がれてきた信仰の姿も描く。</desc>
-    <credits>
-      <actor role="司会">佐藤二朗</actor>
-      <actor role="司会">片山千恵子</actor>
-      <actor role="出演">山本殖生</actor>
-      <actor role="リポーター">岡崎太希</actor>
-    </credits>
-    <category lang="ja">ドキュメンタリー/教養</category>
-    <category lang="ja">歴史・紀行</category>
-    <episode-num system="nhk-id">g1-060-2027010104973</episode-num>
-  </programme>
-  <programme start="20270101031700 +0900" stop="20270101031800 +0900" channel="NHKG.Yamagata.jp">
-    <title lang="ja">大河ドラマ「逆賊の幕臣」１／１０（日）放送開始　主演・松坂桃李</title>
-    <sub-title lang="ja">1分PR その3</sub-title>
-    <desc lang="ja">２０２７年大河ドラマ「逆賊の幕臣」１月１０日（日）放送開始。激動の幕末史を幕府＝敗者の視点から描く。主人公は明治政府に「逆賊」として葬られた幕臣・小栗忠順。幕末に生きた“ラスト・サムライ”にして、日本の近代化をいち早く構想した“ファースト・モダン”。日本初の遣米使節の一員として新時代の文明を体感し、新しい国のかたちをデザインした江戸幕府の天才。小栗忠順の知られざる人生に迫る。</desc>
-    <credits>
-      <actor role="出演">松坂桃李</actor>
-      <actor role="出演">北村有起哉</actor>
-      <actor role="出演">上白石萌音</actor>
-      <actor role="出演">青木崇高</actor>
-      <actor role="出演">鈴木京香</actor>
-      <actor role="出演">岡部たかし</actor>
-      <actor role="出演">大沢たかお</actor>
-      <actor role="作">安達奈緒子</actor>
-      <actor role="音楽">大間々昂</actor>
-    </credits>
-    <category lang="ja">ドラマ</category>
-    <category lang="ja">国内ドラマ</category>
-    <episode-num system="nhk-id">g1-060-2027010109207</episode-num>
-  </programme>
-  <programme start="20270101031800 +0900" stop="20270101031900 +0900" channel="NHKG.Yamagata.jp">
-    <title lang="ja">正月時代劇「復讐の追憶」１分ＰＲ</title>
-    <desc lang="ja">実録時代小説の傑作、吉村昭「敵討」を豪華キャストで完全映像化！幕末に実在した復讐劇を、戦慄の政治的陰謀、年齢を超えた男同士の友情と壮絶なアクションでスリリングに描く。【出演】渡辺謙／柿澤勇人／萩原聖人　要潤　矢本悠馬　矢野聖人　神尾佑　高岡早紀／髙嶋政宏・風間杜夫／相島一之　羽場裕一　中原丈雄　加藤雅也　滝藤賢一／中村勘九郎ほか　２０２７年元日夜９時　総合／ＢＳＰ４Ｋで放送。</desc>
-    <credits>
-      <actor role="出演">渡辺謙</actor>
-      <actor role="出演">柿澤勇人</actor>
-      <actor role="出演">中村勘九郎</actor>
-    </credits>
-    <category lang="ja">情報/ワイドショー</category>
-    <category lang="ja">番組紹介・お知らせ</category>
-    <category lang="ja">ドラマ</category>
-    <category lang="ja">国内ドラマ</category>
-    <episode-num system="nhk-id">g1-060-2027010109208</episode-num>
-  </programme>
-  <programme start="20270101031900 +0900" stop="20270101032000 +0900" channel="NHKG.Yamagata.jp">
-    <title lang="ja">「ＳＥＣＲＥＴ　ＳＵＳＨＩ」１分ＰＲ</title>
-    <sub-title lang="ja">1分PR ver.2</sub-title>
-    <category lang="ja">情報/ワイドショー</category>
-    <category lang="ja">番組紹介・お知らせ</category>
-    <category lang="ja">ドキュメンタリー/教養</category>
-    <category lang="ja">カルチャー・伝統文化</category>
-    <episode-num system="nhk-id">g1-060-2027010109209</episode-num>
-  </programme>
-  <programme start="20270101032000 +0900" stop="20270101042900 +0900" channel="NHKG.Yamagata.jp">
-    <title lang="ja">さわやか自然百景　新春特集　川の国　日本　水が紡ぐ命</title>
-    <desc lang="ja">北海道・斜里川では、滝を昇るサクラマスに遭遇。大ジャンプを繰り返すスペクタクルの裏に隠された繁殖戦略に迫る。岩手・岩泉の龍泉洞では、川が絶景の数々を生み出す。岐阜・郡上の長良川では、アユが産卵に集まると夜にオオサンショウウオがそれを狙う。支流は、用水路として町中を流れ、人々が野菜を洗う。自然に心を寄せて北海道に移住した千堂あきほさんが、躍動する生きものの姿や、川が支える人々の暮らしを訪ねる。</desc>
-    <credits>
-      <actor role="出演">千堂あきほ</actor>
-      <actor role="語り">白崎義彦</actor>
-      <actor role="語り">松本真季</actor>
-    </credits>
-    <category lang="ja">ドキュメンタリー/教養</category>
-    <category lang="ja">自然・動物・環境</category>
-    <episode-num system="nhk-id">g1-060-2027010105672</episode-num>
-  </programme>
-  <programme start="20270101042900 +0900" stop="20270101043000 +0900" channel="NHKG.Yamagata.jp">
-    <title lang="ja">「ＳＥＣＲＥＴ　ＳＵＳＨＩ」１分ＰＲ</title>
-    <sub-title lang="ja">1分PR ver.2</sub-title>
-    <category lang="ja">情報/ワイドショー</category>
-    <category lang="ja">番組紹介・お知らせ</category>
-    <category lang="ja">ドキュメンタリー/教養</category>
-    <category lang="ja">カルチャー・伝統文化</category>
-    <episode-num system="nhk-id">g1-060-2027010109754</episode-num>
-  </programme>
-  <programme start="20270101043000 +0900" stop="20270101050000 +0900" channel="NHKG.Yamagata.jp">
-    <title lang="ja">最深日本研究　〜外国人博士の目〜　幻のカルタを知りたい</title>
-    <desc lang="ja">江戸時代に大流行したカルタを研究しているのは中国出身の女性美術史家・蒋霊均（ショウレイキン）。１６世紀にポルトガルから伝来したものをベースに日本特有のデザインアレンジが加えられて大衆に広まったカードゲーム▽膨大なコレクションを持つ蒋が、そのデザインの変遷を追って日本中をリサーチ▽青森の山中でのカルタにまつわる驚きの発見とは！？▽ちはやふるとは一味違うカルタの不思議な世界に潜入！▽語り：石田彰</desc>
-    <credits>
-      <actor role="出演">蒋霊均</actor>
-      <actor role="語り">石田彰</actor>
-    </credits>
-    <category lang="ja">バラエティ</category>
-    <category lang="ja">その他</category>
-    <episode-num system="nhk-id">g1-060-2027010104980</episode-num>
-  </programme>
   <programme start="20270101050000 +0900" stop="20270101051000 +0900" channel="NHKG.Yamagata.jp">
     <title lang="ja">ニュース・気象情報</title>
     <sub-title lang="ja">2027年01月01日午前05時00分</sub-title>
@@ -5222,7 +4557,7 @@
     <episode-num system="nhk-id">g1-060-2027010507389</episode-num>
   </programme>
   <programme start="20270105230000 +0900" stop="20270105233000 +0900" channel="NHKG.Yamagata.jp">
-    <title lang="ja">ＬＩＦＥ！ヒットパレード🈟　１　名作祭り！ムロ・仲野・波瑠・黒島・中川</title>
+    <title lang="ja">ＬＩＦＥ！ヒットパレード🈟（１）名作祭り！ムロ・仲野・波瑠・黒島・中川</title>
     <desc lang="ja">内村光良・ムロツヨシ・波瑠・中川大志が出演！幸せな結婚式に突然男が飛び込んできて…コント「ウェディング・デカ」▽仲野太賀・黒島結菜・田中直樹・シソンヌじろうが共演！誰も手品を見たことがない人たちの衝撃リアクション「初めて手品を見た人たち」▽田中新キャラ・後藤淳平出演「問い」のダイジェストも▽新作「ＬＩＦＥ！Ｓｈｏｒｔ　Ｓｈｏｒｔ」では、桜田ひより・水上恒司が仮面姿の新郎新婦に！？「極秘結婚式」ほか</desc>
     <credits>
       <actor role="出演">内村光良</actor>
@@ -5899,7 +5234,6 @@
   </programme>
   <programme start="20270106151000 +0900" stop="20270106160000 +0900" channel="NHKG.Yamagata.jp">
     <title lang="ja">午後ＬＩＶＥ　ニュースーン</title>
-    <sub-title lang="ja">午後3時台</sub-title>
     <desc lang="ja">みなさまのおかげで３年目に突入！いま起きていること（ＮＥＷＳ
 ）を素早く（ＳＯＯＮ）正確にお届け！暮らしに役立つ情報も満載
 ！ときにはいま注目の人がスタジオ生出演！</desc>
@@ -5917,7 +5251,6 @@
   </programme>
   <programme start="20270106160500 +0900" stop="20270106170000 +0900" channel="NHKG.Yamagata.jp">
     <title lang="ja">午後ＬＩＶＥ　ニュースーン</title>
-    <sub-title lang="ja">午後4時台</sub-title>
     <desc lang="ja">みなさまのおかげで３年目に突入！いま起きていること（ＮＥＷＳ
 ）を素早く（ＳＯＯＮ）正確にお届け！暮らしに役立つ情報も満載
 ！ときにはいま注目の人がスタジオ生出演！</desc>
@@ -5927,7 +5260,6 @@
   </programme>
   <programme start="20270106170000 +0900" stop="20270106175700 +0900" channel="NHKG.Yamagata.jp">
     <title lang="ja">午後ＬＩＶＥ　ニュースーン</title>
-    <sub-title lang="ja">午後5時台</sub-title>
     <desc lang="ja">みなさまのおかげで３年目に突入！いま起きていること（ＮＥＷＳ
 ）を素早く（ＳＯＯＮ）正確にお届け！暮らしに役立つ情報も満載
 ！ときにはいま注目の人がスタジオ生出演！</desc>
@@ -6354,5 +5686,759 @@
     <category lang="ja">特集・ドキュメント</category>
     <category lang="ja">解説</category>
     <episode-num system="nhk-id">g1-060-2027010708335</episode-num>
+  </programme>
+  <programme start="20270107050000 +0900" stop="20270107055900 +0900" channel="NHKG.Yamagata.jp">
+    <title lang="ja">ＮＨＫニュース　おはよう日本</title>
+    <sub-title lang="ja">2027年01月07日午前05時00分</sub-title>
+    <desc lang="ja">朝までに入っている最新ニュース、押さえておきたいきのう１日のニュースとスポーツ情報を！気になる今日の気象情報も詳しく。　【気象キャスター】檜山靖洋，晴山紋音
+朝までに入っている最新ニュース、押さえておきたいきのう１日の
+ニュースとスポーツ情報を！気になる今日の気象情報も詳しく。</desc>
+    <credits>
+      <presenter>坂本聡</presenter>
+      <presenter>佐藤茉那</presenter>
+      <presenter>檜山靖洋</presenter>
+      <presenter>晴山紋音</presenter>
+    </credits>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">定時・総合</category>
+    <category lang="ja">特集・ドキュメント</category>
+    <category lang="ja">スポーツ</category>
+    <category lang="ja">スポーツニュース</category>
+    <episode-num system="nhk-id">g1-060-2027010708341</episode-num>
+  </programme>
+  <programme start="20270107055900 +0900" stop="20270107060000 +0900" channel="NHKG.Yamagata.jp">
+    <title lang="ja">命を守る　防災ポイント　寝ている時に地震が起きたら　寝室の安全確認</title>
+    <category lang="ja">情報/ワイドショー</category>
+    <category lang="ja">暮らし・住まい</category>
+    <episode-num system="nhk-id">g1-060-2027010743951</episode-num>
+  </programme>
+  <programme start="20270107060000 +0900" stop="20270107063000 +0900" channel="NHKG.Yamagata.jp">
+    <title lang="ja">ＮＨＫニュース　おはよう日本</title>
+    <sub-title lang="ja">2027年01月07日午前06時00分</sub-title>
+    <desc lang="ja">１日のスタートに、国内外の最新ニュースをわかりやすく、コンパクトに。気になるニュースの解説、スポーツ情報も。気象情報は詳しくお伝えします。
+１日のスタートに、国内外の最新ニュースをわかりやすく、コンパ
+クトに。気になるニュースの解説、スポーツ情報も。気象情報は詳
+しくお伝えします。</desc>
+    <credits>
+      <presenter>高井正智</presenter>
+      <presenter>ホルコムジャック和馬</presenter>
+      <presenter>是永千恵</presenter>
+      <presenter>岩﨑果歩</presenter>
+      <presenter>佐藤茉那</presenter>
+      <presenter>檜山靖洋</presenter>
+      <presenter>晴山紋音</presenter>
+    </credits>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">定時・総合</category>
+    <category lang="ja">特集・ドキュメント</category>
+    <category lang="ja">スポーツ</category>
+    <category lang="ja">スポーツニュース</category>
+    <episode-num system="nhk-id">g1-060-2027010708346</episode-num>
+  </programme>
+  <programme start="20270107063000 +0900" stop="20270107070000 +0900" channel="NHKG.Yamagata.jp">
+    <title lang="ja">ＮＨＫニュース　おはよう日本</title>
+    <sub-title lang="ja">2027年01月07日午前06時30分</sub-title>
+    <desc lang="ja">最新ニュースをコンパクトに！経済情報は「おはＢｉｚ」で。ほっこりする各地の話題やクスっと笑えるユニークな世界の話題もピックアップ。気象情報も詳しくお伝えします！
+最新ニュースをコンパクトに！経済情報は「おはＢｉｚ」で。ほっ
+こりする各地の話題やクスっと笑えるユニークな世界の話題もピッ
+クアップ。気象情報も詳しくお伝えします！</desc>
+    <credits>
+      <presenter>高井正智</presenter>
+      <presenter>ホルコムジャック和馬</presenter>
+      <presenter>是永千恵</presenter>
+      <presenter>岩﨑果歩</presenter>
+      <presenter>佐藤茉那</presenter>
+      <presenter>永野博孝</presenter>
+      <presenter>檜山靖洋</presenter>
+      <presenter>晴山紋音</presenter>
+    </credits>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">定時・総合</category>
+    <category lang="ja">特集・ドキュメント</category>
+    <category lang="ja">スポーツ</category>
+    <category lang="ja">スポーツニュース</category>
+    <episode-num system="nhk-id">g1-060-2027010708348</episode-num>
+  </programme>
+  <programme start="20270107070000 +0900" stop="20270107074500 +0900" channel="NHKG.Yamagata.jp">
+    <title lang="ja">ＮＨＫニュース　おはよう日本</title>
+    <sub-title lang="ja">2027年01月07日午前07時00分</sub-title>
+    <desc lang="ja">国内外の最新ニュースをわかりやすく。気になるニュースの「なぜ？」を解説。ホットな現場の中継やスポーツ情報、社会の深層に鋭く迫る特集も。気象情報は詳しく。
+国内外の最新ニュースをわかりやすく。気になるニュースの「なぜ
+？」を解説。ホットな現場の中継やスポーツ情報、社会の深層に鋭
+く迫る特集も。気象情報は詳しく。</desc>
+    <credits>
+      <presenter>高井正智</presenter>
+      <presenter>ホルコムジャック和馬</presenter>
+      <presenter>是永千恵</presenter>
+      <presenter>岩﨑果歩</presenter>
+      <presenter>永野博孝</presenter>
+      <presenter>檜山靖洋</presenter>
+      <presenter>晴山紋音</presenter>
+    </credits>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">定時・総合</category>
+    <category lang="ja">特集・ドキュメント</category>
+    <category lang="ja">スポーツ</category>
+    <category lang="ja">スポーツニュース</category>
+    <episode-num system="nhk-id">g1-060-2027010708351</episode-num>
+  </programme>
+  <programme start="20270107074500 +0900" stop="20270107080000 +0900" channel="NHKG.Yamagata.jp">
+    <title lang="ja">おはよう東北</title>
+    <sub-title lang="ja">2027年01月07日午前07時45分</sub-title>
+    <desc lang="ja">毎朝のニュースを素早く、わかりやすく。その日の天気もきめ細かく、丁寧に。そして東北の様々な話題をリポートでお伝えします。</desc>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">ローカル・地域</category>
+    <episode-num system="nhk-id">g1-060-2027010743954</episode-num>
+  </programme>
+  <programme start="20270107080000 +0900" stop="20270107081500 +0900" channel="NHKG.Yamagata.jp">
+    <title lang="ja">【連続テレビ小説】ブラッサム（６９）第１４週「悋気に、挑む」</title>
+    <desc lang="ja">取材と執筆を通じて少しずつ距離が縮まる珠（石橋静河）と夏井（錦戸亮）。しかしある日、珠は夏井の机の上で、夏井がかつて澄子と会っていたという銀座のバー「エスキーモ」のマッチ箱を見つける。違和感を感じた珠は、ある場所へと向かい…。</desc>
+    <credits>
+      <actor role="作">櫻井剛</actor>
+      <actor role="出演">石橋静河</actor>
+      <actor role="出演">錦戸亮</actor>
+      <actor role="出演">藤原さくら</actor>
+      <actor role="音楽">ｆｏｘ　ｃａｐｔｕｒｅ　ｐｌａｎ</actor>
+    </credits>
+    <category lang="ja">ドラマ</category>
+    <category lang="ja">国内ドラマ</category>
+    <episode-num system="nhk-id">g1-060-2027010708354</episode-num>
+  </programme>
+  <programme start="20270107081500 +0900" stop="20270107095500 +0900" channel="NHKG.Yamagata.jp">
+    <title lang="ja">あさイチ　大河ドラマ主演！松坂桃李ＳＰインタ▽冬の茨城！二大グルメ旅</title>
+    <desc lang="ja">松坂桃李が撮影の裏側やプライベートの過ごし方を語る！▼朝ドラ俳優・工藤阿須加が行く！干し芋王国ひたちなか市▽大洗名物あんこう鍋秘話▽長年愛されるアニメ聖地大洗▼ブラッサム旅！国仲涼子と村上蘭が宇野千代のふるさと山口県岩国市を訪ねる▼群馬県高崎市から中継▼「だし香るやさしい味　豚バラと大根の和風カレー」笠原将弘（日本料理店店主）【ゲスト】磯山さやか、工藤阿須加【キャスター】博多華丸・大吉　鈴木奈穂子</desc>
+    <credits>
+      <actor role="ゲスト">磯山さやか</actor>
+      <actor role="ゲスト">工藤阿須加</actor>
+      <actor role="講師">笠原将弘</actor>
+      <presenter>博多華丸</presenter>
+      <presenter>博多大吉</presenter>
+      <presenter>鈴木奈穂子</presenter>
+      <actor role="リポーター">駒村多恵</actor>
+      <actor role="リポーター">斎藤希実子</actor>
+      <actor role="リポーター">浅井理</actor>
+      <actor role="リポーター">小掛雄太</actor>
+    </credits>
+    <category lang="ja">情報/ワイドショー</category>
+    <category lang="ja">暮らし・住まい</category>
+    <category lang="ja">健康・医療</category>
+    <category lang="ja">ドキュメンタリー/教養</category>
+    <category lang="ja">社会・時事</category>
+    <episode-num system="nhk-id">g1-060-2027010708355</episode-num>
+  </programme>
+  <programme start="20270107095500 +0900" stop="20270107100000 +0900" channel="NHKG.Yamagata.jp">
+    <title lang="ja">みんなの体操</title>
+    <sub-title lang="ja">木曜・12月1月放送</sub-title>
+    <desc lang="ja">木曜日はピアノ演奏でお伝えします。（解説放送はこれまでと同じ従来の演奏です）。高齢の方、身体の不自由な方も気軽にでき、椅子に座ったままでも行うことができます。ゆっくりしたテンポでかつ、全身を十分に動かせるように構成しています。　</desc>
+    <credits>
+      <actor role="出演">鈴木大輔</actor>
+      <actor role="出演">能條貴大</actor>
+      <actor role="出演">我喜屋佑衣</actor>
+      <actor role="出演">福島波奈</actor>
+      <actor role="出演">杉井勇介</actor>
+      <actor role="出演">森山雅斗</actor>
+    </credits>
+    <category lang="ja">趣味/教育</category>
+    <category lang="ja">その他</category>
+    <category lang="ja">情報/ワイドショー</category>
+    <category lang="ja">健康・医療</category>
+    <episode-num system="nhk-id">g1-060-2027010708366</episode-num>
+  </programme>
+  <programme start="20270107100000 +0900" stop="20270107100500 +0900" channel="NHKG.Yamagata.jp">
+    <title lang="ja">ニュース・気象情報</title>
+    <sub-title lang="ja">2027年01月07日午前10時00分</sub-title>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">定時・総合</category>
+    <category lang="ja">天気</category>
+    <episode-num system="nhk-id">g1-060-2027010708367</episode-num>
+  </programme>
+  <programme start="20270107100500 +0900" stop="20270107105500 +0900" channel="NHKG.Yamagata.jp">
+    <title lang="ja">キャッチ！世界のトップニュース</title>
+    <sub-title lang="ja">2027年01月07日午前10時05分</sub-title>
+    <desc lang="ja">世界はいま何をどう伝えているのか。日本時間深夜から早朝にかけて続々と入る世界のニュースを「キャッチ！」してダイレクトにお伝えします。分かりづらい対立の構図やその背景、各国の活字媒体の論調についても、海外経験豊富なキャスターが詳しく解説。特集ではＮＨＫの特派員が、現地取材でニュースの背後にある真実を浮き彫りにします。ほかにもＮＹやソウルの最新トレンド、そして映画から国際情勢を読み解くコーナーも。
+世界の放送局が伝える注目ニュースを、一日のはじまりに、いち早
+く解説。特派員がニュースの背景を探る特集も</desc>
+    <credits>
+      <presenter>荒木さくら</presenter>
+      <presenter>望月麻美</presenter>
+    </credits>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">海外・国際</category>
+    <category lang="ja">解説</category>
+    <episode-num system="nhk-id">g1-060-2027010708368</episode-num>
+  </programme>
+  <programme start="20270107105500 +0900" stop="20270107110000 +0900" channel="NHKG.Yamagata.jp">
+    <title lang="ja">みんなのうた「Ｋ２」／「願いの風と珊瑚礁」</title>
+    <desc lang="ja">「Ｋ２」うた：水曜日のカンパネラ。誰もが知るエベレストの陰でひっそりそびえる“世界第２位の山Ｋ２”の悲哀と誇りをユーモラスに歌う。アニメは「桃太郎」ＭＶでタッグを組んだ盟友・オタミラムズ。奇想天外な設定で映像化する／「願いの風と珊瑚礁」うた：高橋優。前向きなメッセージを歌い続けてきた高橋が、「願い」に思いを込め表現力豊かに歌いあげる。アニメは福地明乃。冬の日に、心温まる１曲をお届けする。</desc>
+    <category lang="ja">音楽</category>
+    <category lang="ja">国内ロック・ポップス</category>
+    <category lang="ja">童謡・キッズ</category>
+    <category lang="ja">バラエティ</category>
+    <category lang="ja">音楽バラエティ</category>
+    <episode-num system="nhk-id">g1-060-2027010708373</episode-num>
+  </programme>
+  <programme start="20270107110000 +0900" stop="20270107110500 +0900" channel="NHKG.Yamagata.jp">
+    <title lang="ja">ニュース・気象情報</title>
+    <sub-title lang="ja">2027年01月07日午前11時00分</sub-title>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">定時・総合</category>
+    <category lang="ja">天気</category>
+    <episode-num system="nhk-id">g1-060-2027010708374</episode-num>
+  </programme>
+  <programme start="20270107110500 +0900" stop="20270107113000 +0900" channel="NHKG.Yamagata.jp">
+    <title lang="ja">きょうの料理「土井善晴のふつうにおいしいもん」関東（かんと）炊き</title>
+    <desc lang="ja">料理研究家の土井善晴さんが生まれ育った大阪では「おでん」のことを昔から「関東（かんと）炊き」とも呼ぶ。関東炊きは家のおかずで、ふつうに家で炊いて、ご飯と一緒に家族で食べるもん。「ゆっくり、じっくり炊きましょ。」気にかけると、ちゃんとギフトがあるんだそう。</desc>
+    <credits>
+      <actor role="講師">土井善晴</actor>
+      <actor role="司会">片山千恵子</actor>
+    </credits>
+    <category lang="ja">情報/ワイドショー</category>
+    <category lang="ja">グルメ・料理</category>
+    <category lang="ja">趣味/教育</category>
+    <category lang="ja">その他</category>
+    <episode-num system="nhk-id">g1-060-2027010708375</episode-num>
+  </programme>
+  <programme start="20270107113000 +0900" stop="20270107115400 +0900" channel="NHKG.Yamagata.jp">
+    <title lang="ja">うまいッ！　貯蔵でおいしい！三ヶ日みかん　～静岡・浜松市～</title>
+    <sub-title lang="ja">貯蔵でおいしい!三ヶ日みかん 〜静岡・浜松市〜</sub-title>
+    <desc lang="ja">なぜ三ヶ日みかんは、あれほど甘く濃厚なのか？その答えは独自の貯蔵技術にありました。食材ハンターの武藤十夢さんが静岡県浜松市の生産者を訪ね鮮度と甘さを守る意外な工夫を徹底取材。国内最大級の選果場では日本屈指の産地だからこその最新ＡＩシステムが。さらに国際線の機内食に採用された三ヶ日みかんの特別メニューや地元で愛される名物みかん大福もご紹介。知ればもっと食べたくなる、三ヶ日みかんの秘密に迫ります！</desc>
+    <credits>
+      <actor role="司会">天野ひろゆき</actor>
+      <actor role="司会">塚原愛</actor>
+      <actor role="出演">武藤十夢</actor>
+      <actor role="リポーター">齋藤湧希</actor>
+    </credits>
+    <category lang="ja">情報/ワイドショー</category>
+    <category lang="ja">グルメ・料理</category>
+    <category lang="ja">バラエティ</category>
+    <category lang="ja">料理バラエティ</category>
+    <category lang="ja">ドキュメンタリー/教養</category>
+    <category lang="ja">カルチャー・伝統文化</category>
+    <episode-num system="nhk-id">g1-060-2027010708379</episode-num>
+  </programme>
+  <programme start="20270107115400 +0900" stop="20270107120000 +0900" channel="NHKG.Yamagata.jp">
+    <title lang="ja">気象情報</title>
+    <sub-title lang="ja">2027年01月07日午前11時54分</sub-title>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">天気</category>
+    <episode-num system="nhk-id">g1-060-2027010708384</episode-num>
+  </programme>
+  <programme start="20270107120000 +0900" stop="20270107121500 +0900" channel="NHKG.Yamagata.jp">
+    <title lang="ja">ニュース</title>
+    <sub-title lang="ja">2027年01月07日午後00時00分</sub-title>
+    <desc lang="ja">【キャスター】合原明子</desc>
+    <credits>
+      <presenter>合原明子</presenter>
+    </credits>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">定時・総合</category>
+    <episode-num system="nhk-id">g1-060-2027010708386</episode-num>
+  </programme>
+  <programme start="20270107121500 +0900" stop="20270107122000 +0900" channel="NHKG.Yamagata.jp">
+    <title lang="ja">ニュース（山形）</title>
+    <sub-title lang="ja">2027年01月07日午後00時15分</sub-title>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">ローカル・地域</category>
+    <episode-num system="nhk-id">g1-060-2027010744153</episode-num>
+  </programme>
+  <programme start="20270107122000 +0900" stop="20270107123000 +0900" channel="NHKG.Yamagata.jp">
+    <title lang="ja">みみより！解説　【出演】ＮＨＫ解説委員</title>
+    <desc lang="ja">▽あなたのくらしに、みみより解説！いま気になるニュースをわかりやすく、裏にはこんな深いコトが…！くらしに密着した耳よりな情報をお届けします！</desc>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">解説</category>
+    <category lang="ja">情報/ワイドショー</category>
+    <category lang="ja">暮らし・住まい</category>
+    <category lang="ja">健康・医療</category>
+    <episode-num system="nhk-id">g1-060-2027010708388</episode-num>
+  </programme>
+  <programme start="20270107123000 +0900" stop="20270107124500 +0900" channel="NHKG.Yamagata.jp">
+    <title lang="ja">【連続テレビ小説】ひよっこ（１０５）「大丈夫、きっと」</title>
+    <desc lang="ja">みね子（有村架純）からの手紙を読んだ美代子（木村佳乃）は不安でたまらなくなるが、ちよ子や進になんとか動揺を悟られないように努める。夜、茂（古谷一行）にも手紙を見せると、東京へ行く決意を話す美代子。みね子は、美代子との待ち合わせ場所に向かう前に、愛子（和久井映見）から声をかけられる。</desc>
+    <credits>
+      <actor role="作">岡田惠和</actor>
+      <actor role="出演">有村架純</actor>
+      <actor role="出演">沢村一樹</actor>
+      <actor role="出演">木村佳乃</actor>
+      <actor role="出演">佐久間由衣</actor>
+      <actor role="出演">やついいちろう</actor>
+      <actor role="出演">磯村勇斗</actor>
+      <actor role="出演">松尾諭</actor>
+      <actor role="出演">菅野美穂</actor>
+      <actor role="出演">和久井映見</actor>
+      <actor role="出演">佐々木蔵之介</actor>
+      <actor role="出演">白石加代子</actor>
+      <actor role="出演">古谷一行</actor>
+      <actor role="出演">宮本信子</actor>
+      <actor role="音楽">宮川彬良</actor>
+    </credits>
+    <category lang="ja">ドラマ</category>
+    <category lang="ja">国内ドラマ</category>
+    <episode-num system="nhk-id">g1-060-2027010708397</episode-num>
+  </programme>
+  <programme start="20270107124500 +0900" stop="20270107130000 +0900" channel="NHKG.Yamagata.jp">
+    <title lang="ja">【連続テレビ小説】ブラッサム（６９）第１４週「悋気に、挑む」</title>
+    <desc lang="ja">取材と執筆を通じて少しずつ距離が縮まる珠（石橋静河）と夏井（錦戸亮）。しかしある日、珠は夏井の机の上で、夏井がかつて澄子と会っていたという銀座のバー「エスキーモ」のマッチ箱を見つける。違和感を感じた珠は、ある場所へと向かい…。</desc>
+    <credits>
+      <actor role="作">櫻井剛</actor>
+      <actor role="出演">石橋静河</actor>
+      <actor role="出演">錦戸亮</actor>
+      <actor role="出演">藤原さくら</actor>
+      <actor role="音楽">ｆｏｘ　ｃａｐｔｕｒｅ　ｐｌａｎ</actor>
+    </credits>
+    <category lang="ja">ドラマ</category>
+    <category lang="ja">国内ドラマ</category>
+    <episode-num system="nhk-id">g1-060-2027010708398</episode-num>
+  </programme>
+  <programme start="20270107130000 +0900" stop="20270107130500 +0900" channel="NHKG.Yamagata.jp">
+    <title lang="ja">ニュース</title>
+    <sub-title lang="ja">2027年01月07日午後01時00分</sub-title>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">定時・総合</category>
+    <episode-num system="nhk-id">g1-060-2027010708399</episode-num>
+  </programme>
+  <programme start="20270107130500 +0900" stop="20270107135500 +0900" channel="NHKG.Yamagata.jp">
+    <title lang="ja">列島ニュース</title>
+    <sub-title lang="ja">2027年01月07日午後01時05分</sub-title>
+    <desc lang="ja">【キャスター】鹿島綾乃，伊藤雄彦，三條雅幸，二宮直輝，木村穂乃，片山智彦，堀井優太，島田莉生，倉沢宏希，【気象予報士】坂下恵理
+【午後１時台】日本列島の「いま」が見える！北から南までＮＨＫ
+の各放送局のニュースを選りすぐって大阪から全国に発信。地域の
+話題も交えて盛りだくさんでお届けします。</desc>
+    <credits>
+      <presenter>鹿島綾乃</presenter>
+      <presenter>伊藤雄彦</presenter>
+      <presenter>三條雅幸</presenter>
+      <presenter>二宮直輝</presenter>
+      <presenter>木村穂乃</presenter>
+      <presenter>片山智彦</presenter>
+      <presenter>堀井優太</presenter>
+      <presenter>島田莉生</presenter>
+      <presenter>倉沢宏希</presenter>
+      <actor role="気象予報士">坂下恵理</actor>
+    </credits>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">定時・総合</category>
+    <episode-num system="nhk-id">g1-060-2027010708400</episode-num>
+  </programme>
+  <programme start="20270107135500 +0900" stop="20270107140000 +0900" channel="NHKG.Yamagata.jp">
+    <title lang="ja">テレビ体操</title>
+    <sub-title lang="ja">ごご・木曜・12月1月放送</sub-title>
+    <desc lang="ja">木曜日、午後のテレビ体操は「ラジオ体操第２」です。ワンポイント解説は５番目の「横曲げ」の運動をとりあげます。</desc>
+    <credits>
+      <actor role="出演">岡本美佳</actor>
+      <actor role="出演">細貝柊</actor>
+      <actor role="出演">我喜屋佑衣</actor>
+      <actor role="出演">福島波奈</actor>
+      <actor role="出演">杉井勇介</actor>
+      <actor role="出演">森山雅斗</actor>
+    </credits>
+    <category lang="ja">趣味/教育</category>
+    <category lang="ja">その他</category>
+    <category lang="ja">情報/ワイドショー</category>
+    <category lang="ja">健康・医療</category>
+    <episode-num system="nhk-id">g1-060-2027010708401</episode-num>
+  </programme>
+  <programme start="20270107140000 +0900" stop="20270107140500 +0900" channel="NHKG.Yamagata.jp">
+    <title lang="ja">ニュース・気象情報</title>
+    <sub-title lang="ja">2027年01月07日午後02時00分</sub-title>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">定時・総合</category>
+    <category lang="ja">天気</category>
+    <episode-num system="nhk-id">g1-060-2027010708402</episode-num>
+  </programme>
+  <programme start="20270107140500 +0900" stop="20270107145000 +0900" channel="NHKG.Yamagata.jp">
+    <title lang="ja">列島ニュース</title>
+    <sub-title lang="ja">2027年01月07日午後02時05分</sub-title>
+    <desc lang="ja">【キャスター】鹿島綾乃，伊藤雄彦，三條雅幸，二宮直輝，木村穂乃，片山智彦，堀井優太，島田莉生，倉沢宏希，【気象予報士】坂下恵理
+【午後２時台】日本列島の今が多彩に見える！地域の課題を掘り下
+げたニュース特集から、全国の四季折々の自然や名所をめぐる旅コ
+ーナーまで見どころ満載でお届けします。</desc>
+    <credits>
+      <presenter>鹿島綾乃</presenter>
+      <presenter>伊藤雄彦</presenter>
+      <presenter>三條雅幸</presenter>
+      <presenter>二宮直輝</presenter>
+      <presenter>木村穂乃</presenter>
+      <presenter>片山智彦</presenter>
+      <presenter>堀井優太</presenter>
+      <presenter>島田莉生</presenter>
+      <presenter>倉沢宏希</presenter>
+      <actor role="気象予報士">坂下恵理</actor>
+    </credits>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">定時・総合</category>
+    <episode-num system="nhk-id">g1-060-2027010708403</episode-num>
+  </programme>
+  <programme start="20270107145000 +0900" stop="20270107150000 +0900" channel="NHKG.Yamagata.jp">
+    <title lang="ja">時論公論　【出演】ＮＨＫ解説委員</title>
+    <sub-title lang="ja">2027年01月06日午後11時30分</sub-title>
+    <desc lang="ja">▽混沌（とん）とした時代、次々と押し寄せるニュースの裏に、何があるのか？“明日を生きる指針”を提供する解説番組。</desc>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">解説</category>
+    <category lang="ja">定時・総合</category>
+    <category lang="ja">討論・会談</category>
+    <episode-num system="nhk-id">g1-060-2027010708405</episode-num>
+  </programme>
+  <programme start="20270107150000 +0900" stop="20270107150700 +0900" channel="NHKG.Yamagata.jp">
+    <title lang="ja">ニュース・気象情報</title>
+    <sub-title lang="ja">2027年01月07日午後03時00分</sub-title>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">定時・総合</category>
+    <category lang="ja">天気</category>
+    <episode-num system="nhk-id">g1-060-2027010708406</episode-num>
+  </programme>
+  <programme start="20270107150700 +0900" stop="20270107151000 +0900" channel="NHKG.Yamagata.jp">
+    <title lang="ja">ニュース・気象情報（東北）</title>
+    <sub-title lang="ja">2027年01月07日午後03時07分</sub-title>
+    <desc lang="ja">▽最新のニュース　▽気象情報　</desc>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">ローカル・地域</category>
+    <episode-num system="nhk-id">g1-060-2027010743961</episode-num>
+  </programme>
+  <programme start="20270107151000 +0900" stop="20270107160000 +0900" channel="NHKG.Yamagata.jp">
+    <title lang="ja">午後ＬＩＶＥ　ニュースーン</title>
+    <desc lang="ja">みなさまのおかげで３年目に突入！いま起きていること（ＮＥＷＳ
+）を素早く（ＳＯＯＮ）正確にお届け！暮らしに役立つ情報も満載
+！ときにはいま注目の人がスタジオ生出演！</desc>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">定時・総合</category>
+    <episode-num system="nhk-id">g1-060-2027010708408</episode-num>
+  </programme>
+  <programme start="20270107160000 +0900" stop="20270107160500 +0900" channel="NHKG.Yamagata.jp">
+    <title lang="ja">ニュース・気象情報</title>
+    <sub-title lang="ja">2027年01月07日午後04時00分</sub-title>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">定時・総合</category>
+    <category lang="ja">天気</category>
+    <episode-num system="nhk-id">g1-060-2027010708417</episode-num>
+  </programme>
+  <programme start="20270107160500 +0900" stop="20270107170000 +0900" channel="NHKG.Yamagata.jp">
+    <title lang="ja">午後ＬＩＶＥ　ニュースーン</title>
+    <desc lang="ja">みなさまのおかげで３年目に突入！いま起きていること（ＮＥＷＳ
+）を素早く（ＳＯＯＮ）正確にお届け！暮らしに役立つ情報も満載
+！ときにはいま注目の人がスタジオ生出演！</desc>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">定時・総合</category>
+    <episode-num system="nhk-id">g1-060-2027010708418</episode-num>
+  </programme>
+  <programme start="20270107170000 +0900" stop="20270107175700 +0900" channel="NHKG.Yamagata.jp">
+    <title lang="ja">午後ＬＩＶＥ　ニュースーン</title>
+    <desc lang="ja">みなさまのおかげで３年目に突入！いま起きていること（ＮＥＷＳ
+）を素早く（ＳＯＯＮ）正確にお届け！暮らしに役立つ情報も満載
+！ときにはいま注目の人がスタジオ生出演！</desc>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">定時・総合</category>
+    <episode-num system="nhk-id">g1-060-2027010708419</episode-num>
+  </programme>
+  <programme start="20270107175700 +0900" stop="20270107180000 +0900" channel="NHKG.Yamagata.jp">
+    <title lang="ja">気象情報（東北）</title>
+    <sub-title lang="ja">2027年01月07日午後05時57分</sub-title>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">天気</category>
+    <episode-num system="nhk-id">g1-060-2027010743964</episode-num>
+  </programme>
+  <programme start="20270107180000 +0900" stop="20270107181000 +0900" channel="NHKG.Yamagata.jp">
+    <title lang="ja">ニュース</title>
+    <sub-title lang="ja">2027年01月07日午後06時00分</sub-title>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">定時・総合</category>
+    <episode-num system="nhk-id">g1-060-2027010708421</episode-num>
+  </programme>
+  <programme start="20270107181000 +0900" stop="20270107190000 +0900" channel="NHKG.Yamagata.jp">
+    <title lang="ja">やままる</title>
+    <sub-title lang="ja">2027年01月07日午後06時10分</sub-title>
+    <desc lang="ja">山形の「今」と「これから」が見える「やままる」。注目のニュースを徹底取材！地域に密着した情報など「深まる」ニュースをお伝えします。モンテディオや大相撲などスポーツも全力で！気象情報もわかりやすく！「とてけろ」も絶賛募集中！さらにパワーアップした「やまがた愛」あふれる番組をお届けします！ぜひご覧ください。</desc>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">ローカル・地域</category>
+    <episode-num system="nhk-id">g1-060-2027010744154</episode-num>
+  </programme>
+  <programme start="20270107190000 +0900" stop="20270107193000 +0900" channel="NHKG.Yamagata.jp">
+    <title lang="ja">ＮＨＫニュース７</title>
+    <sub-title lang="ja">2027年01月07日午後07時00分</sub-title>
+    <desc lang="ja">３０分できょうが分かる日本、そして世界の今と“これから”を読み解く確かな情報を届けます。　【キャスター】糸井羊司，副島萌生，【気象キャスター】近藤奈央
+３０分できょうが分かる　日本、そして世界の今と“これから”を
+読み解く確かな情報を届けます。</desc>
+    <credits>
+      <presenter>糸井羊司</presenter>
+      <presenter>副島萌生</presenter>
+      <presenter>近藤奈央</presenter>
+    </credits>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">定時・総合</category>
+    <category lang="ja">天気</category>
+    <category lang="ja">スポーツ</category>
+    <category lang="ja">スポーツニュース</category>
+    <episode-num system="nhk-id">g1-060-2027010708429</episode-num>
+  </programme>
+  <programme start="20270107193000 +0900" stop="20270107204200 +0900" channel="NHKG.Yamagata.jp">
+    <title lang="ja">トリセツショー　免疫や血管が変わる！カラダ・リセットのトリセツＳＰ</title>
+    <desc lang="ja">年始７２分拡大ＳＰ！お正月や連休明け、たっぷり休んだはずなのに、なぜか体がだるい…。実は、あなたの「休み方」が原因かも！？家でゴロゴロ、友人とお出かけ、趣味に没頭…そんな何気ない休日の過ごし方が、免疫や血管に思わぬ悪影響を与えていた！そこでトリセツが発見したのは、なんと宇宙開発から生まれた究極の呼吸法！さらに血管の若々しさを取り戻す簡単なストレッを専門家と共同開発！休み方の常識が変わる！</desc>
+    <credits>
+      <actor role="司会">石原さとみ</actor>
+      <actor role="ゲスト">黒沢かずこ（森三中）</actor>
+      <actor role="ゲスト">橋本直（銀シャリ）</actor>
+      <actor role="ゲスト">山崎弘也（アンタッチャブル）</actor>
+      <actor role="声">濱田マリ</actor>
+      <actor role="声">峯田茉優</actor>
+      <actor role="語り">山路和弘</actor>
+    </credits>
+    <category lang="ja">バラエティ</category>
+    <category lang="ja">その他</category>
+    <category lang="ja">情報/ワイドショー</category>
+    <category lang="ja">健康・医療</category>
+    <category lang="ja">グルメ・料理</category>
+    <episode-num system="nhk-id">g1-060-2027010708430</episode-num>
+  </programme>
+  <programme start="20270107204200 +0900" stop="20270107204500 +0900" channel="NHKG.Yamagata.jp">
+    <title lang="ja">＃ＮＨＫ</title>
+    <category lang="ja">情報/ワイドショー</category>
+    <category lang="ja">番組紹介・お知らせ</category>
+    <episode-num system="nhk-id">g1-060-2027010708432</episode-num>
+  </programme>
+  <programme start="20270107204500 +0900" stop="20270107210000 +0900" channel="NHKG.Yamagata.jp">
+    <title lang="ja">やままる８４５</title>
+    <sub-title lang="ja">2027年01月07日午後08時45分</sub-title>
+    <desc lang="ja">▽山形県内のニュース・気象情報　</desc>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">ローカル・地域</category>
+    <episode-num system="nhk-id">g1-060-2027010744155</episode-num>
+  </programme>
+  <programme start="20270107210000 +0900" stop="20270107220000 +0900" channel="NHKG.Yamagata.jp">
+    <title lang="ja">ニュースウオッチ９</title>
+    <sub-title lang="ja">2027年01月07日午後09時00分</sub-title>
+    <desc lang="ja">▽日本そして世界の「いまを映す　いまを読み解く」。▽リポーターが全国を駆けめぐり、「現場のいま」に独自取材で迫り、経験豊富な記者キャスターが独自の視点で解説。▽最新の話題や詳しく知りたいニュースは「特集」で深くわかりやすく。▽スポーツは結果を速報で！注目ポイントも解説します。▽気象情報はおなじみ斉田キャスター。あすの天気をきめ細かに伝えます。
+夜９時。複雑に課題が絡み合う社会の「いまを映す　いまを読み解
+く」。国内外の独自取材と記者キャスターの解説で「深く」迫りま
+す。▽スポーツは速報で！</desc>
+    <credits>
+      <presenter>広内仁</presenter>
+      <presenter>野口葵衣</presenter>
+      <presenter>吉岡真央</presenter>
+      <presenter>斉田季実治</presenter>
+    </credits>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">定時・総合</category>
+    <category lang="ja">天気</category>
+    <category lang="ja">スポーツ</category>
+    <category lang="ja">スポーツニュース</category>
+    <episode-num system="nhk-id">g1-060-2027010708434</episode-num>
+  </programme>
+  <programme start="20270107220000 +0900" stop="20270107224500 +0900" channel="NHKG.Yamagata.jp">
+    <title lang="ja">ＳＯＮＧＳ</title>
+    <category lang="ja">音楽</category>
+    <category lang="ja">国内ロック・ポップス</category>
+    <category lang="ja">海外ロック・ポップス</category>
+    <category lang="ja">その他</category>
+    <episode-num system="nhk-id">g1-060-2027010708435</episode-num>
+  </programme>
+  <programme start="20270107224500 +0900" stop="20270107230000 +0900" channel="NHKG.Yamagata.jp">
+    <title lang="ja">【夜ドラ】ろんりねす♪ろんりねす　第１週（４）</title>
+    <desc lang="ja">修（皆川猿時）はアルバイト先で叱られながらも、課題の執筆に充実感を覚える。書き上げた自分へのご褒美に、月に一度と決めていたマミ子とのデートをまた予約。一方、理沙（木南晴夏）は主婦の悩みを脚本にしようとするが、結婚や出産を強く望まない自分に書けるのか自信がない。母の蘭（岸本加世子）から結婚を勧める電話が入り、つい険悪に。要（窪塚愛流）は恋人の佳穂（西本まりん）に抱きしめられても、どこか上の空だった。</desc>
+    <credits>
+      <actor role="出演">皆川猿時</actor>
+      <actor role="出演">木南晴夏</actor>
+      <actor role="出演">窪塚愛流</actor>
+      <actor role="出演">小島藤子</actor>
+      <actor role="出演">金澤美穂</actor>
+      <actor role="出演">西本まりん</actor>
+      <actor role="出演">松木大輔</actor>
+      <actor role="出演">バルビー・シン</actor>
+      <actor role="出演">スガ・オロペサ・チヅル</actor>
+      <actor role="出演">井口浩之</actor>
+      <actor role="出演">野波麻帆</actor>
+      <actor role="出演">津田寛治</actor>
+      <actor role="出演">岸本加世子</actor>
+    </credits>
+    <category lang="ja">ドラマ</category>
+    <category lang="ja">国内ドラマ</category>
+    <episode-num system="nhk-id">g1-060-2027010708437</episode-num>
+  </programme>
+  <programme start="20270107230000 +0900" stop="20270107233000 +0900" channel="NHKG.Yamagata.jp">
+    <title lang="ja">所さん！事件ですよ　みかん畑がアボカドに！？世界的ブームの光と影</title>
+    <desc lang="ja">“森のバター”アボカド特集！いま日本全国でみかん畑からアボカド畑にくら替えする農家が次々と誕生中！亜熱帯で作られるアボカドの国産化？みかん産地の愛媛で実態を調査！また日本に輸入されるアボカドの８割を占めるメキシコに注目。調べてみると、世界的人気でアボカド農家は高収入を得ているが、予期せぬ事態で武装する意外な展開に！さらに、鮮度を長期間保つ驚きのメイドインジャパンの技術、極上のアボカド料理もご紹介！</desc>
+    <credits>
+      <actor role="司会">所ジョージ</actor>
+      <actor role="司会">木村佳乃</actor>
+      <actor role="ゲスト">庄司智春</actor>
+      <actor role="ゲスト">緑川鮎香</actor>
+      <actor role="ゲスト">前田隆昭</actor>
+      <actor role="語り">吉田鋼太郎</actor>
+    </credits>
+    <category lang="ja">情報/ワイドショー</category>
+    <category lang="ja">暮らし・住まい</category>
+    <category lang="ja">バラエティ</category>
+    <category lang="ja">トークバラエティ</category>
+    <category lang="ja">ドキュメンタリー/教養</category>
+    <category lang="ja">社会・時事</category>
+    <episode-num system="nhk-id">g1-060-2027010708438</episode-num>
+  </programme>
+  <programme start="20270107233000 +0900" stop="20270107234000 +0900" channel="NHKG.Yamagata.jp">
+    <title lang="ja">時論公論　【出演】ＮＨＫ解説委員</title>
+    <sub-title lang="ja">2027年01月07日午後11時30分</sub-title>
+    <desc lang="ja">▽混沌（とん）とした時代、次々と押し寄せるニュースの裏に、何があるのか？“明日を生きる指針”を提供する解説番組。</desc>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">解説</category>
+    <category lang="ja">定時・総合</category>
+    <category lang="ja">討論・会談</category>
+    <episode-num system="nhk-id">g1-060-2027010708445</episode-num>
+  </programme>
+  <programme start="20270107234000 +0900" stop="20270107234500 +0900" channel="NHKG.Yamagata.jp">
+    <title lang="ja">ニュース・気象情報</title>
+    <sub-title lang="ja">2027年01月07日午後11時40分</sub-title>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">定時・総合</category>
+    <category lang="ja">天気</category>
+    <episode-num system="nhk-id">g1-060-2027010708446</episode-num>
+  </programme>
+  <programme start="20270107234500 +0900" stop="20270107235000 +0900" channel="NHKG.Yamagata.jp">
+    <title lang="ja">ＲＡＭＥＮ　ＪＡＰＡＮ　５ｍｉｎ．　福岡</title>
+    <desc lang="ja">博多と長浜と言えばとんこつラーメン！２つのご当地ラーメンのおいしさに迫る▽実は白濁スープではなかった！？博多生まれのとんこつラーメンとは▽長浜生まれのアノ食べ方▽とんこつラーメンのために作られた福岡生まれの小麦▽この番組はＮＨＫワールドＪＡＰＡＮで放送した英語版を日本語にしたものです▽英語版：ｈｔｔｐｓ：／／ｗｗｗ３．ｎｈｋ．ｏｒ．ｊｐ／ｎｈｋｗｏｒｌｄ／ｅｎ／ｓｈｏｗｓ／ｒａｍｅｎｊａｐａｎ／</desc>
+    <credits>
+      <actor role="語り">大塚明夫</actor>
+    </credits>
+    <category lang="ja">情報/ワイドショー</category>
+    <category lang="ja">グルメ・料理</category>
+    <category lang="ja">ドキュメンタリー/教養</category>
+    <category lang="ja">歴史・紀行</category>
+    <episode-num system="nhk-id">g1-060-2027010708447</episode-num>
+  </programme>
+  <programme start="20270107235000 +0900" stop="20270108003500 +0900" channel="NHKG.Yamagata.jp">
+    <title lang="ja">映像の世紀バタフライエフェクト</title>
+    <category lang="ja">ドキュメンタリー/教養</category>
+    <category lang="ja">歴史・紀行</category>
+    <category lang="ja">社会・時事</category>
+    <episode-num system="nhk-id">g1-060-2027010714210</episode-num>
+  </programme>
+  <programme start="20270108003500 +0900" stop="20270108012000 +0900" channel="NHKG.Yamagata.jp">
+    <title lang="ja">【ドラマ１０】永遠についての証明　🈟　前編</title>
+    <desc lang="ja">天才的な数学の才能を誇る三ツ矢瞭司（杉野遥亮）は、特別推薦生として入学した協明大学数学科で熊沢勇一（竜星涼）と斎藤佐那（関水渚）と出会う。数学という共通の情熱を胸に、難解な証明に挑戦しながら友情を築く３人。幼い頃から天才ゆえに孤独の中で生きてきた暸司にとって、初めて他者と数学の喜びを分かち合える瞬間だったが、瞭司の抜きん出た才能は徐々に周囲に複雑な感情の波を引き起こし、３人の関係は変わっていく。</desc>
+    <credits>
+      <actor role="出演">杉野遥亮</actor>
+      <actor role="出演">竜星涼</actor>
+      <actor role="出演">関水渚</actor>
+      <actor role="出演">岸本加世子</actor>
+      <actor role="出演">小澤征悦</actor>
+      <actor role="原作">岩井圭也</actor>
+      <actor role="脚本">山岡潤平</actor>
+      <actor role="音楽">青木沙也果</actor>
+    </credits>
+    <category lang="ja">ドラマ</category>
+    <category lang="ja">国内ドラマ</category>
+    <episode-num system="nhk-id">g1-060-2027010809380</episode-num>
+  </programme>
+  <programme start="20270108012000 +0900" stop="20270108020600 +0900" channel="NHKG.Yamagata.jp">
+    <title lang="ja">スポーツ×ヒューマン　ＢＭＸフラットランド・片桐悠</title>
+    <sub-title lang="ja">記憶に残るライダーに 〜BMXフラットランド・片桐悠〜</sub-title>
+    <desc lang="ja">「世界王者の肩書以外、何を持っているんだろう」。２１歳の片桐悠は、目指すべきライダー像を見失っていた。去年、オリジナル技「舞空術」を強みに、ＢＭＸフラットランドの世界選手権で優勝。だが、頂点に立ち葛藤を抱えるようになる。「失敗できない。自分でブレーキをかけている」。成功率の高い技で勝ちにいくのか。それとも失敗を恐れず、誰も見たことのない技に挑むのか。若き世界王者の揺れる心を見つめた。【語り】黒木華</desc>
+    <credits>
+      <actor role="語り">黒木華</actor>
+    </credits>
+    <category lang="ja">スポーツ</category>
+    <category lang="ja">その他</category>
+    <episode-num system="nhk-id">g1-060-2027010809383</episode-num>
+  </programme>
+  <programme start="20270108020600 +0900" stop="20270108020800 +0900" channel="NHKG.Yamagata.jp">
+    <title lang="ja">プレミアムシアター　山田和樹×ベルリン・ドイツ交響楽団　ＰＲ</title>
+    <desc lang="ja">ベルリン・ドイツ交響楽団の首席指揮者・芸術監督に就任した山田和樹。その新たな門出を飾る就任記念コンサートを紹介。「人間と自然」をテーマに、アイヴズ「答えのない問い」、ドビュッシー「海」、アリス・紗良・オットを迎えたグリーグのピアノ協奏曲など、多彩なプログラムが披露された。山田和樹と名門オーケストラが踏み出す新時代の幕開け。番組に向けて収録したスペシャルインタビューもお届け！
+プレミアムシアター
+山田和樹　ベルリン・ドイツ交響楽団
+芸術監督就任記念コンサート
+ＰＲ</desc>
+    <credits>
+      <actor role="出演">アリス・紗良・オット</actor>
+      <actor role="出演">ベルリン・ドイツ交響楽団</actor>
+      <actor role="出演">山田和樹</actor>
+    </credits>
+    <category lang="ja">情報/ワイドショー</category>
+    <category lang="ja">番組紹介・お知らせ</category>
+    <category lang="ja">音楽</category>
+    <category lang="ja">クラシック・オペラ</category>
+    <episode-num system="nhk-id">g1-060-2027010811493</episode-num>
+  </programme>
+  <programme start="20270108020800 +0900" stop="20270108020900 +0900" channel="NHKG.Yamagata.jp">
+    <title lang="ja">ドキュメント７２時間ＰＲ　新年のラインナップ</title>
+    <desc lang="ja">毎週金曜夜１０時は、ドキュメント７２時間！新年のラインナップは…？▼８（金）冬の山形・２４時間営業の食堂▼１１（月）夜７時３０分からは海外７２分ＳＰ！標高３４００ｍのネパール・エベレストを見上げる日本食堂で▼１５（金）大阪・鉄道の忘れ物保管所▼その後も、北海道・タンチョウを眺める広場など、全国さまざまな場所からお届けします！</desc>
+    <category lang="ja">ドキュメンタリー/教養</category>
+    <category lang="ja">社会・時事</category>
+    <category lang="ja">歴史・紀行</category>
+    <category lang="ja">情報/ワイドショー</category>
+    <category lang="ja">暮らし・住まい</category>
+    <episode-num system="nhk-id">g1-060-2027010811494</episode-num>
+  </programme>
+  <programme start="20270108020900 +0900" stop="20270108021000 +0900" channel="NHKG.Yamagata.jp">
+    <title lang="ja">大河ドラマ「逆賊の幕臣」１／１０（日）放送開始　主演・松坂桃李</title>
+    <sub-title lang="ja">1分PR その2</sub-title>
+    <desc lang="ja">２０２７年大河ドラマ「逆賊の幕臣」１月１０日（日）放送開始。激動の幕末史を幕府＝敗者の視点から描く。主人公は明治政府に「逆賊」として葬られた幕臣・小栗忠順。幕末に生きた“ラスト・サムライ”にして、日本の近代化をいち早く構想した“ファースト・モダン”。日本初の遣米使節の一員として新時代の文明を体感し、新しい国のかたちをデザインした江戸幕府の天才。小栗忠順の知られざる人生に迫る。</desc>
+    <credits>
+      <actor role="出演">松坂桃李</actor>
+      <actor role="出演">北村有起哉</actor>
+      <actor role="出演">上白石萌音</actor>
+      <actor role="出演">青木崇高</actor>
+      <actor role="出演">鈴木京香</actor>
+      <actor role="出演">岡部たかし</actor>
+      <actor role="出演">大沢たかお</actor>
+      <actor role="作">安達奈緒子</actor>
+      <actor role="音楽">大間々昂</actor>
+    </credits>
+    <category lang="ja">情報/ワイドショー</category>
+    <category lang="ja">番組紹介・お知らせ</category>
+    <category lang="ja">ドラマ</category>
+    <category lang="ja">国内ドラマ</category>
+    <episode-num system="nhk-id">g1-060-2027010811496</episode-num>
+  </programme>
+  <programme start="20270108021000 +0900" stop="20270108021100 +0900" channel="NHKG.Yamagata.jp">
+    <title lang="ja">ＮＨＫスペシャルＰＲ</title>
+    <sub-title lang="ja">臨界世界 イテン 走る、抗う、生きる</sub-title>
+    <desc lang="ja">ＮＨＫスペシャルの見どころをギュギュっとまとめお伝えするＰＲ番組。今回は１月１０日放送の『て臨界世界　イテン　走る、抗う、生きる』。</desc>
+    <category lang="ja">ドキュメンタリー/教養</category>
+    <category lang="ja">その他</category>
+    <episode-num system="nhk-id">g1-060-2027010811497</episode-num>
+  </programme>
+  <programme start="20270108021100 +0900" stop="20270108031100 +0900" channel="NHKG.Yamagata.jp">
+    <title lang="ja">運転席からの風景　ＪＲ鶴見線</title>
+    <sub-title lang="ja">JR鶴見線(60分)</sub-title>
+    <desc lang="ja">高架下に昭和初期の面影が残る「国道駅」駅の構内から湾岸の絶景が眺められる「海芝浦駅」特徴的な駅が多く、鉄道ファンにも人気の「ＪＲ鶴見線」の魅力を伝える。約１０キロの本線と２つの支線を持つ鶴見線は、京浜工業地帯へ人とモノを運ぶ路線として日本の経済発展を支えてきた。昼も夜も迫力ある運転席からの風景をたっぷりと！</desc>
+    <category lang="ja">その他</category>
+    <episode-num system="nhk-id">g1-060-2027010812128</episode-num>
+  </programme>
+  <programme start="20270108031100 +0900" stop="20270108040000 +0900" channel="NHKG.Yamagata.jp">
+    <title lang="ja">ヨーロッパ絶景の道「スペインから南フランスへ」</title>
+    <desc lang="ja">スペイン、アンダルシア地方の港町・カディスからイベリア半島最南端の街・タリファを巡った後、古都グラナダへ向かい、夜の幻想的なアルハンブラ宮殿へ。そしてカタルーニャ地方のバルセロナや、ガウディがインスピレーションを受けたといわれる聖地・モンセラートへ進み、雲海に包まれる修道院を巡ります。さらにフランス・カマルグやマルセイユをたどり、ロザリオ礼拝堂のあるヴァンスや、エズ、マントンの海岸へ進みます。</desc>
+    <category lang="ja">趣味/教育</category>
+    <category lang="ja">旅・釣り・アウトドア</category>
+    <episode-num system="nhk-id">g1-060-2027010812129</episode-num>
+  </programme>
+  <programme start="20270108040000 +0900" stop="20270108041000 +0900" channel="NHKG.Yamagata.jp">
+    <title lang="ja">ダーウィンが来た！１０ｍｉｎ．　海のチアリーダー！キンチャクガニ</title>
+    <desc lang="ja">世界自然遺産・屋久島の海。美しいサンゴが広がる海底。ハサミの先に白い“ポンポン”を持ち、まるでチアリーダーのように踊るカニがいる。大きさわずか１センチのキンチャクガニだ。ポンポンを振ると、なぜか天敵の肉食魚が恐れて退散。まるで水戸黄門の印籠のよう。キンチャクガニは食事の時も寝る時も、ポンポンを肌身離さず持っている。いったいポンポンにどんな秘密があるのか？小さな海のチアリーダーの暮らしぶりに密着！</desc>
+    <category lang="ja">ドキュメンタリー/教養</category>
+    <category lang="ja">自然・動物・環境</category>
+    <episode-num system="nhk-id">g1-060-2027010809393</episode-num>
+  </programme>
+  <programme start="20270108041000 +0900" stop="20270108041500 +0900" channel="NHKG.Yamagata.jp">
+    <title lang="ja">５分でみんなの手話（７）月日・曜日</title>
+    <desc lang="ja">今回のテーマは「月日・曜日」です。会話を通して、すぐに使える手話表現を学びましょう！キーフレーズは「７月２日　水曜日はどうですか？」です。月日や曜日に関する表現のほか、９月２３日の「手話言語の国際デー」についてもご紹介します。</desc>
+    <credits>
+      <actor role="出演">森田明</actor>
+    </credits>
+    <category lang="ja">福祉</category>
+    <category lang="ja">手話</category>
+    <category lang="ja">趣味/教育</category>
+    <category lang="ja">会話・語学</category>
+    <category lang="ja">生涯教育・資格</category>
+    <episode-num system="nhk-id">g1-060-2027010809394</episode-num>
+  </programme>
+  <programme start="20270108041500 +0900" stop="20270108050000 +0900" channel="NHKG.Yamagata.jp">
+    <title lang="ja">国際報道２０２７　中国　ＡＩが変える雇用の現場</title>
+    <desc lang="ja">中国でＡＩの社会実装が加速する一方、就職難の若者を中心に仕事が減るのではと不安も広がる。こうしたなか中国政府は雇用の安定に向け、ＡＩ分野で新規雇用の創出やスキル研修に乗り出している。新たな職業に認定された「人型ロボットに人の動きを教えるトレーナー」が各地の開発拠点で働いているほか、政府の支援を受けた研修施設では多くの若者がＡＩ動画の作成方法などを学んでいる。ＡＩが変える中国の雇用の現場とは。</desc>
+    <credits>
+      <presenter>辻浩平</presenter>
+      <presenter>藤重博貴</presenter>
+      <presenter>山澤里奈</presenter>
+    </credits>
+    <category lang="ja">ニュース/報道</category>
+    <category lang="ja">海外・国際</category>
+    <category lang="ja">特集・ドキュメント</category>
+    <category lang="ja">解説</category>
+    <episode-num system="nhk-id">g1-060-2027010809395</episode-num>
   </programme>
 </tv>
